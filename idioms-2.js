@@ -320,3 +320,33 @@ addVocab("friends", {
 leave it at that | 就到此為止吧；不再多說 | We don't agree, so let's just leave it at that. | 🤐
 `
 });
+
+// 俏皮口語
+addVocab("friends", {
+  inter: `
+buy your story | 相信你的說法（don't buy = 不相信） | I don't buy your story. | 🧐
+a zero | 毫無價值的人；派不上用場的人（帶侮辱性，慎用） | He is a zero when it comes to solving problems. | 0️⃣
+kiss and tell | 洩露私密的事（尤其是感情細節） | I don't like people who kiss and tell. | 💋
+punch line | 笑點；笑話的包袱 | The punch line of his joke made everyone laugh. | 😂
+okey-dokey | 好喔；沒問題（俏皮版的 OK） | Okey-dokey, I'll be there in five minutes. | 👌
+no-no | 禁忌；不該做的事 | Playing with fire is a big no-no. | 🙅
+chit-chat | 閒聊；閒話家常 | We spent the afternoon chit-chatting over tea. | 🫖
+later, gator | 回頭見；掰掰（押韻的俏皮道別） | Alright, I'll catch you later. Later, gator! | 🐊
+`
+});
+
+// 俏皮口語（進階）
+addVocab("friends", {
+  adv: `
+kiss of death | 致命打擊；導致失敗的關鍵因素 | Accepting that job offer was the kiss of death for his career. | ☠️
+dog days | 一年中最炎熱的日子（dog days of summer） | The dog days of summer are the hottest time of the year. | 🌞
+`
+});
+
+// 催小孩、叫起床
+addVocab("family", {
+  inter: `
+dilly-dally | 拖拖拉拉；磨磨蹭蹭 | Stop dilly-dallying and finish your homework. | 🐢
+wakey-wakey | 醒醒啦；起床啦（俏皮的叫醒） | Wakey-wakey, it's time for school! | ⏰
+`
+});

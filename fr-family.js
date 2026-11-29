@@ -685,3 +685,15 @@ I slept in on Sunday and felt really relaxed. | J'ai fait la grasse matinée dim
 I love sleeping in on weekends. | J'adore faire la grasse matinée le week-end.
 `,
 });
+
+// 催小孩、叫起床
+addFrench("family", {
+  words: `
+dilly-dally | traîner ; lambiner | Arrête de traîner et finis tes devoirs.
+wakey-wakey | debout là-dedans | Debout là-dedans, c'est l'heure de l'école !
+`,
+  phrases: `
+Stop dilly-dallying and finish your homework. | Arrête de traîner et finis tes devoirs.
+Wakey-wakey, it's time for school! | Debout là-dedans, c'est l'heure de l'école !
+`,
+});

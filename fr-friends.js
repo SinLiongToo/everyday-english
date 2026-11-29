@@ -717,3 +717,41 @@ Let's just leave it at that. | Restons-en là.
 I'd rather not talk about it. Let's leave it at that. | Je préfère ne pas en parler. Restons-en là.
 `,
 });
+
+// 俏皮口語
+addFrench("friends", {
+  words: `
+buy your story | gober ton histoire | Je ne gobe pas ton histoire.
+a zero | un zéro ; un bon à rien | Pour résoudre les problèmes, c'est un zéro.
+kiss and tell | raconter ses histoires intimes | Je n'aime pas les gens qui racontent leurs histoires intimes.
+punch line | la chute (d'une blague) | La chute de sa blague a fait rire tout le monde.
+okey-dokey | d'acc ; ça marche | D'acc, j'arrive dans cinq minutes.
+no-no | un interdit ; à ne pas faire | Jouer avec le feu, c'est vraiment à ne pas faire.
+chit-chat | papoter ; le bavardage | On a passé l'après-midi à papoter autour d'un thé.
+later, gator | à plus dans le bus | Bon, à plus tard. À plus dans le bus !
+`,
+  phrases: `
+I don't buy your story. | Je ne gobe pas ton histoire.
+You say you lost your wallet? Yeah, right. I don't buy your story. | Tu dis que tu as perdu ton portefeuille ? Mais oui, bien sûr. Je ne gobe pas ton histoire.
+He is a zero when it comes to solving problems. | Pour résoudre les problèmes, c'est un zéro.
+I don't like people who kiss and tell. | Je n'aime pas les gens qui racontent leurs histoires intimes.
+The punch line of his joke made everyone laugh. | La chute de sa blague a fait rire tout le monde.
+Okey-dokey, I'll be there in five minutes. | D'acc, j'arrive dans cinq minutes.
+Playing with fire is a big no-no. | Jouer avec le feu, c'est vraiment à ne pas faire.
+Eating during the meeting is a no-no here. | Ici, manger pendant les réunions, c'est interdit.
+We spent the afternoon chit-chatting over tea. | On a passé l'après-midi à papoter autour d'un thé.
+Alright, I'll catch you later. Later, gator! | Bon, à plus tard. À plus dans le bus !
+`,
+});
+
+// 俏皮口語（進階）
+addFrench("friends", {
+  words: `
+kiss of death | le coup fatal | Accepter ce poste a été le coup fatal pour sa carrière.
+dog days | les jours caniculaires | Les jours caniculaires de l'été sont la période la plus chaude de l'année.
+`,
+  phrases: `
+Accepting that job offer was the kiss of death for his career. | Accepter ce poste a été le coup fatal pour sa carrière.
+The dog days of summer are the hottest time of the year. | Les jours caniculaires de l'été sont la période la plus chaude de l'année.
+`,
+});

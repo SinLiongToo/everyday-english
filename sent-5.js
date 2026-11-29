@@ -666,3 +666,35 @@ Let's just leave it at that. | 我們就到此為止吧。
 I'd rather not talk about it. Let's leave it at that. | 我不太想談這件事，就說到這裡吧。
 `
 });
+
+// 俏皮口語
+addPhrases("friends", {
+  inter: `
+I don't buy your story. | 我才不相信你說的那一套。
+You say you lost your wallet? Yeah, right. I don't buy your story. | 你說你錢包不見了？少來了，我才不信呢。
+He is a zero when it comes to solving problems. | 說到解決問題，他根本派不上用場。
+I don't like people who kiss and tell. | 我不喜歡那些到處洩露私人事情的人。
+The punch line of his joke made everyone laugh. | 他笑話最後的包袱讓所有人都笑了。
+Okey-dokey, I'll be there in five minutes. | 好喔，我五分鐘後就到。
+Playing with fire is a big no-no. | 玩火是絕對不可以的事。
+Eating during the meeting is a no-no here. | 在我們這裡，開會時吃東西是不被允許的。
+We spent the afternoon chit-chatting over tea. | 我們整個下午都一邊喝茶，一邊閒聊。
+Alright, I'll catch you later. Later, gator! | 好啦，晚點見！掰掰！
+`
+});
+
+// 俏皮口語（進階）
+addPhrases("friends", {
+  adv: `
+Accepting that job offer was the kiss of death for his career. | 接受那份工作邀約，反而成了他職涯發展的致命打擊。
+The dog days of summer are the hottest time of the year. | 盛夏時節是一年中最炎熱的時候。
+`
+});
+
+// 催小孩、叫起床
+addPhrases("family", {
+  inter: `
+Stop dilly-dallying and finish your homework. | 別再磨蹭了，趕快把作業寫完。
+Wakey-wakey, it's time for school! | 起床啦！該上學了！
+`
+});
