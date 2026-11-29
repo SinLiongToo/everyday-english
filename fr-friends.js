@@ -706,3 +706,14 @@ Sorry I replied so late! | Désolé d'avoir répondu si tard !
 Don't sweat it. I wasn't in a rush. | T'inquiète. Je n'étais pas pressé.
 `,
 });
+
+// 結束話題
+addFrench("friends", {
+  words: `
+leave it at that | en rester là | On n'est pas d'accord, alors restons-en là.
+`,
+  phrases: `
+Let's just leave it at that. | Restons-en là.
+I'd rather not talk about it. Let's leave it at that. | Je préfère ne pas en parler. Restons-en là.
+`,
+});

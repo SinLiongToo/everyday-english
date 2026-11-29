@@ -313,3 +313,10 @@ it's not that deep | 別想太多啦；沒那麼嚴重 | Relax, it's not that de
 don't sweat it | 別擔心；別在意 | Don't sweat it. I wasn't in a rush. | 😌
 `
 });
+
+// 結束話題
+addVocab("friends", {
+  adv: `
+leave it at that | 就到此為止吧；不再多說 | We don't agree, so let's just leave it at that. | 🤐
+`
+});

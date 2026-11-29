@@ -658,3 +658,11 @@ Sorry I replied so late! | 不好意思我回很晚！
 Don't sweat it. I wasn't in a rush. | 別在意啦，我又不急。
 `
 });
+
+// 結束話題
+addPhrases("friends", {
+  adv: `
+Let's just leave it at that. | 我們就到此為止吧。
+I'd rather not talk about it. Let's leave it at that. | 我不太想談這件事，就說到這裡吧。
+`
+});
