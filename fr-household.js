@@ -673,3 +673,28 @@ The remote isn't working. | La télécommande ne marche pas.
 I can't find my glasses. | Je ne trouve pas mes lunettes.
 `,
 });
+
+// 隨身物品
+addFrench("household", {
+  words: `
+access card | le badge d'accès | J'ai oublié mon badge d'accès à la maison.
+key card | la carte-clé | Ta carte-clé ouvre la chambre d'hôtel.
+phone case | la coque de téléphone | Je viens d'acheter une nouvelle coque de téléphone.
+screen protector | la protection d'écran | Je dois changer ma protection d'écran.
+charging cable | le câble de recharge | Je ne trouve pas mon câble de recharge.
+earbuds | les écouteurs | J'ai toujours mes écouteurs sur moi.
+power bank | la batterie externe | Tu as une batterie externe à me prêter ?
+wallet | le portefeuille | J'ai laissé mon portefeuille dans la voiture.
+`,
+  phrases: `
+I forgot my access card at home. | J'ai oublié mon badge d'accès à la maison.
+I just bought a new phone case. | Je viens d'acheter une nouvelle coque de téléphone.
+I want to change my phone case. | Je veux changer de coque de téléphone.
+I need to replace my screen protector. | Je dois changer ma protection d'écran.
+Did you bring your phone charger? | Tu as pris ton chargeur de téléphone ?
+I can't find my charging cable. | Je ne trouve pas mon câble de recharge.
+I always carry my earbuds with me. | J'ai toujours mes écouteurs sur moi.
+Do you have a power bank I can borrow? | Tu as une batterie externe à me prêter ?
+I left my wallet in the car. | J'ai laissé mon portefeuille dans la voiture.
+`,
+});

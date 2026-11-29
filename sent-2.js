@@ -617,3 +617,18 @@ The remote isn't working. | 遙控器沒反應。
 I can't find my glasses. | 眼鏡找不到了。
 `
 });
+
+// 隨身物品
+addPhrases("household", {
+  basic: `
+I forgot my access card at home. | 我把門禁卡忘在家裡了。
+I just bought a new phone case. | 我剛買了一個新的手機殼。
+I want to change my phone case. | 我想換一個手機殼。
+I need to replace my screen protector. | 我需要換一張螢幕保護貼。
+Did you bring your phone charger? | 你有帶手機充電器嗎？
+I can't find my charging cable. | 我找不到我的充電線了。
+I always carry my earbuds with me. | 我出門總是隨身帶著耳機。
+Do you have a power bank I can borrow? | 你有行動電源可以借我嗎？
+I left my wallet in the car. | 我把錢包忘在車上了。
+`
+});

@@ -364,3 +364,17 @@ addVocab("transport", {
     expressway | 快速道路 | The expressway was closed for repairs.
   `
 });
+
+// 隨身物品
+addVocab("household", {
+  basic: `
+access card | 門禁卡 | I forgot my access card at home. | 🪪
+key card | 房卡；刷卡用的卡 | Your key card opens the hotel room. | 🔑
+phone case | 手機殼 | I just bought a new phone case. | 📱
+screen protector | 螢幕保護貼 | I need to replace my screen protector. | 🛡️
+charging cable | 充電線 | I can't find my charging cable. | 🔌
+earbuds | 入耳式耳機 | I always carry my earbuds with me. | 🎧
+power bank | 行動電源 | Do you have a power bank I can borrow? | 🔋
+wallet | 錢包 | I left my wallet in the car. | 👛
+`
+});
