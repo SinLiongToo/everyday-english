@@ -704,3 +704,18 @@ I'm getting off at the next stop. | Je descends au prochain arrêt.
 This is my stop. I'm getting off. | C'est mon arrêt. Je descends.
 `,
 });
+
+// 坐過站
+addFrench("transport", {
+  words: `
+miss my stop | rater mon arrêt | Je rate toujours mon arrêt quand je suis sur mon téléphone.
+`,
+  phrases: `
+I missed my stop. | J'ai raté mon arrêt.
+Sorry, I missed my stop. | Désolé, j'ai raté mon arrêt.
+I fell asleep and missed my stop. | Je me suis endormi et j'ai raté mon arrêt.
+I went two stops past my stop. | J'ai dépassé mon arrêt de deux stations.
+Can you tell me when we get to the next stop? | Vous pouvez me prévenir quand on arrive au prochain arrêt ?
+The train passed the station without stopping. | Le train est passé devant la gare sans s'arrêter.
+`,
+});

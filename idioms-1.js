@@ -353,3 +353,10 @@ get some groceries | 買一些食材、食品 | We need to get some groceries fo
 go to the supermarket | 去超市 | Let's go to the supermarket together. | 🏬
 `
 });
+
+// 坐過站
+addVocab("transport", {
+  basic: `
+miss my stop | 坐過站；錯過該下車的站 | I always miss my stop when I'm on my phone. | 🚏
+`
+});

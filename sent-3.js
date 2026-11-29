@@ -632,3 +632,15 @@ I'm getting off at the next stop. | 我下一站下車。
 This is my stop. I'm getting off. | 這站就是我要下的站，我要下車了。
 `
 });
+
+// 坐過站
+addPhrases("transport", {
+  basic: `
+I missed my stop. | 我坐過站了。
+Sorry, I missed my stop. | 不好意思，我坐過站了。
+I fell asleep and missed my stop. | 我睡著了，結果坐過站了。
+I went two stops past my stop. | 我坐過站兩站了。
+Can you tell me when we get to the next stop? | 到下一站的時候，可以提醒我一下嗎？
+The train passed the station without stopping. | 火車經過了那個車站，但沒有停下來。
+`
+});
