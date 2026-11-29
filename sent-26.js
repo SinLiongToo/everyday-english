@@ -348,3 +348,14 @@ Independent bookstores have a charm that online shops can't match. | 獨立書�
 I tend to judge a book by its first page, not its cover. | 我通常看第一頁來判斷一本書，而不是看封面。
 `
 });
+
+// 正比、反比與 the more..., the more...
+addPhrases("stats", {
+  inter: `
+The total cost is directly proportional to the number of items purchased. | 總費用與購買的商品數量成正比。
+The time needed to finish the job is inversely proportional to the number of workers. | 完成這項工作的時間與工作人數成反比。
+The more you read, the faster you become. | 你閱讀得越多，速度就會越快。
+The more time I spend on my phone, the less time I have for exercise. | 我花在手機上的時間越多，留給運動的時間就越少。
+The more carefully you plan, the fewer problems you encounter. | 計畫得越周詳，遇到的問題就越少。
+`
+});

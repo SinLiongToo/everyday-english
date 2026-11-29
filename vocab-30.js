@@ -358,3 +358,12 @@ pre-order | 預購 | You can pre-order the sequel online. | ⏳
 reading nook | 閱讀角落 | The bookstore has a cozy reading nook upstairs. | 🛋️
 `
 });
+
+// 正比、反比與 the more..., the more...
+addVocab("stats", {
+  inter: `
+directly proportional to | 與……成正比 | The total cost is directly proportional to the number of items purchased. | 📈
+inversely proportional to | 與……成反比 | The time needed to finish the job is inversely proportional to the number of workers. | 📉
+the more | 越……就越……（The more…, the more / less / fewer…） | The more you read, the faster you become. | 🔄
+`
+});

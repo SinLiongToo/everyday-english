@@ -635,3 +635,19 @@ Peer review is part of good engineering. | La relecture par les pairs fait parti
 Better a rough answer today than a perfect one next month. | Mieux vaut une réponse approximative aujourd'hui qu'une réponse parfaite le mois prochain.
 `,
 });
+
+// 正比、反比與 the more..., the more...
+addFrench("stats", {
+  words: `
+directly proportional to | proportionnel à | Le coût total est proportionnel au nombre d'articles achetés.
+inversely proportional to | inversement proportionnel à | Le temps nécessaire pour finir le travail est inversement proportionnel au nombre d'ouvriers.
+the more | plus… plus… | Plus tu lis, plus tu deviens rapide.
+`,
+  phrases: `
+The total cost is directly proportional to the number of items purchased. | Le coût total est proportionnel au nombre d'articles achetés.
+The time needed to finish the job is inversely proportional to the number of workers. | Le temps nécessaire pour finir le travail est inversement proportionnel au nombre d'ouvriers.
+The more you read, the faster you become. | Plus tu lis, plus tu deviens rapide.
+The more time I spend on my phone, the less time I have for exercise. | Plus je passe de temps sur mon téléphone, moins j'en ai pour faire du sport.
+The more carefully you plan, the fewer problems you encounter. | Plus tu planifies soigneusement, moins tu rencontres de problèmes.
+`,
+});
