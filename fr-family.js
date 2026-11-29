@@ -668,3 +668,20 @@ What matters most is love, respect and support. | Ce qui compte le plus, c'est l
 Caring for a sick parent can take a heavy emotional toll. | S'occuper d'un parent malade peut avoir un lourd coût émotionnel.
 `,
 });
+
+// 起床的狀況
+addFrench("family", {
+  words: `
+oversleep | se réveiller en retard | Mets deux réveils pour ne pas te réveiller en retard.
+miss my alarm | ne pas entendre mon réveil | Le lundi, je n'entends jamais mon réveil.
+sleep in | faire la grasse matinée | J'aime faire la grasse matinée le dimanche.
+`,
+  phrases: `
+I overslept and was late for work. | Je ne me suis pas réveillé à temps et je suis arrivé en retard au travail.
+She overslept because she went to bed too late. | Elle ne s'est pas réveillée à temps parce qu'elle s'est couchée trop tard.
+I missed my alarm, so I woke up an hour later than usual. | Je n'ai pas entendu mon réveil, alors je me suis levé une heure plus tard que d'habitude.
+I was so tired that I missed my alarm this morning. | J'étais tellement fatigué que je n'ai pas entendu mon réveil ce matin.
+I slept in on Sunday and felt really relaxed. | J'ai fait la grasse matinée dimanche et je me suis senti vraiment détendu.
+I love sleeping in on weekends. | J'adore faire la grasse matinée le week-end.
+`,
+});

@@ -636,3 +636,15 @@ I think we need to be honest with each other. | 我覺得我們需要坦誠相�
 I'd rather clear the air than let things get awkward. | 比起讓關係變尷尬，我寧願把話說清楚。
 `
 });
+
+// 起床的狀況
+addPhrases("family", {
+  basic: `
+I overslept and was late for work. | 我睡過頭了，上班遲到了。
+She overslept because she went to bed too late. | 她因為太晚睡，所以睡過頭了。
+I missed my alarm, so I woke up an hour later than usual. | 我沒聽到鬧鐘響，所以比平常晚了一個小時起床。
+I was so tired that I missed my alarm this morning. | 我今天早上太累了，連鬧鐘響了都沒聽見。
+I slept in on Sunday and felt really relaxed. | 我星期天睡到比較晚，感覺非常放鬆。
+I love sleeping in on weekends. | 我喜歡週末睡到自然醒。
+`
+});

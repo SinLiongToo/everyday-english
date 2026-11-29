@@ -296,3 +296,12 @@ a new lease on life | 重獲新生 | The surgery gave him a new lease on life. |
 rise above | 超越；不受影響 | Rise above the criticism. | 🕊️
 `
 });
+
+// 起床的狀況：睡過頭、沒聽到鬧鐘、睡晚
+addVocab("family", {
+  basic: `
+oversleep | 睡過頭（過去式 overslept） | Set two alarms so you don't oversleep. | 😴
+miss my alarm | 沒聽到鬧鐘響 | I always miss my alarm on Mondays. | ⏰
+sleep in | 睡晚一點；睡到自然醒 | I like to sleep in on Sundays. | 🛌
+`
+});
