@@ -648,3 +648,13 @@ I slept in on Sunday and felt really relaxed. | 我星期天睡到比較晚，�
 I love sleeping in on weekends. | 我喜歡週末睡到自然醒。
 `
 });
+
+// 安慰別人：別想太多、別在意
+addPhrases("friends", {
+  inter: `
+I can't believe I spilled coffee during the meeting. | 我不敢相信我開會時打翻咖啡。
+Relax, it's not that deep. Nobody cares. | 放輕鬆啦，沒那麼嚴重，沒人會在意。
+Sorry I replied so late! | 不好意思我回很晚！
+Don't sweat it. I wasn't in a rush. | 別在意啦，我又不急。
+`
+});

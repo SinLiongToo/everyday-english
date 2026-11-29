@@ -305,3 +305,11 @@ miss my alarm | 沒聽到鬧鐘響 | I always miss my alarm on Mondays. | ⏰
 sleep in | 睡晚一點；睡到自然醒 | I like to sleep in on Sundays. | 🛌
 `
 });
+
+// 安慰別人：別想太多、別在意
+addVocab("friends", {
+  inter: `
+it's not that deep | 別想太多啦；沒那麼嚴重 | Relax, it's not that deep. Nobody cares. | 🌊
+don't sweat it | 別擔心；別在意 | Don't sweat it. I wasn't in a rush. | 😌
+`
+});

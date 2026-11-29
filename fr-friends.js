@@ -692,3 +692,17 @@ Show up for people when it matters most. | Soyez là pour les gens quand ça com
 In the end, it's the people that make life meaningful. | Au bout du compte, ce sont les gens qui donnent du sens à la vie.
 `,
 });
+
+// 安慰別人：別想太多、別在意
+addFrench("friends", {
+  words: `
+it's not that deep | c'est pas si grave | Détends-toi, c'est pas si grave. Tout le monde s'en fiche.
+don't sweat it | t'inquiète | T'inquiète. Je n'étais pas pressé.
+`,
+  phrases: `
+I can't believe I spilled coffee during the meeting. | Je n'arrive pas à croire que j'ai renversé du café pendant la réunion.
+Relax, it's not that deep. Nobody cares. | Détends-toi, c'est pas si grave. Tout le monde s'en fiche.
+Sorry I replied so late! | Désolé d'avoir répondu si tard !
+Don't sweat it. I wasn't in a rush. | T'inquiète. Je n'étais pas pressé.
+`,
+});
