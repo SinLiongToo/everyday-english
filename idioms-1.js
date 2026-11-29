@@ -343,3 +343,13 @@ drop me off | 讓我（在某處）下車 | Could you drop me off here? | 🚕
 get out | （從汽車、計程車）下車 | I'll get out here. Thanks! | 🚪
 `
 });
+
+// 買菜的說法
+addVocab("food", {
+  basic: `
+go grocery shopping | 去買菜；採買食物 | I usually go grocery shopping on weekends. | 🛒
+pick up some groceries | 順道買一些食物 | I need to pick up some groceries on my way home. | 🛍️
+get some groceries | 買一些食材、食品 | We need to get some groceries for the week. | 🥬
+go to the supermarket | 去超市 | Let's go to the supermarket together. | 🏬
+`
+});

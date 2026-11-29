@@ -723,3 +723,25 @@ addFrench("food", {
 The milk has expired. | Le lait est périmé.
 `,
 });
+
+// 買菜的說法
+addFrench("food", {
+  words: `
+go grocery shopping | faire les courses | Je fais généralement les courses le week-end.
+pick up some groceries | prendre quelques courses | Je dois prendre quelques courses en rentrant.
+get some groceries | faire quelques courses | On doit faire quelques courses pour la semaine.
+go to the supermarket | aller au supermarché | Allons au supermarché ensemble.
+`,
+  phrases: `
+I usually go grocery shopping on weekends. | Je fais généralement les courses le week-end.
+I have to go grocery shopping before dinner. | Je dois faire les courses avant le dîner.
+I need to go grocery shopping. | Il faut que j'aille faire les courses.
+I need to pick up some groceries on my way home. | Je dois prendre quelques courses en rentrant.
+Can you pick up some groceries for me? | Tu peux me prendre quelques courses ?
+We need to get some groceries for the week. | On doit faire quelques courses pour la semaine.
+I'm going to get some groceries after work. | Je vais faire quelques courses après le travail.
+I'm going to the supermarket. | Je vais au supermarché.
+Let's go to the supermarket together. | Allons au supermarché ensemble.
+I need to buy some vegetables for dinner. | Je dois acheter des légumes pour le dîner.
+`,
+});

@@ -681,3 +681,19 @@ addPhrases("clothing", {
 The clothes shrank. | 衣服縮水了。
 `
 });
+
+// 買菜的說法
+addPhrases("food", {
+  basic: `
+I usually go grocery shopping on weekends. | 我通常週末會去買菜。
+I have to go grocery shopping before dinner. | 我得在晚餐前去採買食物。
+I need to go grocery shopping. | 我得去買菜了。
+I need to pick up some groceries on my way home. | 我回家路上需要買點食物。
+Can you pick up some groceries for me? | 你可以幫我買一些食物嗎？
+We need to get some groceries for the week. | 我們需要買一些這星期要吃的食物。
+I'm going to get some groceries after work. | 我下班後要去買點食物。
+I'm going to the supermarket. | 我要去超市。
+Let's go to the supermarket together. | 我們一起去超市吧！
+I need to buy some vegetables for dinner. | 我需要買一些蔬菜來準備晚餐。
+`
+});
