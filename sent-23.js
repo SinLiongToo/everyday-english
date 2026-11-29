@@ -336,3 +336,23 @@ Hard work beats talent, but only if you hustle. | 努力勝過天分，前提是
 Fall in love with the grind. | 愛上日復一日的努力。
 `
 });
+
+// 做事態度、處世智慧
+addPhrases("inspire", {
+  inter: `
+No effort, no progress. | 沒有努力，就沒有進步。
+He is practical and down-to-earth. | 他做事很務實，也很腳踏實地。
+We always strive for excellence in our work. | 我們始終努力讓工作成果更加出色。
+You need to persist in what you do. | 你需要對自己正在做的事情持之以恆。
+She is working hard to make progress. | 她正努力讓自己不斷進步。
+It's always wise to prepare for a rainy day. | 未雨綢繆總是明智的做法。
+Stay modest and calm, even when things go well. | 即使事情進展順利，也要保持謙虛與冷靜。
+Try to be more lenient toward others. | 試著對別人多一些寬容。
+We should be grateful for the kindness others show us. | 我們應該感謝別人對我們的善意。
+She is always ready to help others. | 她總是很樂意幫助別人。
+We need to fix the mistakes before things get worse. | 我們必須在情況惡化之前及時修正錯誤。
+Children should learn to tell right from wrong. | 孩子應該學會分辨是非。
+Be open-minded and follow good advice. | 保持開放的心態，並採納好的建議。
+A peaceful mind helps you stay focused on your goals. | 平靜的心境能幫助你專注於自己的目標。
+`
+});

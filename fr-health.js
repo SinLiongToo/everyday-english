@@ -1060,3 +1060,29 @@ How long should I take it for? | Pendant combien de temps dois-je le prendre ?
 See a doctor if it doesn't get better. | Consultez un médecin si ça ne s'améliore pas.
 `,
 });
+
+// 傷口感染的說法
+addFrench("health", {
+  words: `
+wound | la plaie | Ma plaie est infectée.
+infected | infecté | Je crois que ma coupure est infectée.
+inflamed | enflammé | Ma plaie est enflammée.
+swollen | enflé ; gonflé | Autour de ma plaie, c'est rouge et enflé.
+heal | cicatriser ; guérir | Ma plaie ne cicatrise pas bien.
+painful to touch | douloureux au toucher | C'est douloureux au toucher.
+`,
+  phrases: `
+I think my wound is infected. | Je crois que ma plaie est infectée.
+I think my cut is infected. | Je crois que ma coupure est infectée.
+My wound is infected. | Ma plaie est infectée.
+My wound is inflamed. | Ma plaie est enflammée.
+My wound is red and swollen. | Ma plaie est rouge et enflée.
+The area around my wound is red and swollen. | Autour de ma plaie, c'est rouge et enflé.
+My wound is getting worse. | Ma plaie s'aggrave.
+My pain is getting worse. | Ma douleur s'aggrave.
+My wound isn't healing properly. | Ma plaie ne cicatrise pas bien.
+It's painful to touch. | C'est douloureux au toucher.
+The area around the cut is painful to touch. | Autour de la coupure, c'est douloureux au toucher.
+I think it's getting infected. | Je crois que ça commence à s'infecter.
+`,
+});

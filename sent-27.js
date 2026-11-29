@@ -185,3 +185,21 @@ How long should I take it for? | 要吃多久？
 See a doctor if it doesn't get better. | 如果沒好轉就要去看醫生。
 `
 });
+
+// 傷口感染的說法
+addPhrases("health", {
+  inter: `
+I think my wound is infected. | 我覺得我的傷口可能感染了。
+I think my cut is infected. | 我覺得我的割傷可能感染了。
+My wound is infected. | 我的傷口感染了。
+My wound is inflamed. | 我的傷口發炎了。
+My wound is red and swollen. | 我的傷口又紅又腫。
+The area around my wound is red and swollen. | 我傷口周圍又紅又腫。
+My wound is getting worse. | 我的傷口越來越嚴重了。
+My pain is getting worse. | 我的疼痛越來越嚴重了。
+My wound isn't healing properly. | 我的傷口癒合得不太好。
+It's painful to touch. | 碰到就會痛。
+The area around the cut is painful to touch. | 傷口周圍一碰就會痛。
+I think it's getting infected. | 我覺得它好像開始感染了。
+`
+});

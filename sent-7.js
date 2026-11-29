@@ -609,3 +609,11 @@ I didn't get the verification code. | 驗證碼沒收到。
 I need to restart the router. | 路由器要重啟。
 `
 });
+
+// 大勝的說法
+addPhrases("sports", {
+  inter: `
+Our team won by a landslide. | 我們隊伍以懸殊的比分大勝。
+The game turned into a blowout. | 這場比賽最後變成了一面倒的局面。
+`
+});

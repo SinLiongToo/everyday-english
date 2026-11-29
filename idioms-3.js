@@ -328,3 +328,31 @@ outrun | 跑贏；超越 | You can't outrun a bad diet. | 💨
 slow and steady wins the race | 穩紮穩打才能贏 | Slow and steady wins the race. | 🐢
 `
 });
+
+// 傷口感染的說法
+addVocab("health", {
+  inter: `
+wound | 傷口 | My wound is infected. | 🩹
+infected | 受到感染的 | I think my cut is infected. | 🦠
+inflamed | 發炎的（不一定是感染） | My wound is inflamed. | 🔥
+swollen | 腫脹的 | The area around my wound is red and swollen. | 🎈
+heal | 癒合；復原 | My wound isn't healing properly. | 🌿
+painful to touch | 一碰就痛 | It's painful to touch. | 👆
+`
+});
+
+// 大勝的說法
+addVocab("sports", {
+  inter: `
+win by a landslide | 以壓倒性優勢獲勝 | We expect to win by a landslide. | 🏆
+blowout | 一面倒的大勝（美式口語） | The game turned into a blowout. | 💥
+`
+});
+
+// 別拖我下水
+addVocab("work", {
+  inter: `
+drag me into this | 別把我扯進來；拖我下水 | Don't drag me into this. I had nothing to do with it. | 🪢
+leave me out of it | 別算我一份；不想被牽連 | Whatever you're planning, leave me out of it. | 🙅
+`
+});

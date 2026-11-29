@@ -747,3 +747,32 @@ Hard work beats talent, but only if you hustle. | Le travail bat le talent, mais
 Fall in love with the grind. | Tombe amoureux de l'effort quotidien.
 `,
 });
+
+// 做事態度、處世智慧
+addFrench("inspire", {
+  words: `
+no effort, no progress | pas d'effort, pas de progrès | Pas d'effort, pas de progrès : alors continue à t'entraîner.
+down-to-earth | les pieds sur terre | Il est pragmatique et il a les pieds sur terre.
+strive for excellence | viser l'excellence | Nous visons toujours l'excellence dans notre travail.
+persist in what you do | persévérer dans ce que l'on fait | Tu dois persévérer dans ce que tu fais.
+hold on to your goals | garder le cap sur ses objectifs | Garde le cap sur tes objectifs, même quand c'est dur.
+lenient | indulgent | Essaie d'être plus indulgent envers les autres.
+tell right from wrong | distinguer le bien du mal | Les enfants doivent apprendre à distinguer le bien du mal.
+`,
+  phrases: `
+No effort, no progress. | Pas d'effort, pas de progrès.
+He is practical and down-to-earth. | Il est pragmatique et il a les pieds sur terre.
+We always strive for excellence in our work. | Nous visons toujours l'excellence dans notre travail.
+You need to persist in what you do. | Tu dois persévérer dans ce que tu fais.
+She is working hard to make progress. | Elle travaille dur pour progresser.
+It's always wise to prepare for a rainy day. | Il est toujours sage de prévoir les mauvais jours.
+Stay modest and calm, even when things go well. | Reste modeste et calme, même quand tout va bien.
+Try to be more lenient toward others. | Essaie d'être plus indulgent envers les autres.
+We should be grateful for the kindness others show us. | Nous devrions être reconnaissants de la gentillesse qu'on nous témoigne.
+She is always ready to help others. | Elle est toujours prête à aider les autres.
+We need to fix the mistakes before things get worse. | Il faut corriger les erreurs avant que la situation n'empire.
+Children should learn to tell right from wrong. | Les enfants doivent apprendre à distinguer le bien du mal.
+Be open-minded and follow good advice. | Sois ouvert d'esprit et suis les bons conseils.
+A peaceful mind helps you stay focused on your goals. | Un esprit apaisé t'aide à rester concentré sur tes objectifs.
+`,
+});

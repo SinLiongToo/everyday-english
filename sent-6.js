@@ -781,3 +781,12 @@ If you're dumping work on people, at least explain why. | 如果你要把工作�
 Saying yes in the meeting and doing nothing afterward is just paying lip service. | 會議上答應、會後卻什麼都不做，只是口頭說說而已。
 `
 });
+
+// 別拖我下水
+addPhrases("work", {
+  inter: `
+Don't drag me into this. I had nothing to do with it. | 別把我拖下水，這件事跟我一點關係都沒有。
+Whatever you're planning, leave me out of it. | 不管你在計畫什麼，別把我算進去。
+He messed up and tried to throw me under the bus. | 他出包了，還想把責任推給我。
+`
+});

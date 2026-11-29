@@ -948,3 +948,16 @@ If you're dumping work on people, at least explain why. | Si tu refiles du trava
 Saying yes in the meeting and doing nothing afterward is just paying lip service. | Dire oui en réunion et ne rien faire ensuite, ce ne sont que des paroles en l'air.
 `,
 });
+
+// 別拖我下水
+addFrench("work", {
+  words: `
+drag me into this | me mêler à ça | Ne me mêle pas à ça. Je n'y suis pour rien.
+leave me out of it | me laisser en dehors de ça | Quoi que tu prépares, laisse-moi en dehors de ça.
+`,
+  phrases: `
+Don't drag me into this. I had nothing to do with it. | Ne me mêle pas à ça. Je n'y suis pour rien.
+Whatever you're planning, leave me out of it. | Quoi que tu prépares, laisse-moi en dehors de ça.
+He messed up and tried to throw me under the bus. | Il a fait une bêtise et a essayé de me faire porter le chapeau.
+`,
+});

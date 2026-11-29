@@ -69,3 +69,16 @@ all or nothing | 孤注一擲；不成功便成仁 | It was all or nothing in th
 back yourself | 相信自己；給自己撐腰 | No one knows your idea better than you, so back yourself. | 🤞
 `
 });
+
+// 做事態度、處世智慧
+addVocab("inspire", {
+  inter: `
+no effort, no progress | 沒有努力，就沒有進步 | No effort, no progress, so keep practicing. | 💪
+down-to-earth | 腳踏實地；務實的 | He is practical and down-to-earth. | 🌱
+strive for excellence | 精益求精 | We always strive for excellence in our work. | 🏅
+persist in what you do | 持之以恆 | You need to persist in what you do. | 🔁
+hold on to your goals | 堅持自己的目標 | Hold on to your goals, even when it gets hard. | 🎯
+lenient | 寬容的；寬以待人 | Try to be more lenient toward others. | 🤲
+tell right from wrong | 明辨是非 | Children should learn to tell right from wrong. | ⚖️
+`
+});

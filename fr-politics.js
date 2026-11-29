@@ -660,3 +660,15 @@ Change usually comes from the bottom up. | Le changement vient généralement d'
 Democracy is messy, but it beats the alternatives. | La démocratie est désordonnée, mais elle vaut mieux que les autres systèmes.
 `,
 });
+
+// 大勝的說法
+addFrench("politics", {
+  words: `
+landslide victory | une victoire écrasante | Le candidat a remporté une victoire écrasante aux élections.
+overwhelming victory | une victoire massive | Ce fut une victoire massive pour le parti au pouvoir.
+crushing victory | une victoire éclatante | Elle a remporté une victoire éclatante sur sa rivale.
+`,
+  phrases: `
+The candidate won a landslide victory in the election. | Le candidat a remporté une victoire écrasante aux élections.
+`,
+});

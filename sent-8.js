@@ -600,3 +600,10 @@ A free press is the oxygen of democracy. | 新聞自由是民主的氧氣。
 Read widely, think critically and question everything. | 廣泛閱讀、批判性思考，並質疑一切。
 `
 });
+
+// 大勝的說法
+addPhrases("politics", {
+  inter: `
+The candidate won a landslide victory in the election. | 這位候選人在選舉中取得壓倒性勝利。
+`
+});

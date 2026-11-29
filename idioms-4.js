@@ -289,3 +289,12 @@ a leak | 洩密 | There was a leak from the White House. | 💧
 read all about it | 號外號外 | Extra! Read all about it! | 📢
 `
 });
+
+// 大勝的說法
+addVocab("politics", {
+  inter: `
+landslide victory | 壓倒性勝利 | The candidate won a landslide victory in the election. | 🗳️
+overwhelming victory | 壓倒性勝利（語氣較正式） | It was an overwhelming victory for the ruling party. | 🏛️
+crushing victory | 碾壓式大勝 | She won a crushing victory over her rival. | 💥
+`
+});

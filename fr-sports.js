@@ -662,3 +662,15 @@ Instant replay has taken some of the drama out of close calls. | Le ralenti a en
 Physical literacy should be developed from early childhood. | La littératie physique devrait se développer dès la petite enfance.
 `,
 });
+
+// 大勝的說法
+addFrench("sports", {
+  words: `
+win by a landslide | gagner haut la main | On s'attend à gagner haut la main.
+blowout | une raclée ; un match à sens unique | Le match a tourné à la raclée.
+`,
+  phrases: `
+Our team won by a landslide. | Notre équipe a gagné haut la main.
+The game turned into a blowout. | Le match a tourné à la raclée.
+`,
+});
