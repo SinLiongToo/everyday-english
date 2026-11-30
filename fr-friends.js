@@ -779,3 +779,16 @@ Things aren't exactly hunky-dory at work right now. | Ce n'est pas vraiment la j
 On the surface, everything looked hunky-dory. | En apparence, tout semblait parfait.
 `,
 });
+
+// 聽起來耳熟
+addFrench("friends", {
+  words: `
+ring a bell | dire quelque chose | Est-ce que le nom Kevin te dit quelque chose ?
+`,
+  phrases: `
+Does that ring a bell? | Ça te dit quelque chose ?
+That name rings a bell. | Ce nom me dit quelque chose.
+Sorry, it doesn't ring a bell. | Désolé, ça ne me dit rien.
+Her face rings a bell, but I can't remember where we met. | Son visage me dit quelque chose, mais je ne me souviens pas où on s'est rencontrés.
+`,
+});

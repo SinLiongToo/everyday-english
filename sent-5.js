@@ -726,3 +726,13 @@ Things aren't exactly hunky-dory at work right now. | 最近工作上其實沒�
 On the surface, everything looked hunky-dory. | 表面上看起來一切都好好的。
 `
 });
+
+// 聽起來耳熟
+addPhrases("friends", {
+  inter: `
+Does that ring a bell? | 有印象嗎？
+That name rings a bell. | 這名字聽起來很耳熟。
+Sorry, it doesn't ring a bell. | 抱歉，我沒什麼印象。
+Her face rings a bell, but I can't remember where we met. | 她看起來很眼熟，但我想不起來在哪見過。
+`
+});

@@ -372,3 +372,10 @@ addVocab("friends", {
 hunky-dory | 一切順利；好得很 | Don't worry about me, everything's hunky-dory. | 👌
 `
 });
+
+// 聽起來耳熟
+addVocab("friends", {
+  inter: `
+ring a bell | 聽起來耳熟；有點印象 | Does the name Kevin ring a bell? | 🔔
+`
+});
