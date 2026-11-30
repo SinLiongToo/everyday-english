@@ -755,3 +755,15 @@ Accepting that job offer was the kiss of death for his career. | Accepter ce pos
 The dog days of summer are the hottest time of the year. | Les jours caniculaires de l'été sont la période la plus chaude de l'année.
 `,
 });
+
+// 沒有附帶條件
+addFrench("friends", {
+  words: `
+no strings attached | sans contrepartie | Tu peux emprunter ma voiture ce week-end, sans contrepartie.
+`,
+  phrases: `
+No strings attached. | Sans contrepartie.
+He helped me move, no strings attached. | Il m'a aidé à déménager, sans rien demander en retour.
+Is this really free, with no strings attached? | C'est vraiment gratuit, sans aucune condition ?
+`,
+});

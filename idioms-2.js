@@ -350,3 +350,10 @@ dilly-dally | 拖拖拉拉；磨磨蹭蹭 | Stop dilly-dallying and finish your 
 wakey-wakey | 醒醒啦；起床啦（俏皮的叫醒） | Wakey-wakey, it's time for school! | ⏰
 `
 });
+
+// 沒有附帶條件
+addVocab("friends", {
+  inter: `
+no strings attached | 沒有附帶條件；不求回報 | You can borrow my car this weekend, no strings attached. | 🎁
+`
+});

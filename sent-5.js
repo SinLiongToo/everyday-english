@@ -698,3 +698,12 @@ Stop dilly-dallying and finish your homework. | 別再磨蹭了，趕快把作�
 Wakey-wakey, it's time for school! | 起床啦！該上學了！
 `
 });
+
+// 沒有附帶條件
+addPhrases("friends", {
+  inter: `
+No strings attached. | 沒有任何附帶條件。
+He helped me move, no strings attached. | 他幫我搬家，完全不求回報。
+Is this really free, with no strings attached? | 這真的是免費的，沒有附帶條件嗎？
+`
+});
