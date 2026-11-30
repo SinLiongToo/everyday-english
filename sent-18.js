@@ -316,3 +316,23 @@ The key won't turn. | 鑰匙轉不動。
 The ceiling is leaking. | 天花板在漏水。
 `
 });
+
+// 停水、來水
+addPhrases("repairs", {
+  basic: `
+The water is off. I can't take a shower. | 停水了，我沒辦法洗澡。
+There's no water coming out of the tap. | 水龍頭沒有水流出來。
+The water has been shut off for repairs. | 因為維修，供水已經被關掉了。
+There's a water outage in our neighborhood. | 我們這個社區停水了。
+The water supply will be interrupted tomorrow. | 明天將暫停供水。
+Do you know why the water is off? | 你知道為什麼停水了嗎？
+We don't have any water right now. | 我們現在完全沒水。
+The water will be shut off tomorrow. | 明天要停水了。
+They shut off the water for maintenance. | 他們因為維修而暫停供水。
+The water just came back on! | 剛剛來水了！
+The water is back on. | 來水了。
+The power is back on. | 來電了。
+The pipe is leaking. | 水管漏水了。
+Fix the pipes. | 修理水管。
+`
+});

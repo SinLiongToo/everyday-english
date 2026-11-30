@@ -674,3 +674,28 @@ The key won't turn. | La clé ne tourne pas.
 The ceiling is leaking. | Le plafond fuit.
 `,
 });
+
+// 停水、來水
+addFrench("repairs", {
+  words: `
+shut off | couper | Ils ont coupé l'eau pour réparer le tuyau.
+water supply | l'alimentation en eau | L'alimentation en eau est revenue à la normale.
+back on | rétabli | Le courant est rétabli après deux heures.
+`,
+  phrases: `
+The water is off. I can't take a shower. | Il n'y a plus d'eau. Je ne peux pas prendre de douche.
+There's no water coming out of the tap. | Il n'y a pas d'eau qui sort du robinet.
+The water has been shut off for repairs. | L'eau a été coupée pour des réparations.
+There's a water outage in our neighborhood. | Il y a une coupure d'eau dans notre quartier.
+The water supply will be interrupted tomorrow. | L'alimentation en eau sera interrompue demain.
+Do you know why the water is off? | Tu sais pourquoi l'eau est coupée ?
+We don't have any water right now. | On n'a pas du tout d'eau en ce moment.
+The water will be shut off tomorrow. | L'eau sera coupée demain.
+They shut off the water for maintenance. | Ils ont coupé l'eau pour l'entretien.
+The water just came back on! | L'eau vient de revenir !
+The water is back on. | L'eau est revenue.
+The power is back on. | Le courant est revenu.
+The pipe is leaking. | Le tuyau fuit.
+Fix the pipes. | Répare les tuyaux.
+`,
+});

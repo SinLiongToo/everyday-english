@@ -307,3 +307,12 @@ building code | 建築法規 | The building code requires fire exits. | 📘
 arc fault | 電弧故障 | An arc fault can start a fire inside the walls. | ⚡
 `
 });
+
+// 停水、來水
+addVocab("repairs", {
+  basic: `
+shut off | 關掉；停止供應 | They shut off the water to fix the pipe. | 🚰
+water supply | 供水 | The water supply is back to normal. | 💧
+back on | 恢復供應；重新運作 | The power is back on after two hours. | ✅
+`
+});
