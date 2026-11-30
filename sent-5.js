@@ -717,3 +717,12 @@ I usually take a nap after lunch. | 我通常午餐後會小睡一下。
 I don't have to work tomorrow, so I can sleep in. | 我明天不用上班，所以可以睡晚一點。
 `
 });
+
+// 一切順利
+addPhrases("friends", {
+  inter: `
+Everything's hunky-dory. | 一切都很順利。
+Things aren't exactly hunky-dory at work right now. | 最近工作上其實沒那麼順利。
+On the surface, everything looked hunky-dory. | 表面上看起來一切都好好的。
+`
+});

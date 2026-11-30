@@ -365,3 +365,10 @@ catch up on sleep | 補眠；把欠的睡眠補回來 | I barely slept during th
 get some extra sleep | 多睡一會兒 | I have no plans tomorrow morning. I'm going to get some extra sleep. | 🛏️
 `
 });
+
+// 一切順利
+addVocab("friends", {
+  inter: `
+hunky-dory | 一切順利；好得很 | Don't worry about me, everything's hunky-dory. | 👌
+`
+});

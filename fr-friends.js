@@ -767,3 +767,15 @@ He helped me move, no strings attached. | Il m'a aidé à déménager, sans rien
 Is this really free, with no strings attached? | C'est vraiment gratuit, sans aucune condition ?
 `,
 });
+
+// 一切順利
+addFrench("friends", {
+  words: `
+hunky-dory | au poil ; impeccable | Ne t'inquiète pas pour moi, tout est au poil.
+`,
+  phrases: `
+Everything's hunky-dory. | Tout est au poil.
+Things aren't exactly hunky-dory at work right now. | Ce n'est pas vraiment la joie au travail en ce moment.
+On the surface, everything looked hunky-dory. | En apparence, tout semblait parfait.
+`,
+});
