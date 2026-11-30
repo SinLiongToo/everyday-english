@@ -745,3 +745,18 @@ Let's go to the supermarket together. | Allons au supermarché ensemble.
 I need to buy some vegetables for dinner. | Je dois acheter des légumes pour le dîner.
 `,
 });
+
+// 厭惡某種食物
+addFrench("food", {
+  words: `
+an aversion to | une aversion pour | Enfant, j'avais une aversion pour les légumes.
+can't stand | ne pas supporter | Je ne supporte pas l'odeur du durian.
+`,
+  phrases: `
+I had an aversion to vegetables as a kid. | Enfant, j'avais une aversion pour les légumes.
+I've always had an aversion to spicy food. | J'ai toujours eu une aversion pour la nourriture épicée.
+I used to hate vegetables, but now I love them. | Avant, je détestais les légumes, mais maintenant je les adore.
+I'm not a big fan of broccoli. | Je ne suis pas fan du brocoli.
+Bitter melon is not my thing. | Le melon amer, ce n'est pas mon truc.
+`,
+});

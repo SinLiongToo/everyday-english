@@ -697,3 +697,14 @@ Let's go to the supermarket together. | 我們一起去超市吧！
 I need to buy some vegetables for dinner. | 我需要買一些蔬菜來準備晚餐。
 `
 });
+
+// 厭惡某種食物
+addPhrases("food", {
+  inter: `
+I had an aversion to vegetables as a kid. | 我小時候很排斥吃蔬菜。
+I've always had an aversion to spicy food. | 我一直都很排斥辣的食物。
+I used to hate vegetables, but now I love them. | 我以前很討厭蔬菜，但現在很喜歡。
+I'm not a big fan of broccoli. | 我不太喜歡花椰菜。
+Bitter melon is not my thing. | 苦瓜不是我的菜。
+`
+});

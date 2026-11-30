@@ -360,3 +360,11 @@ addVocab("transport", {
 miss my stop | 坐過站；錯過該下車的站 | I always miss my stop when I'm on my phone. | 🚏
 `
 });
+
+// 厭惡某種食物
+addVocab("food", {
+  inter: `
+an aversion to | 對…很反感；很排斥 | I had an aversion to vegetables when I was a kid. | 🥦
+can't stand | 受不了；很討厭 | I can't stand the smell of durian. | 🤢
+`
+});
