@@ -707,3 +707,13 @@ He helped me move, no strings attached. | 他幫我搬家，完全不求回報�
 Is this really free, with no strings attached? | 這真的是免費的，沒有附帶條件嗎？
 `
 });
+
+// 補眠
+addPhrases("family", {
+  basic: `
+I really need to catch up on sleep. | 我真的需要好好補眠了。
+I have a headache. I'm going to take a short nap. | 我有點頭痛，打算小睡一下。
+I usually take a nap after lunch. | 我通常午餐後會小睡一下。
+I don't have to work tomorrow, so I can sleep in. | 我明天不用上班，所以可以睡晚一點。
+`
+});

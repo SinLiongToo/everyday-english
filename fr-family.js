@@ -697,3 +697,17 @@ Stop dilly-dallying and finish your homework. | Arrête de traîner et finis tes
 Wakey-wakey, it's time for school! | Debout là-dedans, c'est l'heure de l'école !
 `,
 });
+
+// 補眠
+addFrench("family", {
+  words: `
+catch up on sleep | rattraper son sommeil | J'ai à peine dormi pendant le voyage d'affaires. Je dois rattraper mon sommeil ce week-end.
+get some extra sleep | dormir un peu plus | Je n'ai rien de prévu demain matin. Je vais dormir un peu plus.
+`,
+  phrases: `
+I really need to catch up on sleep. | J'ai vraiment besoin de rattraper mon sommeil.
+I have a headache. I'm going to take a short nap. | J'ai mal à la tête. Je vais faire une petite sieste.
+I usually take a nap after lunch. | Je fais généralement une sieste après le déjeuner.
+I don't have to work tomorrow, so I can sleep in. | Je ne travaille pas demain, donc je peux faire la grasse matinée.
+`,
+});

@@ -357,3 +357,11 @@ addVocab("friends", {
 no strings attached | 沒有附帶條件；不求回報 | You can borrow my car this weekend, no strings attached. | 🎁
 `
 });
+
+// 補眠
+addVocab("family", {
+  basic: `
+catch up on sleep | 補眠；把欠的睡眠補回來 | I barely slept during the business trip. I need to catch up on sleep this weekend. | 😴
+get some extra sleep | 多睡一會兒 | I have no plans tomorrow morning. I'm going to get some extra sleep. | 🛏️
+`
+});
