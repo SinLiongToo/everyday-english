@@ -379,3 +379,10 @@ addVocab("friends", {
 ring a bell | 聽起來耳熟；有點印象 | Does the name Kevin ring a bell? | 🔔
 `
 });
+
+// YOLO 人生只有一次
+addVocab("friends", {
+  inter: `
+YOLO | 你只能活一次（You only live once） | I booked a last-minute trip to Japan. YOLO! | 🤘
+`
+});

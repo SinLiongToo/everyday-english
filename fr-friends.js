@@ -792,3 +792,15 @@ Sorry, it doesn't ring a bell. | Désolé, ça ne me dit rien.
 Her face rings a bell, but I can't remember where we met. | Son visage me dit quelque chose, mais je ne me souviens pas où on s'est rencontrés.
 `,
 });
+
+// YOLO 人生只有一次
+addFrench("friends", {
+  words: `
+YOLO | YOLO ; on ne vit qu'une fois | J'ai réservé un voyage au Japon à la dernière minute. On ne vit qu'une fois !
+`,
+  phrases: `
+Just go for it. YOLO! | Fonce. On ne vit qu'une fois !
+I quit my job to travel the world. YOLO. | J'ai quitté mon boulot pour faire le tour du monde. On ne vit qu'une fois.
+YOLO isn't an excuse for bad decisions. | « On ne vit qu'une fois » n'est pas une excuse pour les mauvaises décisions.
+`,
+});

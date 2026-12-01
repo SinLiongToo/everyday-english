@@ -736,3 +736,12 @@ Sorry, it doesn't ring a bell. | 抱歉，我沒什麼印象。
 Her face rings a bell, but I can't remember where we met. | 她看起來很眼熟，但我想不起來在哪見過。
 `
 });
+
+// YOLO 人生只有一次
+addPhrases("friends", {
+  inter: `
+Just go for it. YOLO! | 放手去做吧，人生只有一次！
+I quit my job to travel the world. YOLO. | 我辭職去環遊世界了，人生只有一次嘛。
+YOLO isn't an excuse for bad decisions. | 「人生只有一次」不是做錯決定的藉口。
+`
+});
