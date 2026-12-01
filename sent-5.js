@@ -745,3 +745,22 @@ I quit my job to travel the world. YOLO. | 我辭職去環遊世界了，人生�
 YOLO isn't an excuse for bad decisions. | 「人生只有一次」不是做錯決定的藉口。
 `
 });
+
+// 感情與交友用語
+addPhrases("friends", {
+  inter: `
+He ghosted me after our second date. | 我們第二次約會後，他就突然消失、不再聯絡我了。
+She left me on read all weekend. | 她整個週末都已讀不回我。
+Don't bail on me at the last minute. | 不要在最後一刻放我鴿子。
+I felt like a third wheel at their dinner. | 跟他們一起吃飯時，我覺得自己根本就是電燈泡。
+Stop trying to guilt-trip me into saying yes. | 不要再用讓我愧疚的方式逼我答應了。
+She friend-zoned him. | 她只把他當朋友。
+He stood me up last night. | 他昨晚約好要見面，結果卻沒出現。
+We met at a party and hit it off immediately. | 我們在派對上認識，馬上就一拍即合。
+I've had a crush on him for years. | 我暗戀他好幾年了。
+I tried to play it cool when I saw him. | 看到他的時候，我努力裝作若無其事。
+We used to be close, but we've drifted apart. | 我們以前很要好，但現在已經漸漸疏遠了。
+They had a big argument, but they made up. | 他們大吵了一架，不過後來又和好了。
+I didn't expect to catch feelings for him. | 我沒想到自己竟然會對他動真情。
+`
+});

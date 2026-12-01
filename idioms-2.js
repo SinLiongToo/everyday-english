@@ -386,3 +386,14 @@ addVocab("friends", {
 YOLO | 你只能活一次（You only live once） | I booked a last-minute trip to Japan. YOLO! | 🤘
 `
 });
+
+// 感情與交友用語
+addVocab("friends", {
+  inter: `
+leave someone on read | 已讀不回 | It's rude to leave someone on read for days. | 📱
+guilt-trip | 用罪惡感逼人妥協；情緒勒索 | Don't guilt-trip me into going to the party. | 😔
+friend-zone | 只把某人當朋友 | I'm afraid she's going to friend-zone me. | 🙅
+catch feelings | 動了真感情 | We agreed to keep it casual, but I started to catch feelings. | 💘
+play it cool | 故作鎮定；裝作不在意 | He's walking over here. Just play it cool. | 😎
+`
+});

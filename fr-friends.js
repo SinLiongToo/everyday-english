@@ -804,3 +804,29 @@ I quit my job to travel the world. YOLO. | J'ai quitté mon boulot pour faire le
 YOLO isn't an excuse for bad decisions. | « On ne vit qu'une fois » n'est pas une excuse pour les mauvaises décisions.
 `,
 });
+
+// 感情與交友用語
+addFrench("friends", {
+  words: `
+leave someone on read | laisser quelqu'un en vu | C'est impoli de laisser quelqu'un en vu pendant des jours.
+guilt-trip | culpabiliser | Ne me culpabilise pas pour que j'aille à la fête.
+friend-zone | mettre dans la friend zone | J'ai peur qu'elle me mette dans la friend zone.
+catch feelings | tomber amoureux ; s'attacher | On avait dit que ce serait juste pour s'amuser, mais j'ai commencé à m'attacher.
+play it cool | jouer les indifférents | Il vient par ici. Fais comme si de rien n'était.
+`,
+  phrases: `
+He ghosted me after our second date. | Il m'a ghosté après notre deuxième rendez-vous.
+She left me on read all weekend. | Elle m'a laissé en vu tout le week-end.
+Don't bail on me at the last minute. | Ne me lâche pas à la dernière minute.
+I felt like a third wheel at their dinner. | Je me sentais de trop à leur dîner.
+Stop trying to guilt-trip me into saying yes. | Arrête d'essayer de me culpabiliser pour que je dise oui.
+She friend-zoned him. | Elle l'a mis dans la friend zone.
+He stood me up last night. | Il m'a posé un lapin hier soir.
+We met at a party and hit it off immediately. | On s'est rencontrés à une fête et le courant est passé tout de suite.
+I've had a crush on him for years. | J'ai le béguin pour lui depuis des années.
+I tried to play it cool when I saw him. | J'ai essayé de rester détendue quand je l'ai vu.
+We used to be close, but we've drifted apart. | On était proches, mais on s'est éloignés.
+They had a big argument, but they made up. | Ils se sont violemment disputés, mais ils se sont réconciliés.
+I didn't expect to catch feelings for him. | Je ne m'attendais pas à tomber amoureuse de lui.
+`,
+});
