@@ -760,3 +760,21 @@ I'm not a big fan of broccoli. | Je ne suis pas fan du brocoli.
 Bitter melon is not my thing. | Le melon amer, ce n'est pas mon truc.
 `,
 });
+
+// 汽水沒氣了
+addFrench("food", {
+  words: `
+flat | éventé | Ce soda a un goût éventé.
+go flat | s'éventer | Ferme la bouteille, sinon le coca va s'éventer.
+lose its fizz | perdre ses bulles | L'eau pétillante peut perdre ses bulles en quelques heures.
+`,
+  phrases: `
+The soda is flat. | Le soda est éventé.
+This soda tastes flat. I'm going to get another one. | Ce soda a un goût éventé. Je vais en prendre un autre.
+The soda has gone flat. | Le soda s'est éventé.
+You left the soda open all night. It's gone flat. | Tu as laissé le soda ouvert toute la nuit. Il s'est éventé.
+It's lost its fizz. | Il n'a plus de bulles.
+I prefer my soda fresh. I don't like it when it loses its fizz. | Je préfère mon soda bien frais. Je n'aime pas quand il perd ses bulles.
+My soda has gone flat! | Mon soda s'est éventé !
+`,
+});

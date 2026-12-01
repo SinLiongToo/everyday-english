@@ -368,3 +368,12 @@ an aversion to | 對…很反感；很排斥 | I had an aversion to vegetables w
 can't stand | 受不了；很討厭 | I can't stand the smell of durian. | 🤢
 `
 });
+
+// 汽水沒氣了
+addVocab("food", {
+  inter: `
+flat | （汽水）沒氣的；走氣的 | This soda tastes flat. | 🥤
+go flat | 變得沒氣 | Close the bottle or the cola will go flat. | 🫧
+lose its fizz | 失去氣泡 | Sparkling water can lose its fizz in a few hours. | 💨
+`
+});

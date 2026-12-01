@@ -708,3 +708,16 @@ I'm not a big fan of broccoli. | 我不太喜歡花椰菜。
 Bitter melon is not my thing. | 苦瓜不是我的菜。
 `
 });
+
+// 汽水沒氣了
+addPhrases("food", {
+  inter: `
+The soda is flat. | 汽水沒氣了。
+This soda tastes flat. I'm going to get another one. | 這瓶汽水喝起來沒氣了，我再去拿一瓶。
+The soda has gone flat. | 汽水已經沒氣了。
+You left the soda open all night. It's gone flat. | 你讓汽水開著放了一整晚，現在都沒氣了。
+It's lost its fizz. | 它已經沒有氣泡了。
+I prefer my soda fresh. I don't like it when it loses its fizz. | 我比較喜歡新鮮有氣泡的汽水，不喜歡它變得沒氣。
+My soda has gone flat! | 我的汽水已經沒氣了！
+`
+});
