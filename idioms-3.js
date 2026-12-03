@@ -401,3 +401,24 @@ rehydration salts | 口服補水鹽 | Mix the rehydration salts with clean water
 chills | 發冷；畏寒 | I have a fever and chills. | 🥶
 `
 });
+
+// 向醫生描述疼痛
+addVocab("health", {
+  inter: `
+dull | （痛）悶悶的 | It's a dull pain, not a sharp one. | 😶
+throbbing | 一抽一抽地痛 | I have a throbbing headache. | 💓
+stabbing | 像刀刺般的 | I feel a stabbing pain in my chest. | 🔪
+burning | 灼熱的；燒灼般的 | There's a burning feeling when I swallow. | 🔥
+cramping | 絞痛的 | I've had cramping in my stomach since lunch. | 🌀
+aching | 痠痛的 | My aching legs need a rest. | 🦵
+tingling | 刺麻的 | I feel tingling in my fingers. | ✨
+numb | 麻木的 | My foot went numb after sitting too long. | 🧊
+short of breath | 喘不過氣；呼吸急促 | I get short of breath when I climb stairs. | 😮‍💨
+pain scale | 疼痛指數 | On a pain scale of 1 to 10, how bad is it? | 📊
+constant | 一直持續的 | The pain is constant. It never goes away. | ⏳
+on and off | 時好時壞；斷斷續續 | My back has been hurting on and off for weeks. | 🔁
+ER | 急診室（emergency room） | We took him to the ER last night. | 🏥
+blood thinners | 抗凝血藥 | Tell the dentist if you take blood thinners. | 💊
+pass out | 昏倒；暈過去 | Sit down before you pass out! | 😵
+`
+});

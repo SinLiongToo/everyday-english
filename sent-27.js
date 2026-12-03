@@ -243,3 +243,23 @@ It hurts in my lower abdomen. | 我下腹會痛。
 Do you have anything for an upset stomach? | 有治腸胃不適的藥嗎？
 `
 });
+
+// 向醫生描述疼痛
+addPhrases("health", {
+  inter: `
+It's a stabbing pain. | 像刀刺的痛。
+It's throbbing. | 一抽一抽地痛。
+It's a burning pain. | 灼熱的痛。
+The pain spreads to my back. | 痛到背後。
+It hurts when I breathe. | 呼吸會痛。
+It hurts when I press here. | 壓這裡會痛。
+I can't put weight on it. | 腳不能踩地。
+It started an hour ago. | 一小時前開始痛。
+It's an 8 out of 10. | 痛到 8 分。
+It woke me up last night. | 昨晚痛到醒來。
+I feel like I'm going to pass out. | 我快昏倒了。
+I can't stop throwing up. | 我一直吐。
+I'm short of breath. | 我喘不過氣。
+I'm on blood thinners. | 我在吃抗凝血藥。
+`
+});

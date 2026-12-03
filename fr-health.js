@@ -1163,3 +1163,40 @@ It hurts in my lower abdomen. | J'ai mal au bas-ventre.
 Do you have anything for an upset stomach? | Vous avez quelque chose pour l'estomac dérangé ?
 `,
 });
+
+// 向醫生描述疼痛
+addFrench("health", {
+  words: `
+dull | sourd | C'est une douleur sourde, pas aiguë.
+throbbing | lancinant | J'ai un mal de tête lancinant.
+stabbing | en coup de poignard | Je ressens une douleur en coup de poignard dans la poitrine.
+burning | une brûlure | J'ai une sensation de brûlure quand j'avale.
+cramping | des crampes | J'ai des crampes à l'estomac depuis le déjeuner.
+aching | douloureux ; courbaturé | Mes jambes courbaturées ont besoin de repos.
+tingling | des picotements | J'ai des picotements dans les doigts.
+numb | engourdi | J'ai le pied engourdi après être resté assis trop longtemps.
+short of breath | essoufflé | Je suis essoufflé quand je monte les escaliers.
+pain scale | l'échelle de la douleur | Sur une échelle de la douleur de 1 à 10, à quel point ça fait mal ?
+constant | constant | La douleur est constante. Elle ne disparaît jamais.
+on and off | par intermittence | J'ai mal au dos par intermittence depuis des semaines.
+ER | les urgences | On l'a emmené aux urgences hier soir.
+blood thinners | les anticoagulants | Dis-le au dentiste si tu prends des anticoagulants.
+pass out | s'évanouir | Assieds-toi avant de t'évanouir !
+`,
+  phrases: `
+It's a stabbing pain. | C'est une douleur en coup de poignard.
+It's throbbing. | Ça lance.
+It's a burning pain. | C'est une douleur de brûlure.
+The pain spreads to my back. | La douleur irradie dans le dos.
+It hurts when I breathe. | J'ai mal quand je respire.
+It hurts when I press here. | J'ai mal quand j'appuie ici.
+I can't put weight on it. | Je ne peux pas m'appuyer dessus.
+It started an hour ago. | Ça a commencé il y a une heure.
+It's an 8 out of 10. | C'est un 8 sur 10.
+It woke me up last night. | Ça m'a réveillé la nuit dernière.
+I feel like I'm going to pass out. | J'ai l'impression que je vais m'évanouir.
+I can't stop throwing up. | Je n'arrête pas de vomir.
+I'm short of breath. | Je suis essoufflé.
+I'm on blood thinners. | Je prends des anticoagulants.
+`,
+});
