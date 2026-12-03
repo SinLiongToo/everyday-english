@@ -683,3 +683,20 @@ addFrench("clothing", {
 The clothes shrank. | Les vêtements ont rétréci.
 `,
 });
+
+// 衣服走樣、勾紗、抽絲
+addFrench("clothing", {
+  words: `
+out of shape | déformé | Mon pull préféré est déformé.
+stretched out | détendu | Ce t-shirt est complètement détendu.
+lose its shape | se déformer | Suspends la veste avec soin, sinon elle va se déformer.
+snag | accrocher | Fais attention à ne pas accrocher ton pull à la fermeture éclair.
+have a run | avoir une maille filée | J'ai une maille filée à mon collant.
+`,
+  phrases: `
+The neckline has stretched out. | L'encolure s'est détendue.
+This dress has lost its shape after washing. | Cette robe s'est déformée au lavage.
+My sweater got snagged on the zipper. | Mon pull s'est accroché à la fermeture éclair.
+My tights have a run in them. | Mon collant est filé.
+`,
+});

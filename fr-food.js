@@ -816,3 +816,13 @@ My mom completely ignored the fact that her homemade sesame oil chicken contains
 Whenever the temperature drops below 18 degrees, every mutton hotpot joint suddenly transforms into an impromptu outdoor reunion. | Dès que la température passe sous les 18 degrés, chaque restaurant de fondue de mouton se transforme soudain en grande réunion improvisée en plein air.
 `,
 });
+
+// 食量很大
+addFrench("food", {
+  words: `
+eat like a horse | manger comme quatre | Les ados mangent comme quatre.
+`,
+  phrases: `
+He eats like a horse. | Il mange comme quatre.
+`,
+});

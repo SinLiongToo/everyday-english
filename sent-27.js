@@ -203,3 +203,43 @@ The area around the cut is painful to touch. | 傷口周圍一碰就會痛。
 I think it's getting infected. | 我覺得它好像開始感染了。
 `
 });
+
+// 身體哪裡痛
+addPhrases("health", {
+  basic: `
+My head is pounding. | 頭痛到快炸開。
+My stomach is killing me. | 肚子痛死了。
+My throat is scratchy. | 喉嚨刺刺癢癢的。
+I threw out my back. | 我閃到腰了。
+I have a crick in my neck. | 我落枕了。
+My chest feels tight. | 胸口悶悶的。
+I have heartburn. | 我胃灼熱、火燒心。
+My eyes are red and watery. | 眼睛又紅又流淚。
+I have period cramps. | 我經痛。
+My joints ache. | 我關節痠痛。
+I feel achy all over. | 我全身痠痛。
+I have a migraine. | 我偏頭痛。
+I have a stiff neck. | 我脖子僵硬。
+My neck is so stiff that I can barely look over my shoulder. | 我的脖子僵硬得很，幾乎沒辦法轉頭往後看。
+I must have slept funny. My neck really hurts. | 我可能睡姿不太對，現在脖子真的很痛。
+I think I pulled a muscle in my neck. It hurts whenever I move. | 我覺得脖子肌肉拉傷了，每次活動都會痛。
+My neck is killing me today. I can't even turn my head. | 我今天脖子痛死了，連頭都沒辦法轉。
+My back is killing me. | 我的背痛死了。
+My feet are killing me. | 我的腳快痛死了。
+I'm feeling a bit under the weather today. | 我今天感覺有點不舒服。
+Do you feel better now? | 你現在有好一點了嗎？
+I hope you feel better soon. | 希望你早點好起來。
+`
+});
+
+// 腸胃不舒服
+addPhrases("health", {
+  inter: `
+I feel bloated. | 我覺得胃脹氣。
+I can't stop burping. | 我一直打嗝。
+It's a sharp pain, not a dull ache. | 是刺痛，不是隱隱作痛。
+It comes and goes. | 時痛時不痛。
+It hurts in my lower abdomen. | 我下腹會痛。
+Do you have anything for an upset stomach? | 有治腸胃不適的藥嗎？
+`
+});

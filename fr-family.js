@@ -711,3 +711,22 @@ I usually take a nap after lunch. | Je fais généralement une sieste après le 
 I don't have to work tomorrow, so I can sleep in. | Je ne travaille pas demain, donc je peux faire la grasse matinée.
 `,
 });
+
+// 睡不好、失眠
+addFrench("family", {
+  words: `
+trouble sleeping | avoir du mal à dormir | J'ai du mal à dormir ces temps-ci.
+fall asleep | s'endormir | Je m'endors toujours sur le canapé.
+awake | éveillé | Le bébé est resté éveillé toute la nuit.
+`,
+  phrases: `
+I had trouble sleeping last night because it was too hot. | J'ai eu du mal à dormir la nuit dernière parce qu'il faisait trop chaud.
+I couldn't fall asleep. | Je n'arrivais pas à m'endormir.
+I was exhausted, but I couldn't fall asleep. | J'étais épuisé, mais je n'arrivais pas à m'endormir.
+I was awake all night worrying about the exam. | J'ai passé la nuit éveillé à m'inquiéter pour l'examen.
+I didn't get any sleep. | Je n'ai pas dormi du tout.
+I didn't get any sleep before my flight. | Je n'ai pas fermé l'œil avant mon vol.
+I suffer from insomnia. | Je souffre d'insomnie.
+He suffers from insomnia and often wakes up during the night. | Il souffre d'insomnie et se réveille souvent pendant la nuit.
+`,
+});

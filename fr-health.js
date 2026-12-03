@@ -1086,3 +1086,80 @@ The area around the cut is painful to touch. | Autour de la coupure, c'est doulo
 I think it's getting infected. | Je crois que ça commence à s'infecter.
 `,
 });
+
+// 身體哪裡痛
+addFrench("health", {
+  words: `
+pounding | qui cogne | J'ai la tête qui cogne.
+killing me | faire un mal de chien | Mon ventre me fait un mal de chien.
+scratchy | qui gratte | J'ai la gorge qui gratte.
+throw out your back | se bloquer le dos | Plie les jambes pour soulever, comme ça tu ne te bloqueras pas le dos.
+crick | le torticolis | J'ai un torticolis.
+stiff neck | la nuque raide | Je me suis réveillé avec la nuque raide.
+sleep funny | dormir dans une mauvaise position | Si tu dors dans une mauvaise position, tu peux avoir mal au cou le lendemain.
+pull a muscle | se froisser un muscle | Échauffe-toi d'abord pour ne pas te froisser un muscle.
+chest feels tight | avoir la poitrine serrée | J'ai la poitrine serrée quand je monte les escaliers.
+watery | larmoyant | J'ai les yeux rouges et larmoyants.
+period cramps | les douleurs de règles | Elle est restée à la maison à cause de ses douleurs de règles.
+ache | faire mal | J'ai mal aux articulations quand il pleut.
+achy | courbaturé | J'ai des courbatures partout.
+`,
+  phrases: `
+My head is pounding. | J'ai la tête qui cogne.
+My stomach is killing me. | Mon ventre me fait un mal de chien.
+My throat is scratchy. | J'ai la gorge qui gratte.
+I threw out my back. | Je me suis bloqué le dos.
+I have a crick in my neck. | J'ai un torticolis.
+My chest feels tight. | J'ai la poitrine serrée.
+I have heartburn. | J'ai des brûlures d'estomac.
+My eyes are red and watery. | J'ai les yeux rouges et larmoyants.
+I have period cramps. | J'ai des douleurs de règles.
+My joints ache. | J'ai mal aux articulations.
+I feel achy all over. | J'ai des courbatures partout.
+I have a migraine. | J'ai une migraine.
+I have a stiff neck. | J'ai la nuque raide.
+My neck is so stiff that I can barely look over my shoulder. | J'ai la nuque si raide que je peux à peine regarder par-dessus mon épaule.
+I must have slept funny. My neck really hurts. | J'ai dû dormir dans une mauvaise position. J'ai vraiment mal au cou.
+I think I pulled a muscle in my neck. It hurts whenever I move. | Je crois que je me suis froissé un muscle du cou. J'ai mal dès que je bouge.
+My neck is killing me today. I can't even turn my head. | J'ai un mal de cou terrible aujourd'hui. Je ne peux même pas tourner la tête.
+My back is killing me. | J'ai un mal de dos terrible.
+My feet are killing me. | J'ai les pieds en compote.
+I'm feeling a bit under the weather today. | Je ne me sens pas très bien aujourd'hui.
+Do you feel better now? | Tu te sens mieux maintenant ?
+I hope you feel better soon. | J'espère que tu iras vite mieux.
+`,
+});
+
+// 腸胃不舒服
+addFrench("health", {
+  words: `
+bloated | ballonné | Je me sens ballonné après ce gros déjeuner.
+nauseous | nauséeux | La balade en bateau m'a donné la nausée.
+gassy | avoir des gaz | Les haricots me donnent des gaz.
+queasy | barbouillé | Je me sens un peu barbouillé ce matin.
+acid reflux | le reflux acide | La nourriture épicée me donne du reflux acide.
+upset stomach | l'estomac dérangé | J'ai l'estomac dérangé.
+constipated | constipé | Mange plus de fibres si tu es constipé.
+dry heaving | avoir des haut-le-cœur | Il avait des haut-le-cœur après le long trajet en bus.
+stomach cramps | les crampes d'estomac | J'ai eu des crampes d'estomac toute la nuit.
+stomach bug | la gastro | Il y a une gastro qui circule.
+loss of appetite | la perte d'appétit | La perte d'appétit peut être un signe de stress.
+sharp pain | la douleur aiguë | Je ressens une douleur aiguë au côté.
+dull ache | la douleur sourde | J'ai une douleur sourde dans le bas du dos.
+comes and goes | aller et venir | La douleur va et vient.
+pass gas | avoir des gaz | Il est normal d'avoir des gaz après une opération.
+bloody stool | du sang dans les selles | Consulte un médecin tout de suite si tu remarques du sang dans les selles.
+dehydrated | déshydraté | Bois de l'eau pour ne pas être déshydraté.
+antacid | l'antiacide | Prends un antiacide contre les brûlures d'estomac.
+rehydration salts | les sels de réhydratation | Mélange les sels de réhydratation avec de l'eau propre.
+chills | les frissons | J'ai de la fièvre et des frissons.
+`,
+  phrases: `
+I feel bloated. | Je me sens ballonné.
+I can't stop burping. | Je n'arrête pas de roter.
+It's a sharp pain, not a dull ache. | C'est une douleur aiguë, pas une douleur sourde.
+It comes and goes. | Ça va et ça vient.
+It hurts in my lower abdomen. | J'ai mal au bas-ventre.
+Do you have anything for an upset stomach? | Vous avez quelque chose pour l'estomac dérangé ?
+`,
+});

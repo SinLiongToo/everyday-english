@@ -356,3 +356,48 @@ drag me into this | 別把我扯進來；拖我下水 | Don't drag me into this.
 leave me out of it | 別算我一份；不想被牽連 | Whatever you're planning, leave me out of it. | 🙅
 `
 });
+
+// 身體哪裡痛
+addVocab("health", {
+  basic: `
+pounding | 一陣陣抽痛的 | My head is pounding. | 🤕
+killing me | 痛死了（口語） | My stomach is killing me. | 😫
+scratchy | （喉嚨）刺刺癢癢的 | My throat is scratchy. | 🗣️
+throw out your back | 閃到腰 | Lift with your legs so you don't throw out your back. | 🔙
+crick | 落枕；（脖子）扭到 | I have a crick in my neck. | 😣
+stiff neck | 脖子僵硬 | I woke up with a stiff neck. | 🧣
+sleep funny | 睡姿不對（睡到落枕） | If you sleep funny, your neck may hurt the next day. | 🛏️
+pull a muscle | 肌肉拉傷 | Warm up first so you don't pull a muscle. | 💪
+chest feels tight | 胸口悶悶的 | My chest feels tight when I climb stairs. | 🫁
+watery | 流淚的；水汪汪的 | My eyes are red and watery. | 💧
+period cramps | 經痛 | She stayed home because of period cramps. | 🩸
+ache | 痠痛；隱隱作痛 | My joints ache when it rains. | 🦴
+achy | 全身痠痛的 | I feel achy all over. | 🥴
+`
+});
+
+// 腸胃不舒服
+addVocab("health", {
+  inter: `
+bloated | 胃脹氣；肚子脹 | I feel bloated after that huge lunch. | 🎈
+nauseous | 噁心；想吐 | The boat ride made me feel nauseous. | 🤢
+gassy | 肚子很多氣 | Beans make me gassy. | 💨
+queasy | 有點想吐；反胃 | I feel a bit queasy this morning. | 🥴
+acid reflux | 胃酸逆流 | Spicy food gives me acid reflux. | 🔥
+upset stomach | 腸胃不適 | I have an upset stomach. | 😖
+constipated | 便秘的 | Eat more fiber if you're constipated. | 🚽
+dry heaving | 乾嘔 | He was dry heaving after the long bus ride. | 😮‍💨
+stomach cramps | 腹部絞痛 | I've had stomach cramps all night. | 🌀
+stomach bug | 腸胃炎（口語） | There's a stomach bug going around. | 🦠
+loss of appetite | 沒胃口；食慾不振 | Loss of appetite can be a sign of stress. | 🍽️
+sharp pain | 刺痛 | I feel a sharp pain in my side. | ⚡
+dull ache | 隱隱作痛 | There's a dull ache in my lower back. | 😐
+comes and goes | 時痛時不痛；時有時無 | The pain comes and goes. | 🔁
+pass gas | 放屁（較禮貌的說法） | It's normal to pass gas after surgery. | 💨
+bloody stool | 血便 | See a doctor right away if you notice bloody stool. | 🩸
+dehydrated | 脫水的 | Drink water so you don't get dehydrated. | 🥤
+antacid | 胃藥（制酸劑） | Take an antacid for heartburn. | 💊
+rehydration salts | 口服補水鹽 | Mix the rehydration salts with clean water. | 🧂
+chills | 發冷；畏寒 | I have a fever and chills. | 🥶
+`
+});

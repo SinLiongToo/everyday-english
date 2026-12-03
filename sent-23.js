@@ -356,3 +356,40 @@ Be open-minded and follow good advice. | 保持開放的心態，並採納好的
 A peaceful mind helps you stay focused on your goals. | 平靜的心境能幫助你專注於自己的目標。
 `
 });
+
+// 安慰鼓勵的話
+addPhrases("inspire", {
+  basic: `
+Things will work out. | 事情總會有辦法解決的。
+It'll work out. | 會好起來的。
+Don't beat yourself up. | 別太自責。
+It happens. | 這種事難免。
+You did your best. | 你已經盡力了。
+Take it easy. | 別太緊繃。
+You'll figure it out. | 你會想到辦法的。
+You got this! I believe in you. | 你一定可以的！我相信你。
+Just do it! Don't be afraid. | 勇敢去做吧！不要害怕。
+`
+});
+
+// 勵志短句
+addPhrases("inspire", {
+  adv: `
+Cease to struggle and you cease to live. | 生命不止，奮鬥不息。
+You can't please everyone. | 你不可能取悅所有人。
+Sow nothing, reap nothing. | 春不播，秋不收。
+Keep on going and never give up. | 勇往直前，決不放棄。
+Time and tide wait for no man. | 歲月不待人。
+After all, tomorrow is another day. | 不管怎樣，明天又是新的一天。
+An idle youth, a needy age. | 少壯不努力，老大徒傷悲。
+A single spark can start a prairie fire. | 星星之火，可以燎原。
+What pains us trains us. | 使我們痛苦的東西，正在鍛造我們。
+The only way out is through. | 唯一的出路，就是勇往直前。
+Every single day counts. | 每一天都很重要。
+It's okay to not be okay. | 不好也沒關係。
+Things change, roll with them. | 世事無常，隨遇而安。
+While there's life, there's hope. | 一息若存，希望不滅。
+Give it time, let it pass. | 給時間時間，讓過去過去。
+Wander where the WiFi is weak. | 去訊號弱的地方漫遊。
+`
+});

@@ -764,3 +764,46 @@ They had a big argument, but they made up. | 他們大吵了一架，不過後�
 I didn't expect to catch feelings for him. | 我沒想到自己竟然會對他動真情。
 `
 });
+
+// 睡不好、失眠
+addPhrases("family", {
+  basic: `
+I had trouble sleeping last night because it was too hot. | 我昨晚因為天氣太熱，一直睡不好。
+I couldn't fall asleep. | 我一直無法入睡。
+I was exhausted, but I couldn't fall asleep. | 我明明累壞了，卻怎麼也睡不著。
+I was awake all night worrying about the exam. | 我整晚都因為擔心考試而睡不著。
+I didn't get any sleep. | 我完全沒睡到。
+I didn't get any sleep before my flight. | 搭飛機前，我整晚都沒睡。
+I suffer from insomnia. | 我長期受失眠困擾。
+He suffers from insomnia and often wakes up during the night. | 他長期受到失眠困擾，而且經常半夜醒來。
+`
+});
+
+// 超簡單／很難的說法
+addPhrases("friends", {
+  inter: `
+Easy peasy, lemon squeezy! | 超簡單的啦！
+Don't worry, it's in the bag. | 別擔心，十拿九穩了。
+Nailed it! | 成功了！
+`
+});
+
+// 日常口語回應
+addPhrases("friends", {
+  inter: `
+This is a deal breaker. | 這是底線問題。
+I'm just messing with you. | 我只是在逗你啦。
+He should be sweating bullets. | 他一定緊張得要命。
+The project is finished. I'm home free now. | 專案終於完成了，我總算可以鬆一口氣了。
+Say no more. I get it. | 不用多說了，我懂了。
+I feel you. I know how hard it is. | 我懂你的感受，我知道這有多難。
+I didn't mean to upset you. No hard feelings, okay? | 我不是故意讓你不高興的，別放在心上，好嗎？
+Forget it! I'm not going to help you this time. | 想都別想！這次我不會幫你了。
+Slow down! You're talking too fast. | 慢一點！你說得太快了。
+The movie was not bad. | 這部電影還不錯。
+Are you game? | 你要一起來嗎？
+That was a close call. | 好險！
+Stop trying to deceive me. I'm on to you. | 別再想騙我了，我早就看穿你了。
+What's it to you if I go out tonight? | 我今晚要不要出門，關你什麼事？
+`
+});

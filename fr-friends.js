@@ -830,3 +830,72 @@ They had a big argument, but they made up. | Ils se sont violemment disputés, m
 I didn't expect to catch feelings for him. | Je ne m'attendais pas à tomber amoureuse de lui.
 `,
 });
+
+// 超簡單／很難的說法
+addFrench("friends", {
+  words: `
+easy peasy | fastoche | Ce puzzle, c'est fastoche.
+child's play | un jeu d'enfant | Pour une cheffe comme elle, cette recette est un jeu d'enfant.
+easy as pie | simple comme bonjour | Réparer l'imprimante, c'était simple comme bonjour.
+cakewalk | une promenade de santé | Le premier tour était une promenade de santé.
+nothing to it | rien de plus simple | Appuie juste sur ce bouton. Rien de plus simple.
+in the bag | dans la poche | Détends-toi, l'affaire est dans la poche.
+plain sailing | comme sur des roulettes | Une fois le permis obtenu, tout a marché comme sur des roulettes.
+easy money | de l'argent facile | Vendre de vieux livres en ligne, c'est de l'argent facile.
+second nature | une seconde nature | Après un mois, taper en anglais est devenu une seconde nature.
+like clockwork | réglé comme une horloge | Ici, les trains sont réglés comme une horloge.
+a cinch | du gâteau | Installer l'appli, c'est du gâteau.
+too easy | pas de souci | Tu peux me prendre un café ? Pas de souci !
+tough nut to crack | un vrai casse-tête | Ce problème de maths est un vrai casse-tête.
+easier said than done | plus facile à dire qu'à faire | Arrêter le sucre, c'est plus facile à dire qu'à faire.
+breeze through | passer haut la main | Elle va passer l'entretien haut la main.
+ace it | cartonner | Tu as bien révisé. Tu vas cartonner !
+nailed it | assurer | Tu as assuré ! Ce discours était parfait.
+home and dry | tiré d'affaire | Encore un examen et on est tirés d'affaire.
+a doddle | du gâteau | Le permis de conduire, c'était du gâteau.
+`,
+  phrases: `
+Easy peasy, lemon squeezy! | Fastoche !
+Don't worry, it's in the bag. | T'inquiète, c'est dans la poche.
+Nailed it! | Réussi !
+`,
+});
+
+// 日常口語回應
+addFrench("friends", {
+  words: `
+deal breaker | rédhibitoire | Fumer, c'est rédhibitoire pour moi.
+messing with you | faire marcher | Détends-toi, je te fais marcher.
+sweat bullets | suer à grosses gouttes | Je sue toujours à grosses gouttes avant un entretien d'embauche.
+home free | tiré d'affaire | Une fois ce rapport terminé, je suis tiré d'affaire.
+I feel you | je te comprends | Je te comprends. Les lundis sont durs.
+forget it | laisse tomber | Laisse tomber. Ce n'est pas important.
+let go | lâcher prise | Il est temps de lâcher prise avec le passé.
+my age | mon âge | Il a mon âge, donc on a beaucoup de points communs.
+Are you game? | Partant ? | On va faire de la randonnée demain. Partant ?
+what a pity | quel dommage | Quel dommage ! J'ai raté le bus.
+do me a favor | rends-moi un service | Rends-moi un service et passe-moi le sel.
+help yourself | sers-toi | Sers-toi, il y a des snacks.
+fine by me | ça me va | Sept heures ? Ça me va.
+in big trouble | dans de beaux draps | Si elle l'apprend, tu vas être dans de beaux draps.
+how dare you | comment oses-tu | Comment oses-tu me parler comme ça ?
+on to you | voir clair dans ton jeu | Arrête de mentir. Je vois clair dans ton jeu.
+a close call | il était moins une | Cette voiture a failli nous renverser. Il était moins une !
+`,
+  phrases: `
+This is a deal breaker. | C'est rédhibitoire.
+I'm just messing with you. | Je te fais marcher, c'est tout.
+He should be sweating bullets. | Il doit suer à grosses gouttes.
+The project is finished. I'm home free now. | Le projet est terminé. Je suis enfin tiré d'affaire.
+Say no more. I get it. | N'en dis pas plus. J'ai compris.
+I feel you. I know how hard it is. | Je te comprends. Je sais à quel point c'est dur.
+I didn't mean to upset you. No hard feelings, okay? | Je ne voulais pas te blesser. Sans rancune, d'accord ?
+Forget it! I'm not going to help you this time. | N'y compte pas ! Cette fois, je ne vais pas t'aider.
+Slow down! You're talking too fast. | Doucement ! Tu parles trop vite.
+The movie was not bad. | Le film n'était pas mal.
+Are you game? | Partant ?
+That was a close call. | Il était moins une.
+Stop trying to deceive me. I'm on to you. | Arrête d'essayer de me tromper. Je vois clair dans ton jeu.
+What's it to you if I go out tonight? | Qu'est-ce que ça peut te faire si je sors ce soir ?
+`,
+});

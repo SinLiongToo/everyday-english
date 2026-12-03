@@ -82,3 +82,12 @@ lenient | 寬容的；寬以待人 | Try to be more lenient toward others. | �
 tell right from wrong | 明辨是非 | Children should learn to tell right from wrong. | ⚖️
 `
 });
+
+// 安慰鼓勵的話
+addVocab("inspire", {
+  basic: `
+work out | （事情）順利解決；有好結果 | Don't worry, things will work out. | 🌈
+beat yourself up | 自責；責怪自己 | Don't beat yourself up over one mistake. | 🫂
+figure it out | 想出辦法 | Give me a minute. I'll figure it out. | 💡
+`
+});

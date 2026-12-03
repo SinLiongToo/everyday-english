@@ -405,3 +405,21 @@ temperature | 氣溫；溫度 | When the temperature drops, hotpot restaurants f
 transform | 轉變；改造 | Cold weather transforms hotpot shops into reunion spots. | ✨
 `
 });
+
+// 衣服走樣、勾紗、抽絲
+addVocab("clothing", {
+  inter: `
+out of shape | （衣服）走樣、變形 | My favorite sweater is out of shape. | 👚
+stretched out | 被撐鬆的 | This T-shirt is all stretched out. | 👕
+lose its shape | 失去原本的版型 | Hang the jacket carefully, or it will lose its shape. | 🧥
+snag | 勾到；勾出線頭 | Be careful not to snag your sweater on the zipper. | 🧶
+have a run | （絲襪）抽絲 | I have a run in my tights. | 🦵
+`
+});
+
+// 食量很大
+addVocab("food", {
+  inter: `
+eat like a horse | 食量很大 | Teenage boys eat like a horse. | 🐴
+`
+});

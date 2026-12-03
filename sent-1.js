@@ -739,3 +739,20 @@ My mom completely ignored the fact that her homemade sesame oil chicken contains
 Whenever the temperature drops below 18 degrees, every mutton hotpot joint suddenly transforms into an impromptu outdoor reunion. | 只要氣溫一跌破 18 度，每間羊肉爐店門口就會瞬間變成大型露天同學會現場。
 `
 });
+
+// 衣服走樣、勾紗、抽絲
+addPhrases("clothing", {
+  inter: `
+The neckline has stretched out. | 領口已經被穿鬆了。
+This dress has lost its shape after washing. | 這件洋裝洗過之後就走樣了。
+My sweater got snagged on the zipper. | 我的毛衣被拉鍊勾到了。
+My tights have a run in them. | 我的褲襪抽絲了。
+`
+});
+
+// 食量很大
+addPhrases("food", {
+  inter: `
+He eats like a horse. | 他食量超大，特別能吃。
+`
+});

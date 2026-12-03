@@ -397,3 +397,60 @@ catch feelings | 動了真感情 | We agreed to keep it casual, but I started to
 play it cool | 故作鎮定；裝作不在意 | He's walking over here. Just play it cool. | 😎
 `
 });
+
+// 睡不好、失眠
+addVocab("family", {
+  basic: `
+trouble sleeping | 睡不好 | I've been having trouble sleeping lately. | 🌙
+fall asleep | 睡著；入睡 | I always fall asleep on the couch. | 😴
+awake | 醒著的 | The baby was awake all night. | 👀
+`
+});
+
+// 超簡單／很難的說法
+addVocab("friends", {
+  inter: `
+easy peasy | 超級簡單 | This puzzle is easy peasy. | 😜
+child's play | 小兒科；輕而易舉 | For a chef like her, this recipe is child's play. | 🧸
+easy as pie | 易如反掌 | Fixing the printer was easy as pie. | 🥧
+cakewalk | 輕鬆完成的事 | The first round was a cakewalk. | 🍰
+nothing to it | 沒什麼難度 | Just press this button. There's nothing to it. | 📦
+in the bag | 十拿九穩 | Relax, the deal is in the bag. | 💰
+plain sailing | 一切順利（英式） | Once we got the permit, it was plain sailing. | ⛵
+easy money | 輕鬆賺的錢 | Selling old books online is easy money. | 💵
+second nature | 第二天性；變成本能 | After a month, typing in English became second nature. | 🧠
+like clockwork | 準時順利；像時鐘一樣精準 | The trains here run like clockwork. | ⏰
+a cinch | 輕而易舉的事 | Setting up the app is a cinch. | 🎀
+too easy | 太簡單了；沒問題（澳洲口語） | Can you grab me a coffee? Too easy! | 👍
+tough nut to crack | 難以解決的問題；很難搞定的人 | This math problem is a tough nut to crack. | 🌰
+easier said than done | 說得容易，做起來難 | Quitting sugar is easier said than done. | 😅
+breeze through | 輕鬆過關 | She will breeze through the interview. | 🍃
+ace it | 考得非常好；表現完美 | You studied hard. You'll ace it! | 🅰️
+nailed it | 做到了！做得好 | You nailed it! That speech was perfect. | 🎯
+home and dry | 穩操勝券；順利過關（英式） | One more exam and we're home and dry. | 🏁
+a doddle | 輕而易舉的事（英式） | The driving test was a doddle. | 📖
+`
+});
+
+// 日常口語回應
+addVocab("friends", {
+  inter: `
+deal breaker | 底線問題；無法接受的關鍵點 | Smoking is a deal breaker for me. | 🚫
+messing with you | 逗你的；跟你開玩笑 | Relax, I'm just messing with you. | 😜
+sweat bullets | 緊張得要命；冒冷汗 | I always sweat bullets before a job interview. | 😰
+home free | 終於解脫；勝券在握 | Once this report is done, I'm home free. | 🏡
+I feel you | 我懂你的感受 | I feel you. Mondays are tough. | 🤝
+forget it | 算了；想都別想 | Forget it. It's not important. | 🙄
+let go | 放手；放下 | It's time to let go of the past. | 🕊️
+my age | 跟我同歲 | He is my age, so we have a lot in common. | 🎂
+Are you game? | 你要不要一起來？（願意參加嗎） | We're going hiking tomorrow. Are you game? | 🙋
+what a pity | 真可惜 | What a pity! I missed the bus. | 😞
+do me a favor | 幫我個忙 | Do me a favor and pass the salt. | 🙏
+help yourself | 別客氣，請自便 | Help yourself to the snacks. | 🍪
+fine by me | 我沒意見；我可以 | Seven o'clock? Fine by me. | 👌
+in big trouble | 麻煩大了 | If she finds out, you're in big trouble. | 😱
+how dare you | 你怎麼敢；你憑什麼 | How dare you speak to me like that? | 😠
+on to you | 看穿你了 | Stop lying. I'm on to you. | 🕵️
+a close call | 好險；差一點就出事 | That car almost hit us. That was a close call! | 😮‍💨
+`
+});

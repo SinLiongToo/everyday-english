@@ -776,3 +776,48 @@ Be open-minded and follow good advice. | Sois ouvert d'esprit et suis les bons c
 A peaceful mind helps you stay focused on your goals. | Un esprit apaisé t'aide à rester concentré sur tes objectifs.
 `,
 });
+
+// 安慰鼓勵的話
+addFrench("inspire", {
+  words: `
+work out | s'arranger | T'inquiète, les choses vont s'arranger.
+beat yourself up | s'en vouloir | Ne t'en veux pas pour une seule erreur.
+figure it out | trouver une solution | Donne-moi une minute. Je vais trouver une solution.
+`,
+  phrases: `
+Things will work out. | Les choses vont s'arranger.
+It'll work out. | Ça va s'arranger.
+Don't beat yourself up. | Ne sois pas trop dur avec toi-même.
+It happens. | Ça arrive.
+You did your best. | Tu as fait de ton mieux.
+Take it easy. | Vas-y doucement.
+You'll figure it out. | Tu vas trouver une solution.
+You got this! I believe in you. | Tu vas y arriver ! Je crois en toi.
+Just do it! Don't be afraid. | Vas-y ! N'aie pas peur.
+`,
+});
+
+// 勵志短句
+addFrench("inspire", {
+  words: `
+
+`,
+  phrases: `
+Cease to struggle and you cease to live. | Qui cesse de lutter cesse de vivre.
+You can't please everyone. | On ne peut pas plaire à tout le monde.
+Sow nothing, reap nothing. | Qui ne sème rien ne récolte rien.
+Keep on going and never give up. | Continue d'avancer et n'abandonne jamais.
+Time and tide wait for no man. | Le temps et la marée n'attendent personne.
+After all, tomorrow is another day. | Après tout, demain est un autre jour.
+An idle youth, a needy age. | Jeunesse oisive, vieillesse nécessiteuse.
+A single spark can start a prairie fire. | Une seule étincelle peut mettre le feu à toute la plaine.
+What pains us trains us. | Ce qui nous fait souffrir nous forge.
+The only way out is through. | La seule issue, c'est d'aller jusqu'au bout.
+Every single day counts. | Chaque jour compte.
+It's okay to not be okay. | C'est normal de ne pas aller bien.
+Things change, roll with them. | Les choses changent, adapte-toi.
+While there's life, there's hope. | Tant qu'il y a de la vie, il y a de l'espoir.
+Give it time, let it pass. | Laisse faire le temps, laisse passer.
+Wander where the WiFi is weak. | Va te promener là où le wifi capte mal.
+`,
+});
