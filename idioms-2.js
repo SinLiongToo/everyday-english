@@ -454,3 +454,11 @@ on to you | 看穿你了 | Stop lying. I'm on to you. | 🕵️
 a close call | 好險；差一點就出事 | That car almost hit us. That was a close call! | 😮‍💨
 `
 });
+
+// 空話；氣質
+addVocab("friends", {
+  adv: `
+hot air | 空話；大話 | His promises are just hot air. | 💨
+an air of | （散發出）…的氣質、氣息 | He walked in with an air of confidence. | ✨
+`
+});

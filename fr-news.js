@@ -662,3 +662,16 @@ A free press is the oxygen of democracy. | Une presse libre est l'oxygène de la
 Read widely, think critically and question everything. | Lis beaucoup, réfléchis de manière critique et remets tout en question.
 `,
 });
+
+// 冷鋒、暖鋒
+addFrench("news", {
+  words: `
+warm front | le front chaud | Un front chaud apportera de la pluie et des températures plus douces.
+cold air | l'air froid | L'air froid venu du nord fera baisser les températures ce soir.
+`,
+  phrases: `
+A cold front is moving across the country. | Un front froid traverse le pays.
+A warm front is expected to arrive tomorrow. | Un front chaud devrait arriver demain.
+Cold air will follow behind the cold front. | L'air froid suivra le passage du front froid.
+`,
+});

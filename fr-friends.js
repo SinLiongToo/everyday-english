@@ -899,3 +899,16 @@ Stop trying to deceive me. I'm on to you. | Arrête d'essayer de me tromper. Je 
 What's it to you if I go out tonight? | Qu'est-ce que ça peut te faire si je sors ce soir ?
 `,
 });
+
+// 空話；氣質
+addFrench("friends", {
+  words: `
+hot air | du vent ; des paroles en l'air | Ses promesses, c'est du vent.
+an air of | un air de | Il est entré avec un air assuré.
+`,
+  phrases: `
+Don't listen to him. It's all hot air. | Ne l'écoute pas. Ce ne sont que des paroles en l'air.
+She has an air of elegance. | Elle a un air élégant.
+There's an air of mystery about him. | Il a un air mystérieux.
+`,
+});

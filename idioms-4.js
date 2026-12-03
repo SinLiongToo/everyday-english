@@ -298,3 +298,11 @@ overwhelming victory | 壓倒性勝利（語氣較正式） | It was an overwhel
 crushing victory | 碾壓式大勝 | She won a crushing victory over her rival. | 💥
 `
 });
+
+// 冷鋒、暖鋒
+addVocab("news", {
+  inter: `
+warm front | 暖鋒 | A warm front will bring rain and milder temperatures. | 🌦️
+cold air | 冷空氣 | Cold air from the north will drop temperatures tonight. | 🌬️
+`
+});

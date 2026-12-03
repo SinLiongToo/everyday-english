@@ -607,3 +607,12 @@ addPhrases("politics", {
 The candidate won a landslide victory in the election. | 這位候選人在選舉中取得壓倒性勝利。
 `
 });
+
+// 冷鋒、暖鋒
+addPhrases("news", {
+  inter: `
+A cold front is moving across the country. | 一道冷鋒正經過這個國家。
+A warm front is expected to arrive tomorrow. | 預計明天會有一道暖鋒抵達。
+Cold air will follow behind the cold front. | 冷鋒過後，冷空氣會跟著南下。
+`
+});

@@ -807,3 +807,12 @@ Stop trying to deceive me. I'm on to you. | 別再想騙我了，我早就看穿
 What's it to you if I go out tonight? | 我今晚要不要出門，關你什麼事？
 `
 });
+
+// 空話；氣質
+addPhrases("friends", {
+  adv: `
+Don't listen to him. It's all hot air. | 別聽他的，那些全都是空話。
+She has an air of elegance. | 她給人一種優雅的氣質。
+There's an air of mystery about him. | 他身上有一種神祕的氣息。
+`
+});
