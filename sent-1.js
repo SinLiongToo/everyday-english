@@ -721,3 +721,21 @@ I prefer my soda fresh. I don't like it when it loses its fizz. | 我比較喜�
 My soda has gone flat! | 我的汽水已經沒氣了！
 `
 });
+
+// 台灣冬季藥膳鍋物
+addPhrases("food", {
+  inter: `
+Let's get ginger duck tonight. It's freezing! | 今晚去吃薑母鴨吧，好冷喔！
+Is there alcohol in this soup? | 這湯裡有酒嗎？
+Can I get some more thin noodles? | 可以再加一份麵線嗎？
+`
+});
+
+// 冬季鍋物延伸單字
+addPhrases("food", {
+  adv: `
+The real challenge of eating ginger duck on a cold night is surviving that one piece of old ginger perfectly disguised as meat. | 寒流夜吃薑母鴨最崩潰的是滿心期待咬下去時，發現自己夾到的是一塊偽裝成鴨肉的老薑。
+My mom completely ignored the fact that her homemade sesame oil chicken contains enough rice wine to knock out a horse. | 我媽完全忽視了她自製麻油雞裡米酒的份量，重到足以直接放倒一匹馬。
+Whenever the temperature drops below 18 degrees, every mutton hotpot joint suddenly transforms into an impromptu outdoor reunion. | 只要氣溫一跌破 18 度，每間羊肉爐店門口就會瞬間變成大型露天同學會現場。
+`
+});

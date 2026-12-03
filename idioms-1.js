@@ -377,3 +377,31 @@ go flat | 變得沒氣 | Close the bottle or the cola will go flat. | 🫧
 lose its fizz | 失去氣泡 | Sparkling water can lose its fizz in a few hours. | 💨
 `
 });
+
+// 台灣冬季藥膳鍋物
+addVocab("food", {
+  inter: `
+ginger duck | 薑母鴨 | Ginger duck is the perfect dish for a cold winter night. | 🦆
+sesame oil chicken | 麻油雞 | Sesame oil chicken is often served with thin noodles. | 🍲
+mutton hotpot | 羊肉爐 | It's freezing. Let's go for mutton hotpot tonight. | 🔥
+goat meat | 山羊肉 | Most mutton hotpot in Taiwan is actually made with goat meat. | 🐐
+rice wine | 米酒 | This soup has a lot of rice wine in it. | 🍶
+black sesame oil | 黑麻油 | Fry the ginger slices in black sesame oil first. | 🫗
+`
+});
+
+// 冬季鍋物延伸單字
+addVocab("food", {
+  adv: `
+nourish | 滋養；進補 | People in Taiwan eat ginger duck in winter to nourish the body. | 💪
+disguise | 偽裝；掩飾 | That piece of ginger was disguised as duck meat. | 🥸
+contain | 包含；含有 | This dish may contain alcohol. | 🧪
+consume | 食用；飲用 | Don't drive if you consume a lot of food cooked with rice wine. | 🚫
+substitute | 替代；代替 | You can substitute chicken for duck. | 🔄
+authentic | 道地的；正宗的 | This place serves authentic Taiwanese ginger duck. | 👌
+reservation | 訂位；預約 | Make a reservation, or you'll wait an hour for hotpot. | 📅
+gathering | 聚會 | Hotpot is perfect for a winter gathering. | 🫕
+temperature | 氣溫；溫度 | When the temperature drops, hotpot restaurants fill up fast. | 🌡️
+transform | 轉變；改造 | Cold weather transforms hotpot shops into reunion spots. | ✨
+`
+});

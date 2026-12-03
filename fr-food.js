@@ -778,3 +778,41 @@ I prefer my soda fresh. I don't like it when it loses its fizz. | Je préfère m
 My soda has gone flat! | Mon soda s'est éventé !
 `,
 });
+
+// 台灣冬季藥膳鍋物
+addFrench("food", {
+  words: `
+ginger duck | le canard au gingembre | Le canard au gingembre est le plat parfait pour une froide nuit d'hiver.
+sesame oil chicken | le poulet à l'huile de sésame | Le poulet à l'huile de sésame est souvent servi avec des vermicelles.
+mutton hotpot | la fondue de mouton | Il fait un froid glacial. Allons manger une fondue de mouton ce soir.
+goat meat | la viande de chèvre | À Taïwan, la plupart des fondues de mouton sont en fait faites avec de la viande de chèvre.
+rice wine | le vin de riz | Cette soupe contient beaucoup de vin de riz.
+black sesame oil | l'huile de sésame noir | Fais d'abord revenir les tranches de gingembre dans l'huile de sésame noir.
+`,
+  phrases: `
+Let's get ginger duck tonight. It's freezing! | Allons manger du canard au gingembre ce soir. Il fait un froid glacial !
+Is there alcohol in this soup? | Y a-t-il de l'alcool dans cette soupe ?
+Can I get some more thin noodles? | Je peux avoir encore des vermicelles ?
+`,
+});
+
+// 冬季鍋物延伸單字
+addFrench("food", {
+  words: `
+nourish | fortifier ; nourrir | À Taïwan, on mange du canard au gingembre en hiver pour fortifier le corps.
+disguise | déguiser | Ce morceau de gingembre était déguisé en viande de canard.
+contain | contenir | Ce plat peut contenir de l'alcool.
+consume | consommer | Ne conduis pas si tu consommes beaucoup de plats cuisinés au vin de riz.
+substitute | remplacer | Tu peux remplacer le canard par du poulet.
+authentic | authentique | Ce restaurant sert un authentique canard au gingembre taïwanais.
+reservation | la réservation | Réserve, sinon tu attendras une heure pour la fondue.
+gathering | la réunion ; le repas entre proches | La fondue est parfaite pour un repas d'hiver entre proches.
+temperature | la température | Quand la température baisse, les restaurants de fondue se remplissent vite.
+transform | transformer | Le froid transforme les restaurants de fondue en lieux de retrouvailles.
+`,
+  phrases: `
+The real challenge of eating ginger duck on a cold night is surviving that one piece of old ginger perfectly disguised as meat. | Le vrai défi quand on mange du canard au gingembre par une nuit froide, c'est de survivre à ce morceau de vieux gingembre parfaitement déguisé en viande.
+My mom completely ignored the fact that her homemade sesame oil chicken contains enough rice wine to knock out a horse. | Ma mère a complètement ignoré le fait que son poulet maison à l'huile de sésame contient assez de vin de riz pour assommer un cheval.
+Whenever the temperature drops below 18 degrees, every mutton hotpot joint suddenly transforms into an impromptu outdoor reunion. | Dès que la température passe sous les 18 degrés, chaque restaurant de fondue de mouton se transforme soudain en grande réunion improvisée en plein air.
+`,
+});
