@@ -306,3 +306,11 @@ warm front | 暖鋒 | A warm front will bring rain and milder temperatures. | �
 cold air | 冷空氣 | Cold air from the north will drop temperatures tonight. | 🌬️
 `
 });
+
+// 確鑿的證據
+addVocab("news", {
+  inter: `
+rock-solid evidence | 確鑿的證據；鐵證 | The police have rock-solid evidence against the suspect. | 🪨
+rock solid | 非常可靠；穩如磐石 | Her alibi is rock solid. | 💪
+`
+});

@@ -616,3 +616,13 @@ A warm front is expected to arrive tomorrow. | 預計明天會有一道暖鋒抵
 Cold air will follow behind the cold front. | 冷鋒過後，冷空氣會跟著南下。
 `
 });
+
+// 確鑿的證據
+addPhrases("news", {
+  inter: `
+Do you have any rock-solid evidence? | 你有確鑿的證據嗎？
+Without rock-solid evidence, the case won't stand up in court. | 沒有確鑿的證據，這個案子在法庭上站不住腳。
+The video footage is rock-solid evidence. | 這段影片就是鐵證。
+His argument is rock solid. | 他的論點非常站得住腳。
+`
+});

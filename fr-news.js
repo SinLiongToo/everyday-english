@@ -675,3 +675,17 @@ A warm front is expected to arrive tomorrow. | Un front chaud devrait arriver de
 Cold air will follow behind the cold front. | L'air froid suivra le passage du front froid.
 `,
 });
+
+// 確鑿的證據
+addFrench("news", {
+  words: `
+rock-solid evidence | des preuves irréfutables | La police a des preuves irréfutables contre le suspect.
+rock solid | solide comme un roc | Son alibi est solide comme un roc.
+`,
+  phrases: `
+Do you have any rock-solid evidence? | As-tu des preuves irréfutables ?
+Without rock-solid evidence, the case won't stand up in court. | Sans preuves irréfutables, l'affaire ne tiendra pas devant le tribunal.
+The video footage is rock-solid evidence. | Les images vidéo sont une preuve irréfutable.
+His argument is rock solid. | Son argument est solide comme un roc.
+`,
+});
