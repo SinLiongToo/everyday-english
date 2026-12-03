@@ -423,3 +423,10 @@ addVocab("food", {
 eat like a horse | 食量很大 | Teenage boys eat like a horse. | 🐴
 `
 });
+
+// 出發、抵達、轉機
+addVocab("airport", {
+  inter: `
+connection | 轉機航班 | I'm worried I'll miss my connection in Tokyo. | 🔁
+`
+});

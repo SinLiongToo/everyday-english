@@ -644,3 +644,20 @@ Can you tell me when we get to the next stop? | 到下一站的時候，可以�
 The train passed the station without stopping. | 火車經過了那個車站，但沒有停下來。
 `
 });
+
+// 出發、抵達、轉機
+addPhrases("airport", {
+  inter: `
+Our departure was delayed by two hours because of the storm. | 因為暴風雨，我們的出發時間延誤了兩個小時。
+Please arrive at the gate 30 minutes before departure. | 請在起飛前 30 分鐘到登機口。
+Our estimated arrival time is 6:45 p.m. | 我們預計傍晚 6 點 45 分抵達。
+I'll text you as soon as I land. Check the arrival board for updates. | 我一落地就傳訊息給你，記得看抵達看板的最新資訊。
+We have a three-hour layover in Hong Kong, so let's grab something to eat. | 我們在香港要轉機等三個小時，去吃點東西吧。
+Do I need a visa for a short layover? | 短暫轉機需要簽證嗎？
+We're doing a two-night stopover in Singapore on our way to Australia. | 我們去澳洲途中會在新加坡停留兩晚。
+A layover is a few hours at the airport; a stopover means you leave the airport and stay a while. | layover 是在機場等幾個小時；stopover 則是出機場、停留一段時間。
+My first flight was late, and I missed my connection. | 我第一段航班誤點，結果沒趕上轉機航班。
+Is there enough time to make my connection? | 時間夠我趕上轉機航班嗎？
+The airline rebooked me on the next connection. | 航空公司幫我改訂了下一班轉機航班。
+`
+});

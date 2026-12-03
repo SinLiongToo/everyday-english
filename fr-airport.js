@@ -661,3 +661,23 @@ There's still something magical about watching a plane take off. | Il y a toujou
 Every departure lounge is full of stories. | Chaque salle d'embarquement est pleine d'histoires.
 `
 });
+
+// 出發、抵達、轉機
+addFrench("airport", {
+  words: `
+connection | la correspondance | J'ai peur de rater ma correspondance à Tokyo.
+`,
+  phrases: `
+Our departure was delayed by two hours because of the storm. | Notre départ a été retardé de deux heures à cause de l'orage.
+Please arrive at the gate 30 minutes before departure. | Veuillez vous présenter à la porte 30 minutes avant le départ.
+Our estimated arrival time is 6:45 p.m. | Notre heure d'arrivée prévue est 18 h 45.
+I'll text you as soon as I land. Check the arrival board for updates. | Je t'envoie un message dès que j'atterris. Regarde le tableau des arrivées pour les mises à jour.
+We have a three-hour layover in Hong Kong, so let's grab something to eat. | On a trois heures d'escale à Hong Kong, alors allons manger quelque chose.
+Do I need a visa for a short layover? | Ai-je besoin d'un visa pour une courte escale ?
+We're doing a two-night stopover in Singapore on our way to Australia. | On fait une halte de deux nuits à Singapour en route vers l'Australie.
+A layover is a few hours at the airport; a stopover means you leave the airport and stay a while. | Une escale, c'est quelques heures à l'aéroport ; un stopover, c'est quand on sort de l'aéroport et qu'on reste un moment.
+My first flight was late, and I missed my connection. | Mon premier vol avait du retard, et j'ai raté ma correspondance.
+Is there enough time to make my connection? | Est-ce que j'ai assez de temps pour attraper ma correspondance ?
+The airline rebooked me on the next connection. | La compagnie aérienne m'a remis sur la correspondance suivante.
+`,
+});
