@@ -422,3 +422,18 @@ blood thinners | 抗凝血藥 | Tell the dentist if you take blood thinners. | �
 pass out | 昏倒；暈過去 | Sit down before you pass out! | 😵
 `
 });
+
+// 刁鑽面試題與應對
+addVocab("interview", {
+  adv: `
+brain teaser | 腦筋急轉彎；益智考題 | Some tech companies still ask a brain teaser in interviews. | 🧩
+stress interview | 壓力面試 | In a stress interview, they test how you react under pressure. | 😤
+trick question | 陷阱題 | Be careful, that might be a trick question. | 🪤
+hypothetical question | 假設性問題 | Answer a hypothetical question with a real example if you can. | 🤔
+buy time | 爭取時間 | Repeating the question helps you buy time. | ⏱️
+follow-up question | 追問 | The follow-up question was even harder. | ❓
+take-home assignment | 帶回家完成的測驗作業 | They gave me a take-home assignment to finish in three days. | 📝
+elaborate | 詳細說明 | Could you elaborate on that project? | 🔍
+composure | 沉著；鎮定 | She kept her composure during the panel interview. | 🧘
+`
+});

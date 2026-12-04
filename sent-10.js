@@ -525,3 +525,49 @@ Silence after an offer is a negotiation tool. | 收到錄取後的沉默也是�
 Know your walk-away number before you negotiate. | 談判前要先知道你的底線數字。
 `
 });
+
+// 刁鑽面試題與應對
+addPhrases("interview", {
+  adv: `
+Why shouldn't we hire you? | 我們為什麼不該錄用你？
+If you were me, would you hire you? | 如果你是我，你會錄用你自己嗎？
+Sell me this pen. | 把這支筆賣給我。
+How many gas stations are there in Taiwan? | 台灣有多少間加油站？
+I'd estimate it step by step, starting with the number of cars. | 我會一步步估算，先從汽車數量開始。
+Why have you changed jobs so often? | 你為什麼這麼常換工作？
+Each move was a deliberate step toward the role I want now. | 每次轉職都是朝我現在想要的職位刻意邁出的一步。
+Why were you fired? | 你為什麼被開除？
+It wasn't the right fit, and I learned a lot about what I need to succeed. | 那份工作不適合我，我也從中學到自己需要什麼才能成功。
+You seem overqualified for this position. | 你對這個職位來說似乎資歷過高。
+You don't have the experience we're looking for. | 你沒有我們要找的經驗。
+What I lack in experience, I make up for with fast learning and fresh ideas. | 我經驗不足的部分，會用學得快和新想法補上。
+What would you do if you disagreed with a company policy? | 如果你不同意公司政策，你會怎麼做？
+What would you do if your manager asked you to do something unethical? | 如果主管要你做違反道德的事，你會怎麼做？
+I'd raise my concerns and, if needed, take it to HR or compliance. | 我會提出疑慮，必要時向人資或法遵部門反映。
+Tell me something that's not on your resume. | 告訴我一件履歷上沒有的事。
+How would you explain your job to a ten-year-old? | 你會怎麼跟十歲小孩解釋你的工作？
+What's something you believe that most people disagree with? | 有什麼事是你相信、但大多數人不同意的？
+What's the biggest misconception people have about you? | 別人對你最大的誤解是什麼？
+How do you respond when you don't know the answer? | 不知道答案時你會怎麼回應？
+I'd be honest that I don't know, then explain how I'd find out. | 我會老實說不知道，再說明我會怎麼查出來。
+Could you give me a moment to gather my thoughts? | 可以給我一點時間整理思緒嗎？
+Just to make sure I understand, are you asking how I'd handle the budget? | 我確認一下，您是在問我會怎麼處理預算嗎？
+That's a tough one. Let me think about it. | 這題有點難，讓我想一下。
+Can I come back to that question at the end? | 這題我可以最後再回答嗎？
+Let me answer that in two parts. | 讓我分兩部分回答。
+Rate yourself from 1 to 10 as a leader. | 用 1 到 10 分替自己的領導力打分數。
+I'd say a seven; there's always room to grow. | 我會打七分，永遠都有進步空間。
+What will you do if you don't get this job? | 如果沒拿到這份工作，你會怎麼做？
+How do you handle a manager who micromanages? | 遇到事事都要管的主管，你怎麼應對？
+Tell me about a time you failed to meet a deadline. | 說說你沒趕上期限的經驗。
+Tell me about a decision you regret. | 說說一個你後悔的決定。
+How would you handle three urgent tasks due at the same time? | 三件急事同時到期，你會怎麼處理？
+Why is there a two-year gap on your resume? | 你的履歷上為什麼有兩年空白？
+What's the lowest salary you'd accept? | 你能接受的最低薪資是多少？
+I'm more focused on finding the right fit than on a minimum number. | 我比較在意找到合適的工作，而不是最低數字。
+We can't match your salary expectations. | 我們無法達到你的期望薪資。
+Then could we discuss other parts of the package? | 那我們可以談談其他福利條件嗎？
+Is there anything about this role that worries you? | 這個職位有讓你擔心的地方嗎？
+Stay calm; a tough question often tests composure, not knowledge. | 保持冷靜，難題往往考的是沉著，而不是知識。
+`
+});

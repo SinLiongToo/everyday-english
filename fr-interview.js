@@ -892,3 +892,60 @@ Silence after an offer is a negotiation tool. | Le silence après une offre est 
 Know your walk-away number before you negotiate. | Connaissez votre seuil de refus avant de négocier.
 `,
 });
+
+// 刁鑽面試題與應對
+addFrench("interview", {
+  words: `
+brain teaser | une énigme | Certaines entreprises tech posent encore une énigme en entretien.
+stress interview | un entretien sous pression | Lors d'un entretien sous pression, on teste votre réaction face au stress.
+trick question | une question piège | Attention, c'est peut-être une question piège.
+hypothetical question | une question hypothétique | Si possible, répondez à une question hypothétique avec un exemple réel.
+buy time | gagner du temps | Reformuler la question vous aide à gagner du temps.
+follow-up question | une question de relance | La question de relance était encore plus difficile.
+take-home assignment | un exercice à faire chez soi | Ils m'ont donné un exercice à faire chez moi en trois jours.
+elaborate | développer | Pourriez-vous en dire plus sur ce projet ?
+composure | le sang-froid | Elle a gardé son sang-froid pendant l'entretien avec le jury.
+`,
+  phrases: `
+Why shouldn't we hire you? | Pourquoi ne devrions-nous pas vous embaucher ?
+If you were me, would you hire you? | Si vous étiez à ma place, vous embaucheriez-vous ?
+Sell me this pen. | Vendez-moi ce stylo.
+How many gas stations are there in Taiwan? | Combien y a-t-il de stations-service à Taïwan ?
+I'd estimate it step by step, starting with the number of cars. | Je l'estimerais étape par étape, en partant du nombre de voitures.
+Why have you changed jobs so often? | Pourquoi avez-vous changé d'emploi si souvent ?
+Each move was a deliberate step toward the role I want now. | Chaque changement était une étape délibérée vers le poste que je vise aujourd'hui.
+Why were you fired? | Pourquoi avez-vous été licencié ?
+It wasn't the right fit, and I learned a lot about what I need to succeed. | Ce n'était pas le bon poste, et j'ai beaucoup appris sur ce dont j'ai besoin pour réussir.
+You seem overqualified for this position. | Vous semblez surqualifié pour ce poste.
+You don't have the experience we're looking for. | Vous n'avez pas l'expérience que nous recherchons.
+What I lack in experience, I make up for with fast learning and fresh ideas. | Ce qui me manque en expérience, je le compense par ma rapidité d'apprentissage et des idées neuves.
+What would you do if you disagreed with a company policy? | Que feriez-vous si vous n'étiez pas d'accord avec une politique de l'entreprise ?
+What would you do if your manager asked you to do something unethical? | Que feriez-vous si votre responsable vous demandait de faire quelque chose de contraire à l'éthique ?
+I'd raise my concerns and, if needed, take it to HR or compliance. | J'exprimerais mes inquiétudes et, si nécessaire, je m'adresserais aux RH ou au service conformité.
+Tell me something that's not on your resume. | Dites-moi quelque chose qui n'est pas sur votre CV.
+How would you explain your job to a ten-year-old? | Comment expliqueriez-vous votre travail à un enfant de dix ans ?
+What's something you believe that most people disagree with? | Qu'est-ce que vous croyez alors que la plupart des gens ne sont pas d'accord ?
+What's the biggest misconception people have about you? | Quelle est la plus grande idée fausse que les gens ont sur vous ?
+How do you respond when you don't know the answer? | Comment réagissez-vous quand vous ne connaissez pas la réponse ?
+I'd be honest that I don't know, then explain how I'd find out. | Je dirais honnêtement que je ne sais pas, puis j'expliquerais comment je trouverais la réponse.
+Could you give me a moment to gather my thoughts? | Pourriez-vous me laisser un instant pour rassembler mes idées ?
+Just to make sure I understand, are you asking how I'd handle the budget? | Juste pour être sûr de bien comprendre, vous me demandez comment je gérerais le budget ?
+That's a tough one. Let me think about it. | C'est une question difficile. Laissez-moi réfléchir.
+Can I come back to that question at the end? | Puis-je revenir sur cette question à la fin ?
+Let me answer that in two parts. | Permettez-moi de répondre en deux parties.
+Rate yourself from 1 to 10 as a leader. | Notez-vous de 1 à 10 en tant que leader.
+I'd say a seven; there's always room to grow. | Je dirais sept ; on peut toujours progresser.
+What will you do if you don't get this job? | Que ferez-vous si vous n'obtenez pas ce poste ?
+How do you handle a manager who micromanages? | Comment gérez-vous un responsable qui fait du micromanagement ?
+Tell me about a time you failed to meet a deadline. | Parlez-moi d'une fois où vous n'avez pas respecté un délai.
+Tell me about a decision you regret. | Parlez-moi d'une décision que vous regrettez.
+How would you handle three urgent tasks due at the same time? | Comment géreriez-vous trois tâches urgentes à rendre en même temps ?
+Why is there a two-year gap on your resume? | Pourquoi y a-t-il un trou de deux ans dans votre CV ?
+What's the lowest salary you'd accept? | Quel est le salaire le plus bas que vous accepteriez ?
+I'm more focused on finding the right fit than on a minimum number. | Je cherche avant tout le bon poste plutôt qu'un chiffre minimum.
+We can't match your salary expectations. | Nous ne pouvons pas répondre à vos attentes salariales.
+Then could we discuss other parts of the package? | Dans ce cas, pourrions-nous discuter des autres éléments de la rémunération ?
+Is there anything about this role that worries you? | Y a-t-il quelque chose dans ce poste qui vous inquiète ?
+Stay calm; a tough question often tests composure, not knowledge. | Restez calme ; une question difficile teste souvent le sang-froid, pas les connaissances.
+`,
+});
