@@ -430,3 +430,79 @@ addVocab("airport", {
 connection | 轉機航班 | I'm worried I'll miss my connection in Tokyo. | 🔁
 `
 });
+
+// Car and scooter problems (basic)
+addVocab("transport", {
+  basic: `
+mechanic | 修車師傅；技師 | The mechanic fixed my scooter in ten minutes. | 🧑‍🔧
+repair shop | 修車廠；機車行 | I took my car to the repair shop. | 🔧
+won't start | 發不動 | My scooter won't start. | 🛵
+dead battery | 電瓶沒電 | I left the lights on, and now I have a dead battery. | 🪫
+jump-start | 接電發車；跨接啟動 | Can you help me jump-start my car? | ⚡
+oil change | 換機油 | My scooter needs an oil change every 1,000 kilometers. | 🛢️
+engine oil | 機油 | Check the engine oil once a month. | 🛢️
+warning light | 警示燈 | A warning light came on. | 🚨
+wiper | 雨刷 | The wipers don't work. | 🌧️
+brake light | 煞車燈 | Your brake light is out. | 🔴
+leak | 漏（油、水） | My car is leaking oil. | 💧
+noise | 異音；怪聲 | My scooter makes a strange noise. | 🔊
+squeak | 吱吱叫 | The brakes squeak when I stop. | 🐭
+pump up | （輪胎）打氣 | Can you pump up my tires? | 🎈
+fix | 修理 | Can you fix it today? | 🔧
+break down | 拋錨 | Old cars often break down in summer. | 🚧
+side mirror | 後照鏡 | Someone broke my side mirror. | 🪞
+service | 保養 | My car is due for a service. | 🧰
+`
+});
+
+// Car and scooter problems (intermediate)
+addVocab("transport", {
+  inter: `
+check engine light | 引擎故障燈 | The check engine light is on. | 🟠
+overheat | 過熱 | The engine overheated on the highway. | 🌡️
+radiator | 水箱 | The radiator is leaking. | ♨️
+coolant | 水箱精；冷卻液 | Top up the coolant when the engine is cold. | 🧊
+spark plug | 火星塞 | A bad spark plug can make a scooter hard to start. | ⚡
+air filter | 空氣濾清器 | Replace the air filter every year. | 🌬️
+brake pad | 來令片；煞車皮 | The brake pads are worn out. | 🛑
+brake fluid | 煞車油 | The brake fluid is low. | 💧
+worn out | 磨損的；磨光的 | The tires are worn out. | 👟
+tread | 胎紋 | There's almost no tread left on the front tire. | 🛞
+patch | 補胎；補洞 | They can patch the tire for 100 dollars. | 🩹
+drive belt | （機車）傳動皮帶 | The drive belt on my scooter snapped. | ➰
+carburetor | 化油器 | Old scooters have a carburetor. | ⚙️
+fuel injection | 噴射引擎；燃油噴射 | New scooters use fuel injection. | ⛽
+starter motor | 啟動馬達 | The starter motor clicks, but the engine won't turn over. | 🔌
+kick-start | 腳踩發動 | If the battery is dead, kick-start the scooter. | 🦶
+rattle | 喀啦喀啦響 | Something rattles when I go over bumps. | 🫨
+stall | 熄火 | The car stalled at the traffic light. | 🛑
+quote | 報價 | Can I get a quote before you start? | 🧾
+spare part | 零件 | They have to order the spare part. | 📦
+labor | 工資 | Parts are 2,000 and labor is 800. | 👷
+`
+});
+
+// Car and scooter repairs (advanced)
+addVocab("transport", {
+  adv: `
+transmission | 變速箱 | Fixing the transmission costs a fortune. | ⚙️
+clutch | 離合器 | The clutch slips when I go uphill. | 🦶
+alternator | 發電機 | If the alternator fails, the battery won't charge. | 🔋
+timing belt | 正時皮帶 | Replace the timing belt before it snaps. | ⏱️
+shock absorber | 避震器 | The shock absorbers are leaking. | 🪀
+wheel alignment | 四輪定位 | The car pulls to the left, so it needs a wheel alignment. | 📐
+tire rotation | 輪胎對調 | Get a tire rotation every 10,000 kilometers. | 🔄
+muffler | 消音器 | A loud muffler can get you a ticket. | 📢
+exhaust pipe | 排氣管 | Don't touch the exhaust pipe; it's hot. | 🔥
+diagnostic | （電腦）診斷檢測 | They ran a diagnostic to find the fault. | 💻
+error code | 故障碼 | The scanner showed an error code. | 🔢
+recall | 召回 | The carmaker issued a recall for faulty airbags. | 📢
+warranty | 保固 | Is the repair covered by the warranty? | 📄
+aftermarket part | 副廠零件 | Aftermarket parts are cheaper but not always as good. | 🧩
+genuine part | 原廠零件 | Insist on genuine parts. | 🏷️
+vehicle inspection | 驗車 | My car is due for its vehicle inspection. | 📋
+emissions test | 排氣檢驗 | Scooters in Taiwan need a regular emissions test. | 💨
+rip-off | 敲竹槓；坑錢 | That repair bill was a rip-off. | 💸
+bodywork | 鈑金 | The bodywork will take a week. | 🚗
+`
+});

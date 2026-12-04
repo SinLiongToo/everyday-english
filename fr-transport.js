@@ -719,3 +719,118 @@ Can you tell me when we get to the next stop? | Vous pouvez me prévenir quand o
 The train passed the station without stopping. | Le train est passé devant la gare sans s'arrêter.
 `,
 });
+
+// Car and scooter problems (basic)
+addFrench("transport", {
+  words: `
+mechanic | le mécanicien | Le mécanicien a réparé mon scooter en dix minutes.
+repair shop | le garage | J'ai emmené ma voiture au garage.
+won't start | ne pas démarrer | Mon scooter ne démarre pas.
+dead battery | la batterie à plat | J'ai laissé les phares allumés et maintenant j'ai la batterie à plat.
+jump-start | démarrer avec des câbles | Tu peux m'aider à démarrer ma voiture avec des câbles ?
+oil change | la vidange | Mon scooter a besoin d'une vidange tous les 1 000 kilomètres.
+engine oil | l'huile moteur | Vérifiez l'huile moteur une fois par mois.
+warning light | le voyant d'alerte | Un voyant d'alerte s'est allumé.
+wiper | l'essuie-glace | Les essuie-glaces ne fonctionnent pas.
+brake light | le feu stop | Votre feu stop ne marche pas.
+leak | fuir | Ma voiture fuit de l'huile.
+noise | le bruit | Mon scooter fait un bruit bizarre.
+squeak | grincer | Les freins grincent quand je m'arrête.
+pump up | gonfler | Pouvez-vous gonfler mes pneus ?
+fix | réparer | Pouvez-vous le réparer aujourd'hui ?
+break down | tomber en panne | Les vieilles voitures tombent souvent en panne en été.
+side mirror | le rétroviseur | Quelqu'un a cassé mon rétroviseur.
+service | la révision | Ma voiture doit passer sa révision.
+`,
+  phrases: `
+My car won't start. | Ma voiture ne démarre pas.
+My scooter has a flat tire. | Mon scooter a un pneu crevé.
+Is there a repair shop near here? | Y a-t-il un garage près d'ici ?
+How much will it cost to fix? | Combien coûtera la réparation ?
+Can you take a look at my brakes? | Pouvez-vous jeter un œil à mes freins ?
+The brakes are making a squeaking noise. | Les freins grincent.
+I need an oil change. | J'ai besoin d'une vidange.
+Can you check the tire pressure? | Pouvez-vous vérifier la pression des pneus ?
+Can I leave it here and pick it up tomorrow? | Puis-je la laisser ici et la récupérer demain ?
+It's ready. You can pick it up now. | C'est prêt. Vous pouvez venir la chercher.
+My headlight is out. | Mon phare ne marche plus.
+`,
+});
+
+// Car and scooter problems (intermediate)
+addFrench("transport", {
+  words: `
+check engine light | le voyant moteur | Le voyant moteur est allumé.
+overheat | surchauffer | Le moteur a surchauffé sur l'autoroute.
+radiator | le radiateur | Le radiateur fuit.
+coolant | le liquide de refroidissement | Faites l'appoint de liquide de refroidissement quand le moteur est froid.
+spark plug | la bougie | Une bougie usée peut rendre le démarrage d'un scooter difficile.
+air filter | le filtre à air | Remplacez le filtre à air chaque année.
+brake pad | la plaquette de frein | Les plaquettes de frein sont usées.
+brake fluid | le liquide de frein | Le niveau de liquide de frein est bas.
+worn out | usé | Les pneus sont usés.
+tread | la bande de roulement | Il ne reste presque plus de bande de roulement sur le pneu avant.
+patch | rustiner | Ils peuvent rustiner le pneu pour 100 dollars.
+drive belt | la courroie de transmission | La courroie de transmission de mon scooter a cassé.
+carburetor | le carburateur | Les vieux scooters ont un carburateur.
+fuel injection | l'injection | Les scooters récents utilisent l'injection.
+starter motor | le démarreur | Le démarreur cliquette, mais le moteur ne tourne pas.
+kick-start | démarrer au kick | Si la batterie est à plat, démarrez le scooter au kick.
+rattle | faire un bruit de ferraille | Quelque chose fait un bruit de ferraille quand je passe sur des bosses.
+stall | caler | La voiture a calé au feu rouge.
+quote | le devis | Puis-je avoir un devis avant que vous commenciez ?
+spare part | la pièce de rechange | Ils doivent commander la pièce de rechange.
+labor | la main-d'œuvre | Les pièces coûtent 2 000 et la main-d'œuvre 800.
+`,
+  phrases: `
+The check engine light came on this morning. | Le voyant moteur s'est allumé ce matin.
+There's a strange noise when I turn. | Il y a un bruit bizarre quand je tourne.
+It's leaking oil. | Elle fuit de l'huile.
+The engine is overheating. | Le moteur surchauffe.
+The steering wheel shakes at high speed. | Le volant tremble à grande vitesse.
+The car pulls to one side. | La voiture tire d'un côté.
+Please call me before you do any extra work. | Appelez-moi avant de faire des travaux supplémentaires, s'il vous plaît.
+Can you patch it, or do I need a new tire? | Pouvez-vous le réparer, ou me faut-il un pneu neuf ?
+The scooter stalls when I stop at red lights. | Le scooter cale quand je m'arrête aux feux rouges.
+My scooter is hard to start in the morning. | Mon scooter a du mal à démarrer le matin.
+Your brake pads are almost worn out. | Vos plaquettes de frein sont presque usées.
+We need to order the part. It'll take three days. | Nous devons commander la pièce. Ça prendra trois jours.
+`,
+});
+
+// Car and scooter repairs (advanced)
+addFrench("transport", {
+  words: `
+transmission | la boîte de vitesses | Réparer la boîte de vitesses coûte une fortune.
+clutch | l'embrayage | L'embrayage patine en montée.
+alternator | l'alternateur | Si l'alternateur lâche, la batterie ne se recharge pas.
+timing belt | la courroie de distribution | Remplacez la courroie de distribution avant qu'elle casse.
+shock absorber | l'amortisseur | Les amortisseurs fuient.
+wheel alignment | le parallélisme | La voiture tire à gauche, il faut donc refaire le parallélisme.
+tire rotation | la permutation des pneus | Faites une permutation des pneus tous les 10 000 kilomètres.
+muffler | le silencieux | Un silencieux bruyant peut vous valoir une amende.
+exhaust pipe | le pot d'échappement | Ne touchez pas le pot d'échappement, il est chaud.
+diagnostic | le diagnostic | Ils ont fait un diagnostic pour trouver la panne.
+error code | le code d'erreur | Le lecteur a affiché un code d'erreur.
+recall | le rappel | Le constructeur a lancé un rappel pour des airbags défectueux.
+warranty | la garantie | La réparation est-elle couverte par la garantie ?
+aftermarket part | la pièce adaptable | Les pièces adaptables sont moins chères mais pas toujours aussi bonnes.
+genuine part | la pièce d'origine | Exigez des pièces d'origine.
+vehicle inspection | le contrôle technique | Ma voiture doit passer le contrôle technique.
+emissions test | le contrôle antipollution | À Taïwan, les scooters doivent passer un contrôle antipollution régulier.
+rip-off | l'arnaque | Cette facture de réparation était une arnaque.
+bodywork | la carrosserie | La carrosserie prendra une semaine.
+`,
+  phrases: `
+Is this repair covered by the warranty? | Cette réparation est-elle couverte par la garantie ?
+Can I see the old parts you replaced? | Puis-je voir les anciennes pièces que vous avez remplacées ?
+Are these genuine parts or aftermarket? | Ce sont des pièces d'origine ou adaptables ?
+Can you break down the bill into parts and labor? | Pouvez-vous détailler la facture entre pièces et main-d'œuvre ?
+I'd like a second opinion before I agree to this. | Je voudrais un deuxième avis avant d'accepter.
+That's way more than the quote you gave me. | C'est bien plus que le devis que vous m'avez donné.
+The clutch is slipping, and it smells like something is burning. | L'embrayage patine et ça sent le brûlé.
+If you keep driving with that noise, you could damage the transmission. | Si vous continuez à rouler avec ce bruit, vous risquez d'abîmer la boîte de vitesses.
+It's not worth fixing; the repair costs more than the car. | Ça ne vaut pas la peine de la réparer ; la réparation coûte plus cher que la voiture.
+My car failed the inspection because of its emissions. | Ma voiture a échoué au contrôle technique à cause de ses émissions.
+`,
+});

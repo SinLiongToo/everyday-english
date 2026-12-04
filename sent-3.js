@@ -661,3 +661,54 @@ Is there enough time to make my connection? | 時間夠我趕上轉機航班嗎�
 The airline rebooked me on the next connection. | 航空公司幫我改訂了下一班轉機航班。
 `
 });
+
+// Car and scooter problems (basic)
+addPhrases("transport", {
+  basic: `
+My car won't start. | 我的車發不動。
+My scooter has a flat tire. | 我的機車爆胎了。
+Is there a repair shop near here? | 附近有修車行嗎？
+How much will it cost to fix? | 修好要多少錢？
+Can you take a look at my brakes? | 可以幫我看一下煞車嗎？
+The brakes are making a squeaking noise. | 煞車有吱吱聲。
+I need an oil change. | 我要換機油。
+Can you check the tire pressure? | 可以幫我檢查胎壓嗎？
+Can I leave it here and pick it up tomorrow? | 我可以先放這裡，明天再來牽嗎？
+It's ready. You can pick it up now. | 修好了，你現在可以來牽車。
+My headlight is out. | 我的大燈不亮了。
+`
+});
+
+// Car and scooter problems (intermediate)
+addPhrases("transport", {
+  inter: `
+The check engine light came on this morning. | 今天早上引擎故障燈亮了。
+There's a strange noise when I turn. | 轉彎時有怪聲。
+It's leaking oil. | 它在漏油。
+The engine is overheating. | 引擎過熱了。
+The steering wheel shakes at high speed. | 高速時方向盤會抖。
+The car pulls to one side. | 車子會往一邊偏。
+Please call me before you do any extra work. | 要做額外維修前請先打給我。
+Can you patch it, or do I need a new tire? | 可以補胎嗎？還是要換新胎？
+The scooter stalls when I stop at red lights. | 停紅燈時機車會熄火。
+My scooter is hard to start in the morning. | 我的機車早上很難發動。
+Your brake pads are almost worn out. | 你的來令片快磨光了。
+We need to order the part. It'll take three days. | 零件要訂，需要三天。
+`
+});
+
+// Car and scooter repairs (advanced)
+addPhrases("transport", {
+  adv: `
+Is this repair covered by the warranty? | 這次維修在保固範圍內嗎？
+Can I see the old parts you replaced? | 可以給我看換下來的舊零件嗎？
+Are these genuine parts or aftermarket? | 這是原廠零件還是副廠的？
+Can you break down the bill into parts and labor? | 可以把帳單的零件和工資分開列出來嗎？
+I'd like a second opinion before I agree to this. | 同意之前我想再找別家看看。
+That's way more than the quote you gave me. | 這比你報的價高太多了。
+The clutch is slipping, and it smells like something is burning. | 離合器打滑，還有燒焦味。
+If you keep driving with that noise, you could damage the transmission. | 有那種聲音還繼續開，可能會傷到變速箱。
+It's not worth fixing; the repair costs more than the car. | 不值得修了，修理費比車子還貴。
+My car failed the inspection because of its emissions. | 我的車因為排氣沒過驗車。
+`
+});
