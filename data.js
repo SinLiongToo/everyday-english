@@ -1279,6 +1279,52 @@ window.TOPICS = [
     }
   },
   {
+    // All words and phrases for this topic are in vocab-33.js and sent-29.js.
+    id: "bank", icon: "🏦", zh: "銀行", en: "Banking",
+    basic: {
+      v: [],
+      p: [],
+      d: [
+        ["A", "Hi, I'd like to open a savings account.", "你好，我想開一個儲蓄帳戶。"],
+        ["B", "Sure. Do you have your passport and ARC?", "好的，您有帶護照和居留證嗎？"],
+        ["A", "Yes, here they are.", "有，在這裡。"],
+        ["B", "Please fill out this form and sign at the bottom.", "請填這張表格，並在最下面簽名。"],
+        ["A", "Do I need a seal?", "我需要印章嗎？"],
+        ["B", "No, a signature is fine. How much would you like to deposit today?", "不用，簽名就可以。您今天要存多少？"],
+        ["A", "Five thousand dollars.", "五千元。"],
+        ["B", "All done. Here's your passbook and debit card. Please set your PIN at the ATM.", "辦好了，這是您的存摺和金融卡，請到提款機設定密碼。"]
+      ]
+    },
+    inter: {
+      v: [],
+      p: [],
+      d: [
+        ["A", "Hi, I'm calling about a charge on my credit card that I didn't make.", "你好，我打來是因為信用卡上有一筆不是我刷的消費。"],
+        ["B", "I'm sorry to hear that. Can you tell me the amount and date?", "很抱歉，請告訴我金額和日期。"],
+        ["A", "It's 12,800 dollars from an online store, yesterday at 2 a.m.", "一筆網路商店的一萬兩千八百元，昨天凌晨兩點。"],
+        ["B", "Do you still have the card with you?", "卡片還在您身上嗎？"],
+        ["A", "Yes, it's in my wallet.", "在，在我的錢包裡。"],
+        ["B", "Then the card details were probably stolen online. I'll block the card now.", "那卡號可能是在網路上被盜了，我現在幫您停卡。"],
+        ["A", "Will I have to pay for it?", "那筆錢要我付嗎？"],
+        ["B", "No. We'll open a dispute, and a replacement card will arrive in seven business days.", "不用，我們會提出爭議款處理，補發的新卡會在七個營業日內寄到。"]
+      ]
+    },
+    adv: {
+      v: [],
+      p: [],
+      d: [
+        ["A", "With the latest rate hike, my mortgage payment went up again.", "這次升息後，我的房貸月付額又增加了。"],
+        ["B", "Have you thought about refinancing?", "你有考慮轉貸嗎？"],
+        ["A", "Another bank offered me a lower rate, but there's a prepayment penalty here.", "另一家銀行給我比較低的利率，但這邊有提前還款違約金。"],
+        ["B", "Factor in the penalty and the appraisal fee. Does it still save you money?", "把違約金和鑑價費算進去，還是比較省嗎？"],
+        ["A", "About 150,000 over the life of the loan.", "整個貸款期間大約省十五萬。"],
+        ["B", "Then ask your current bank if they'll match the rate first.", "那先問問你現在的銀行願不願意比照利率。"],
+        ["A", "Good idea. As a long-standing customer, they might.", "好主意，我是老客戶，他們也許會。"],
+        ["B", "Just get any offer in writing and read the fine print.", "只是任何條件都要拿書面的，細則也要看清楚。"]
+      ]
+    }
+  },
+  {
     // All words for this topic are in vocab-8.js.
     id: "tech", icon: "💻", zh: "科技", en: "Technology",
     basic: {

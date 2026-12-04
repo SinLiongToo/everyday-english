@@ -6,7 +6,7 @@
    "stuck on an old version" problem); offline users get the last copy.
 
    On install it reads index.html and pre-caches every <script src> it loads,
-   so all 38 topics work offline even if they were never opened. New data
+   so all 39 topics work offline even if they were never opened. New data
    files are picked up automatically; bump CACHE only if this file's logic
    or the fixed SHELL list changes. */
 const CACHE = 'ee-v1';
