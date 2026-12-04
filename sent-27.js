@@ -281,3 +281,24 @@ Can I get an ice pack, please? | 可以給我一個冰敷袋嗎？
 Ice it for twenty minutes at a time. | 每次冰敷二十分鐘。
 `
 });
+
+// Seeing a doctor: 20 must-say sentences
+addPhrases("health", {
+  basic: `
+I'm running a fever. | 我發燒了。
+My nose is stuffed up. | 我鼻塞。
+I have diarrhea. | 我拉肚子。
+My whole body aches. | 我全身痠痛。
+I sprained my ankle. | 我扭到腳踝了。
+I have a rash. | 我起疹子了。
+I have a rash on my arm. It's really itchy. | 我手臂起疹子，好癢。
+It's been hurting for three days. | 已經痛三天了。
+I'm on medication. | 我有在吃藥。
+I'm on medication for high blood pressure. | 我有在吃高血壓的藥。
+Is it serious? | 嚴重嗎？
+How long do I take this? | 這個要吃幾天？
+Do I take it with food? | 要跟食物一起吃嗎？
+Do I need a follow-up? | 我需要回診嗎？
+Will my insurance cover this? | 保險有給付這個嗎？
+`
+});

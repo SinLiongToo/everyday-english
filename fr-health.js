@@ -1227,3 +1227,31 @@ Can I get an ice pack, please? | Je peux avoir une poche de glace, s'il vous pla
 Ice it for twenty minutes at a time. | Mettez de la glace vingt minutes à la fois.
 `,
 });
+
+// Seeing a doctor: 20 must-say sentences
+addFrench("health", {
+  words: `
+running a fever | avoir de la fièvre | Il a de la fièvre, alors il est resté à la maison.
+stuffed up | bouché | J'ai le nez bouché et je n'arrive pas à dormir.
+aches | avoir mal partout | J'ai mal partout après le vaccin contre la grippe.
+on medication | sous traitement | Dites au médecin si vous êtes sous traitement.
+follow-up | la visite de contrôle | Le médecin veut une visite de contrôle dans deux semaines.
+`,
+  phrases: `
+I'm running a fever. | J'ai de la fièvre.
+My nose is stuffed up. | J'ai le nez bouché.
+I have diarrhea. | J'ai la diarrhée.
+My whole body aches. | J'ai mal partout.
+I sprained my ankle. | Je me suis foulé la cheville.
+I have a rash. | J'ai des rougeurs sur la peau.
+I have a rash on my arm. It's really itchy. | J'ai des rougeurs sur le bras. Ça gratte beaucoup.
+It's been hurting for three days. | Ça me fait mal depuis trois jours.
+I'm on medication. | Je suis sous traitement.
+I'm on medication for high blood pressure. | Je prends un traitement pour l'hypertension.
+Is it serious? | C'est grave ?
+How long do I take this? | Combien de temps dois-je prendre ce médicament ?
+Do I take it with food? | Faut-il le prendre en mangeant ?
+Do I need a follow-up? | Est-ce que je dois revenir pour un contrôle ?
+Will my insurance cover this? | Est-ce que mon assurance va couvrir ça ?
+`,
+});

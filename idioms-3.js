@@ -457,3 +457,14 @@ dislocate | 脫臼 | He dislocated his shoulder playing rugby. | 💪
 ice pack | 冰敷袋 | Put an ice pack on it to stop the swelling. | 🧊
 `
 });
+
+// Seeing a doctor: 20 must-say sentences
+addVocab("health", {
+  basic: `
+running a fever | 發燒 | He's running a fever, so he stayed home. | 🤒
+stuffed up | （鼻子）塞住的 | My nose is stuffed up and I can't sleep. | 🤧
+aches | 痠痛（動詞） | My whole body aches after the flu shot. | 🤕
+on medication | 正在服藥 | Tell the doctor if you're on medication. | 💊
+follow-up | 回診；複診 | The doctor wants a follow-up in two weeks. | 🔁
+`
+});
