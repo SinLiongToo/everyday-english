@@ -1255,3 +1255,33 @@ Do I need a follow-up? | Est-ce que je dois revenir pour un contrôle ?
 Will my insurance cover this? | Est-ce que mon assurance va couvrir ça ?
 `,
 });
+
+// Describing pain: stabbing, stiff, tingle, tender
+addFrench("health", {
+  words: `
+stabbing pain | la douleur lancinante | J'ai ressenti une douleur lancinante dans le ventre.
+splitting headache | le mal de tête atroce | Je me suis réveillé avec un mal de tête atroce.
+stiff | raide | J'ai la nuque raide ce matin.
+tingle | picoter | Mes pieds picotent quand je reste assis trop longtemps.
+sting | piquer | L'alcool va piquer un peu sur la coupure.
+tender | sensible | Le bleu est encore sensible.
+cramp | la crampe | J'ai eu une crampe au mollet cette nuit.
+burning sensation | la sensation de brûlure | J'ai une sensation de brûlure quand j'avale.
+`,
+  phrases: `
+I felt a sharp pain in my back. | J'ai ressenti une douleur vive dans le dos.
+I have a dull ache in my shoulder. | J'ai une douleur sourde à l'épaule.
+I felt a stabbing pain in my stomach. | J'ai ressenti une douleur lancinante dans le ventre.
+I have a splitting headache. | J'ai un mal de tête atroce.
+My legs are sore after the workout. | J'ai mal aux jambes après l'entraînement.
+My neck feels stiff. | J'ai la nuque raide.
+My fingers are numb. | J'ai les doigts engourdis.
+My feet are tingling. | J'ai des picotements dans les pieds.
+My cut stings when I wash it. | Ma coupure pique quand je la lave.
+I have a burning sensation in my throat. | J'ai une sensation de brûlure dans la gorge.
+I got a cramp in my leg. | J'ai eu une crampe à la jambe.
+My knee is tender to the touch. | Mon genou est douloureux au toucher.
+I've had a headache on and off all day. | J'ai eu mal à la tête par intermittence toute la journée.
+On a scale of one to ten, it's about a seven. | Sur une échelle de un à dix, c'est à peu près sept.
+`,
+});

@@ -468,3 +468,17 @@ on medication | 正在服藥 | Tell the doctor if you're on medication. | 💊
 follow-up | 回診；複診 | The doctor wants a follow-up in two weeks. | 🔁
 `
 });
+
+// Describing pain: stabbing, stiff, tingle, tender
+addVocab("health", {
+  inter: `
+stabbing pain | 像刀割般的刺痛 | I felt a stabbing pain in my stomach. | 🔪
+splitting headache | 頭痛欲裂 | I woke up with a splitting headache. | 🤯
+stiff | 僵硬的 | My neck feels stiff this morning. | 🧍
+tingle | 刺刺麻麻 | My feet tingle when I sit too long. | ✨
+sting | 刺痛；灼痛 | Alcohol will sting a little on the cut. | 🐝
+tender | 一碰就痛的 | The bruise is still tender. | 👆
+cramp | 抽筋 | I got a cramp in my calf last night. | 🦵
+burning sensation | 灼熱感 | I have a burning sensation when I swallow. | 🔥
+`
+});

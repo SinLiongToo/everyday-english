@@ -302,3 +302,23 @@ Do I need a follow-up? | 我需要回診嗎？
 Will my insurance cover this? | 保險有給付這個嗎？
 `
 });
+
+// Describing pain: stabbing, stiff, tingle, tender
+addPhrases("health", {
+  inter: `
+I felt a sharp pain in my back. | 我突然覺得背部一陣刺痛。
+I have a dull ache in my shoulder. | 我的肩膀一直隱隱作痛。
+I felt a stabbing pain in my stomach. | 我感覺肚子一陣像刀割般的疼痛。
+I have a splitting headache. | 我頭痛得快要裂開了。
+My legs are sore after the workout. | 運動完後，我的腿很痠痛。
+My neck feels stiff. | 我的脖子覺得很僵硬。
+My fingers are numb. | 我的手指麻掉了。
+My feet are tingling. | 我的腳有刺刺麻麻的感覺。
+My cut stings when I wash it. | 我清洗傷口時會覺得刺痛。
+I have a burning sensation in my throat. | 我的喉嚨有灼熱感。
+I got a cramp in my leg. | 我的腿抽筋了。
+My knee is tender to the touch. | 我的膝蓋一碰就會痛。
+I've had a headache on and off all day. | 我今天一整天都斷斷續續地頭痛。
+On a scale of one to ten, it's about a seven. | 如果痛的程度是一到十，大概七分。
+`
+});
