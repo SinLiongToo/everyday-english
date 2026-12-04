@@ -961,3 +961,17 @@ Whatever you're planning, leave me out of it. | Quoi que tu prépares, laisse-mo
 He messed up and tried to throw me under the bus. | Il a fait une bêtise et a essayé de me faire porter le chapeau.
 `,
 });
+
+// knotty 棘手的
+addFrench("work", {
+  words: `
+knotty | épineux | L'équipe a passé des heures à discuter de ce problème épineux.
+`,
+  phrases: `
+The team spent hours discussing the knotty problem. | L'équipe a passé des heures à discuter de ce problème épineux.
+This is a knotty issue with no easy answer. | C'est une question épineuse sans réponse facile.
+Let's sleep on this knotty question and decide tomorrow. | Réfléchissons à cette question épineuse cette nuit et décidons demain.
+Pricing is always a knotty subject. | Le prix est toujours un sujet épineux.
+She untangled a knotty legal problem for us. | Elle a démêlé pour nous un problème juridique épineux.
+`,
+});

@@ -790,3 +790,14 @@ Whatever you're planning, leave me out of it. | 不管你在計畫什麼，別�
 He messed up and tried to throw me under the bus. | 他出包了，還想把責任推給我。
 `
 });
+
+// knotty 棘手的
+addPhrases("work", {
+  inter: `
+The team spent hours discussing the knotty problem. | 團隊花了好幾個小時討論這個棘手的問題。
+This is a knotty issue with no easy answer. | 這是個棘手的問題，沒有簡單的答案。
+Let's sleep on this knotty question and decide tomorrow. | 這個棘手的問題我們先想一晚，明天再決定。
+Pricing is always a knotty subject. | 定價一向是個棘手的議題。
+She untangled a knotty legal problem for us. | 她幫我們解開了一個棘手的法律問題。
+`
+});

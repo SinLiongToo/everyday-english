@@ -437,3 +437,10 @@ elaborate | 詳細說明 | Could you elaborate on that project? | 🔍
 composure | 沉著；鎮定 | She kept her composure during the panel interview. | 🧘
 `
 });
+
+// knotty 棘手的
+addVocab("work", {
+  inter: `
+knotty | 棘手的；錯綜複雜的 | The team spent hours discussing the knotty problem. | 🪢
+`
+});
