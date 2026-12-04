@@ -263,3 +263,21 @@ I'm short of breath. | 我喘不過氣。
 I'm on blood thinners. | 我在吃抗凝血藥。
 `
 });
+
+// Injury words: scrape, bump, twist, burn, dislocate, ice pack
+addPhrases("health", {
+  basic: `
+I cut my finger while chopping onions. | 我切洋蔥時割到手指。
+It's just a scrape. I'll be fine. | 只是擦傷，我沒事。
+Where did you get that bruise? | 你那塊瘀青是怎麼來的？
+I hit my head and now there's a bump. | 我撞到頭，現在腫了一個包。
+I burned my hand on the stove. | 我被爐子燙到手。
+These new shoes gave me a blister. | 這雙新鞋把我的腳磨出水泡。
+Don't pop the blister. | 不要把水泡弄破。
+She broke her arm skiing. | 她滑雪時摔斷了手臂。
+My shoulder popped out of place. | 我的肩膀脫臼了。
+The cut is deep. You might need stitches. | 傷口很深，可能需要縫針。
+Can I get an ice pack, please? | 可以給我一個冰敷袋嗎？
+Ice it for twenty minutes at a time. | 每次冰敷二十分鐘。
+`
+});

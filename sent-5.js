@@ -816,3 +816,23 @@ She has an air of elegance. | 她給人一種優雅的氣質。
 There's an air of mystery about him. | 他身上有一種神祕的氣息。
 `
 });
+
+// Everyday idioms: zone out, hit a snag, break the bank
+addPhrases("friends", {
+  inter: `
+I zoned out during the meeting. | 我開會時恍神了。
+Don't zone out while I'm talking to you. | 我在跟你說話時別發呆。
+No peeking! It's a surprise. | 不准偷看！這是驚喜。
+The answer was right under my nose the whole time. | 答案一直都在我眼皮底下。
+They were selling drugs right under the police's nose. | 他們就在警察眼皮底下販毒。
+We've hit a snag, so the launch is delayed. | 我們遇到了一點阻礙，所以上市延後了。
+Cut him some slack. It's his first day. | 對他寬容一點，今天是他第一天上班。
+Do you get the picture now? | 你現在懂了嗎？
+Read the report first to get the full picture. | 先讀報告，才能了解整個情況。
+I'm starting to lose steam after lunch. | 午餐後我開始沒力了。
+The campaign is losing steam. | 這個活動越來越沒勁了。
+We got home safe and sound. | 我們平安到家了。
+This phone won't break the bank. | 這支手機不會讓你大失血。
+We'll be there, rain or shine. | 不論晴雨我們都會到。
+`
+});

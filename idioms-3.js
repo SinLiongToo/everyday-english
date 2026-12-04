@@ -444,3 +444,16 @@ addVocab("work", {
 knotty | 棘手的；錯綜複雜的 | The team spent hours discussing the knotty problem. | 🪢
 `
 });
+
+// Injury words: scrape, bump, twist, burn, dislocate, ice pack
+addVocab("health", {
+  basic: `
+scrape | 擦傷 | I fell and got a scrape on my knee. | 🩹
+bump | 腫包 | He has a bump on his head. | 🤕
+twist | 扭到 | I twist my ankle every time I wear heels. | 🦶
+burn | 燙傷 | Run cold water over the burn for ten minutes. | 🔥
+break a bone | 骨折 | Did you break a bone? | 🦴
+dislocate | 脫臼 | He dislocated his shoulder playing rugby. | 💪
+ice pack | 冰敷袋 | Put an ice pack on it to stop the swelling. | 🧊
+`
+});

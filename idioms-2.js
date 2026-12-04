@@ -462,3 +462,16 @@ hot air | 空話；大話 | His promises are just hot air. | 💨
 an air of | （散發出）…的氣質、氣息 | He walked in with an air of confidence. | ✨
 `
 });
+
+// Everyday idioms: zone out, hit a snag, break the bank
+addVocab("friends", {
+  inter: `
+zone out | 發呆；恍神 | I tend to zone out in long meetings. | 😶
+no peeking | 不准偷看 | Close your eyes, and no peeking! | 🙈
+right under your nose | 就在你眼皮底下 | Your keys were right under your nose. | 👃
+hit a snag | 遇到阻礙；卡住 | We hit a snag with the visa. | 🧱
+get the picture | 明白；懂了 | I get the picture, you don't need to explain. | 🖼️
+lose steam | 失去動力；後繼無力 | Many projects lose steam after the first month. | 🚂
+break the bank | 花大錢；花很多錢 | A nice dinner doesn't have to break the bank. | 💸
+`
+});

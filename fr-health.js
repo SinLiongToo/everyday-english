@@ -1200,3 +1200,30 @@ I'm short of breath. | Je suis essoufflé.
 I'm on blood thinners. | Je prends des anticoagulants.
 `,
 });
+
+// Injury words: scrape, bump, twist, burn, dislocate, ice pack
+addFrench("health", {
+  words: `
+scrape | une éraflure | Je suis tombé et j'ai une éraflure au genou.
+bump | une bosse | Il a une bosse sur la tête.
+twist | se tordre | Je me tords la cheville chaque fois que je porte des talons.
+burn | une brûlure | Passez la brûlure sous l'eau froide pendant dix minutes.
+break a bone | se casser un os | Tu t'es cassé un os ?
+dislocate | se démettre | Il s'est démis l'épaule en jouant au rugby.
+ice pack | une poche de glace | Mettez une poche de glace pour réduire le gonflement.
+`,
+  phrases: `
+I cut my finger while chopping onions. | Je me suis coupé le doigt en coupant des oignons.
+It's just a scrape. I'll be fine. | C'est juste une éraflure. Ça va aller.
+Where did you get that bruise? | Où t'es-tu fait ce bleu ?
+I hit my head and now there's a bump. | Je me suis cogné la tête et maintenant j'ai une bosse.
+I burned my hand on the stove. | Je me suis brûlé la main sur la cuisinière.
+These new shoes gave me a blister. | Ces nouvelles chaussures m'ont fait une ampoule.
+Don't pop the blister. | Ne perce pas l'ampoule.
+She broke her arm skiing. | Elle s'est cassé le bras au ski.
+My shoulder popped out of place. | Mon épaule s'est déboîtée.
+The cut is deep. You might need stitches. | La coupure est profonde. Tu auras peut-être besoin de points de suture.
+Can I get an ice pack, please? | Je peux avoir une poche de glace, s'il vous plaît ?
+Ice it for twenty minutes at a time. | Mettez de la glace vingt minutes à la fois.
+`,
+});

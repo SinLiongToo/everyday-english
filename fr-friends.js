@@ -912,3 +912,32 @@ She has an air of elegance. | Elle a un air élégant.
 There's an air of mystery about him. | Il a un air mystérieux.
 `,
 });
+
+// Everyday idioms: zone out, hit a snag, break the bank
+addFrench("friends", {
+  words: `
+zone out | décrocher | J'ai tendance à décrocher pendant les longues réunions.
+no peeking | on ne triche pas | Ferme les yeux, et on ne triche pas !
+right under your nose | sous ton nez | Tes clés étaient juste sous ton nez.
+hit a snag | rencontrer un obstacle | Nous avons rencontré un obstacle avec le visa.
+get the picture | piger | J'ai pigé, pas besoin d'expliquer.
+lose steam | s'essouffler | Beaucoup de projets s'essoufflent après le premier mois.
+break the bank | se ruiner | Un bon dîner ne doit pas forcément vous ruiner.
+`,
+  phrases: `
+I zoned out during the meeting. | J'ai décroché pendant la réunion.
+Don't zone out while I'm talking to you. | Ne décroche pas pendant que je te parle.
+No peeking! It's a surprise. | On ne regarde pas ! C'est une surprise.
+The answer was right under my nose the whole time. | La réponse était sous mon nez depuis le début.
+They were selling drugs right under the police's nose. | Ils vendaient de la drogue au nez et à la barbe de la police.
+We've hit a snag, so the launch is delayed. | Nous avons rencontré un obstacle, le lancement est donc retardé.
+Cut him some slack. It's his first day. | Sois indulgent avec lui. C'est son premier jour.
+Do you get the picture now? | Tu as compris maintenant ?
+Read the report first to get the full picture. | Lis d'abord le rapport pour avoir une vue d'ensemble.
+I'm starting to lose steam after lunch. | Je commence à m'essouffler après le déjeuner.
+The campaign is losing steam. | La campagne s'essouffle.
+We got home safe and sound. | Nous sommes rentrés sains et saufs.
+This phone won't break the bank. | Ce téléphone ne va pas vous ruiner.
+We'll be there, rain or shine. | Nous serons là, qu'il pleuve ou qu'il vente.
+`,
+});
