@@ -712,3 +712,30 @@ It's not worth fixing; the repair costs more than the car. | 不值得修了，�
 My car failed the inspection because of its emissions. | 我的車因為排氣沒過驗車。
 `
 });
+
+// Hotel stay: key card, check-in, towels
+addPhrases("airport", {
+  basic: `
+I'd like to check in, please. | 我想辦理入住，謝謝。
+I have a reservation for two nights. | 我訂了兩晚的住宿。
+Can I leave my luggage here before check-in? | 入住前可以先寄放行李嗎？
+Could we have two key cards, please? | 可以給我們兩張房卡嗎？
+Could we have a room facing the garden? | 可以幫我們安排面向花園的房間嗎？
+Could we have two single beds instead of a double bed? | 可以安排兩張單人床，而不是一張雙人床嗎？
+What time is breakfast served? | 早餐幾點開始供應？
+Where is breakfast served? | 早餐在哪裡供應？
+Could I have my room made up, please? | 可以請人幫我整理房間嗎？
+Could I have some extra towels, please? | 可以再多給我幾條毛巾嗎？
+Is smoking allowed on the balcony? | 陽臺可以吸菸嗎？
+Is eating allowed here? | 這裡可以吃東西嗎？
+Can I have my key card, please? | 可以把房卡給我嗎？
+I lost my key card. | 我的房卡弄丟了。
+What time is check-out? | 退房時間是幾點？
+My key card isn't working. | 我的房卡沒辦法用。
+I'm locked out of my room. | 我被鎖在房門外了。
+Could I get a wake-up call at six? | 可以六點打電話叫我起床嗎？
+The air conditioner in my room isn't working. | 我房間的冷氣壞了。
+Could I change rooms? It's too noisy. | 可以換房間嗎？太吵了。
+Can you keep my bags after check-out? | 退房後可以幫我寄放行李嗎？
+`
+});

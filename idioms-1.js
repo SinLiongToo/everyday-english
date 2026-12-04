@@ -506,3 +506,25 @@ rip-off | 敲竹槓；坑錢 | That repair bill was a rip-off. | 💸
 bodywork | 鈑金 | The bodywork will take a week. | 🚗
 `
 });
+
+// Hotel stay: key card, check-in, towels
+addVocab("airport", {
+  basic: `
+key card | 房卡 | Could I have another key card, please? | 💳
+room key | 房間鑰匙；房卡 | I left my room key in the room. | 🔑
+front desk | （飯店）櫃檯 | Ask at the front desk for a map. | 🛎️
+under the name | 以……的名字（訂位） | I have a reservation under the name James Smith. | 📛
+single bed | 單人床 | The room has two single beds. | 🛏️
+double bed | 雙人床 | We asked for a double bed. | 🛏️
+twin room | 雙床房 | A twin room is better for traveling with a friend. | 👯
+sea view | 海景 | Our room has a sea view. | 🌊
+luggage storage | 行李寄放 | Is there luggage storage at the hotel? | 🧳
+housekeeping | 房務（清潔人員） | Housekeeping comes in the morning. | 🧹
+make up the room | 整理房間 | Please make up the room while we're at breakfast. | 🛏️
+fresh towels | 乾淨的毛巾（換新） | Could I have some fresh towels, please? | 🧺
+extra towels | 額外的毛巾 | We need extra towels for the kids. | 🧻
+late check-out | 延後退房 | Is late check-out available? | 🕐
+do not disturb | 請勿打擾 | Hang the do not disturb sign on the door. | 🚫
+room service | 客房服務（送餐） | We ordered room service for dinner. | 🍽️
+`
+});

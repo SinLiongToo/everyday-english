@@ -681,3 +681,48 @@ Is there enough time to make my connection? | Est-ce que j'ai assez de temps pou
 The airline rebooked me on the next connection. | La compagnie aérienne m'a remis sur la correspondance suivante.
 `,
 });
+
+// Hotel stay: key card, check-in, towels
+addFrench("airport", {
+  words: `
+key card | la carte-clé | Pourrais-je avoir une autre carte-clé, s'il vous plaît ?
+room key | la clé de la chambre | J'ai laissé la clé de la chambre dans la chambre.
+front desk | la réception | Demandez un plan à la réception.
+under the name | au nom de | J'ai une réservation au nom de James Smith.
+single bed | le lit simple | La chambre a deux lits simples.
+double bed | le lit double | Nous avons demandé un lit double.
+twin room | la chambre à deux lits | Une chambre à deux lits est plus pratique pour voyager avec un ami.
+sea view | la vue sur la mer | Notre chambre a vue sur la mer.
+luggage storage | la consigne à bagages | Y a-t-il une consigne à bagages à l'hôtel ?
+housekeeping | le service d'étage | Le service d'étage passe le matin.
+make up the room | faire la chambre | Veuillez faire la chambre pendant que nous prenons le petit-déjeuner.
+fresh towels | des serviettes propres | Pourrais-je avoir des serviettes propres, s'il vous plaît ?
+extra towels | des serviettes supplémentaires | Il nous faut des serviettes supplémentaires pour les enfants.
+late check-out | le départ tardif | Le départ tardif est-il possible ?
+do not disturb | ne pas déranger | Accrochez le panneau « ne pas déranger » à la porte.
+room service | le service en chambre | Nous avons commandé le service en chambre pour le dîner.
+`,
+  phrases: `
+I'd like to check in, please. | Je voudrais m'enregistrer, s'il vous plaît.
+I have a reservation for two nights. | J'ai une réservation pour deux nuits.
+Can I leave my luggage here before check-in? | Puis-je laisser mes bagages ici avant l'enregistrement ?
+Could we have two key cards, please? | Pourrions-nous avoir deux cartes-clés, s'il vous plaît ?
+Could we have a room facing the garden? | Pourrions-nous avoir une chambre donnant sur le jardin ?
+Could we have two single beds instead of a double bed? | Pourrions-nous avoir deux lits simples au lieu d'un lit double ?
+What time is breakfast served? | À quelle heure le petit-déjeuner est-il servi ?
+Where is breakfast served? | Où le petit-déjeuner est-il servi ?
+Could I have my room made up, please? | Pourriez-vous faire ma chambre, s'il vous plaît ?
+Could I have some extra towels, please? | Pourrais-je avoir quelques serviettes supplémentaires, s'il vous plaît ?
+Is smoking allowed on the balcony? | Est-il permis de fumer sur le balcon ?
+Is eating allowed here? | Est-il permis de manger ici ?
+Can I have my key card, please? | Puis-je avoir ma carte-clé, s'il vous plaît ?
+I lost my key card. | J'ai perdu ma carte-clé.
+What time is check-out? | À quelle heure faut-il libérer la chambre ?
+My key card isn't working. | Ma carte-clé ne fonctionne pas.
+I'm locked out of my room. | Je suis enfermé dehors, ma porte s'est refermée.
+Could I get a wake-up call at six? | Pourrais-je avoir un réveil téléphonique à six heures ?
+The air conditioner in my room isn't working. | La climatisation de ma chambre ne fonctionne pas.
+Could I change rooms? It's too noisy. | Pourrais-je changer de chambre ? C'est trop bruyant.
+Can you keep my bags after check-out? | Pouvez-vous garder mes bagages après le départ ?
+`,
+});
