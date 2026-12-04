@@ -314,3 +314,10 @@ rock-solid evidence | 確鑿的證據；鐵證 | The police have rock-solid evid
 rock solid | 非常可靠；穩如磐石 | Her alibi is rock solid. | 💪
 `
 });
+
+// get to the bottom of 查個水落石出
+addVocab("news", {
+  inter: `
+get to the bottom of | 查明真相；查個水落石出 | Police vowed to get to the bottom of the attack. | 🔍
+`
+});

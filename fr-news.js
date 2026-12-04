@@ -689,3 +689,18 @@ The video footage is rock-solid evidence. | Les images vidéo sont une preuve ir
 His argument is rock solid. | Son argument est solide comme un roc.
 `,
 });
+
+// get to the bottom of 查個水落石出
+addFrench("news", {
+  words: `
+get to the bottom of | faire toute la lumière sur | La police a promis de faire toute la lumière sur l'attaque.
+`,
+  phrases: `
+We'll get to the bottom of this. | Nous allons tirer cette affaire au clair.
+I'm going to get to the bottom of this, no matter how long it takes. | Je vais tirer cette affaire au clair, peu importe le temps que ça prendra.
+Investigators are trying to get to the bottom of what caused the crash. | Les enquêteurs tentent de déterminer la cause de l'accident.
+The minister promised to get to the bottom of the scandal. | Le ministre a promis de faire toute la lumière sur le scandale.
+Did you ever get to the bottom of why the bill was so high? | As-tu fini par comprendre pourquoi la facture était si élevée ?
+Let's get to the bottom of it before we blame anyone. | Allons au fond des choses avant d'accuser qui que ce soit.
+`,
+});

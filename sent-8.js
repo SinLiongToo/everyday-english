@@ -626,3 +626,15 @@ The video footage is rock-solid evidence. | 這段影片就是鐵證。
 His argument is rock solid. | 他的論點非常站得住腳。
 `
 });
+
+// get to the bottom of 查個水落石出
+addPhrases("news", {
+  inter: `
+We'll get to the bottom of this. | 我們會把這件事查個水落石出。
+I'm going to get to the bottom of this, no matter how long it takes. | 不管花多久，我都要查清楚這件事。
+Investigators are trying to get to the bottom of what caused the crash. | 調查人員正在查明墜機原因。
+The minister promised to get to the bottom of the scandal. | 部長承諾要徹查這起醜聞。
+Did you ever get to the bottom of why the bill was so high? | 你後來有查出帳單為什麼那麼高嗎？
+Let's get to the bottom of it before we blame anyone. | 在怪罪任何人之前，先把事情查清楚。
+`
+});
