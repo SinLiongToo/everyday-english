@@ -854,3 +854,20 @@ You too, have a good one! | 你也是，祝你愉快！
 The store was supposed to open at nine. What gives? | 店不是九點要開嗎？怎麼回事？
 `
 });
+
+// 順路: heading that way, on my way, out of my way
+addPhrases("friends", {
+  inter: `
+Can you drop me off near the station? | 可以在車站附近放我下車嗎？
+Sure! I'm heading that way anyway. | 當然可以！反正我也要往那邊去。
+Is the supermarket far from here? | 超市離這裡很遠嗎？
+No, it's on my way home. | 不遠，就在我回家的路上。
+Would it be too much trouble to take this to the office? | 把這個拿去辦公室會不會太麻煩你？
+Not at all. It's not out of my way. | 完全不麻煩，又不用特別繞路。
+I can pick you up. It's on my way. | 我可以去接你，順路。
+Are you sure? I don't want you to go out of your way. | 你確定嗎？我不想讓你特地跑一趟。
+It's a bit out of my way, but I don't mind. | 有點不順路，不過我不介意。
+Thanks for going out of your way to help me. | 謝謝你特地來幫我。
+Which way are you heading? | 你要往哪個方向？
+`
+});

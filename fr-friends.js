@@ -967,3 +967,26 @@ You too, have a good one! | Toi aussi, bonne journée !
 The store was supposed to open at nine. What gives? | Le magasin devait ouvrir à neuf heures. Qu'est-ce qui se passe ?
 `,
 });
+
+// 順路: heading that way, on my way, out of my way
+addFrench("friends", {
+  words: `
+heading that way | aller dans cette direction | Monte. Je vais dans cette direction de toute façon.
+on my way | sur mon chemin | La poste est sur mon chemin pour aller au travail.
+out of my way | pas sur mon chemin | Désolé, l'aéroport n'est pas vraiment sur mon chemin.
+go out of your way | se donner du mal | Tu n'avais pas besoin de te donner autant de mal pour moi.
+`,
+  phrases: `
+Can you drop me off near the station? | Tu peux me déposer près de la gare ?
+Sure! I'm heading that way anyway. | Bien sûr ! Je vais dans cette direction de toute façon.
+Is the supermarket far from here? | Le supermarché est loin d'ici ?
+No, it's on my way home. | Non, c'est sur mon chemin pour rentrer.
+Would it be too much trouble to take this to the office? | Est-ce que ça te dérangerait d'apporter ça au bureau ?
+Not at all. It's not out of my way. | Pas du tout. Ce n'est pas un détour pour moi.
+I can pick you up. It's on my way. | Je peux passer te prendre. C'est sur mon chemin.
+Are you sure? I don't want you to go out of your way. | Tu es sûr ? Je ne veux pas que tu fasses un détour pour moi.
+It's a bit out of my way, but I don't mind. | C'est un peu un détour, mais ça ne me dérange pas.
+Thanks for going out of your way to help me. | Merci de t'être donné du mal pour m'aider.
+Which way are you heading? | Tu vas dans quelle direction ?
+`,
+});

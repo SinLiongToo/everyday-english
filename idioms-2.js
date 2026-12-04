@@ -487,3 +487,13 @@ have a good one | 祝你今天愉快（道別用語） | Thanks for your help. H
 what gives | 怎麼回事？到底發生什麼事？ | You've been acting strangely all day. What gives? | 🤨
 `
 });
+
+// 順路: heading that way, on my way, out of my way
+addVocab("friends", {
+  inter: `
+heading that way | 正要往那個方向去 | Hop in. I'm heading that way anyway. | 🧭
+on my way | 在我（要去的）路上；順路 | The post office is on my way to work. | 🛣️
+out of my way | 讓我繞路的；不順路的 | Sorry, the airport is a bit out of my way. | ↪️
+go out of your way | 特地；刻意費心（去做） | You didn't have to go out of your way for me. | 🙏
+`
+});
