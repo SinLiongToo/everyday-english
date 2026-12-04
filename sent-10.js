@@ -307,3 +307,221 @@ What is the budget and headcount for the team? | 這個團隊的預算和人力�
 How has the role evolved since it was created? | 這個職位設立以來有什麼變化？
 `
 });
+
+// 面試實用句（基礎）
+addPhrases("interview", {
+  basic: `
+Good morning. I have an interview at ten o'clock. | 早安，我十點有面試。
+Who should I ask for? | 我該找哪位？
+Where should I wait? | 我應該在哪裡等？
+Sorry I'm late. The bus was slow. | 抱歉我遲到了，公車太慢了。
+Here is my resume. | 這是我的履歷。
+I brought a copy of my resume. | 我帶了一份履歷。
+I'm 18 and I just finished high school. | 我 18 歲，剛高中畢業。
+I'm in my second year of college. | 我大學二年級。
+I study business. | 我念商科。
+I'm from Taichung. | 我是台中人。
+I moved here last year. | 我去年搬來這裡。
+I saw your sign in the window. | 我看到你們窗上貼的徵人告示。
+My friend told me about this job. | 我朋友跟我說了這份工作。
+I saw the job online. | 我在網路上看到這份工作。
+I want to learn new skills. | 我想學新技能。
+I want to practice my English. | 我想練習英文。
+I like helping customers. | 我喜歡幫助客人。
+I enjoy working in a team. | 我喜歡團隊合作。
+I worked at a restaurant last summer. | 我去年夏天在餐廳打工。
+I was a waiter for six months. | 我當了六個月的服務生。
+I worked as a cashier. | 我當過收銀員。
+I took orders and served food. | 我負責點餐和送餐。
+I stocked the shelves. | 我負責補貨上架。
+I've done some babysitting. | 我當過臨時保母。
+I helped at my family's shop. | 我在家裡的店幫忙過。
+I'm patient. | 我很有耐心。
+I'm honest. | 我很誠實。
+I'm organized. | 我做事很有條理。
+I'm good at making coffee. | 我很會煮咖啡。
+I can type fast. | 我打字很快。
+I can use Word and Excel. | 我會用 Word 和 Excel。
+I have a driver's license. | 我有駕照。
+I can lift heavy boxes. | 我可以搬重箱子。
+I don't mind standing all day. | 我不介意整天站著。
+I can work on holidays. | 我國定假日也可以上班。
+I can work evenings. | 我晚上可以上班。
+I can work full-time in the summer. | 暑假我可以做全職。
+I'm looking for a part-time job. | 我在找兼職工作。
+Is this job full-time or part-time? | 這是全職還是兼職？
+How many days a week is it? | 一週要上幾天班？
+What are the working hours? | 上班時間是幾點到幾點？
+Do you pay weekly or monthly? | 薪水是週領還是月領？
+Is there overtime pay? | 有加班費嗎？
+Do I get free meals? | 有供餐嗎？
+Is there a staff discount? | 有員工折扣嗎？
+Where is the job located? | 工作地點在哪裡？
+Can I change my shifts? | 我可以換班嗎？
+What should I wear to work? | 上班要穿什麼？
+Do I need any experience? | 需要經驗嗎？
+Do you have any openings? | 你們有職缺嗎？
+Are you still hiring? | 你們還在徵人嗎？
+Can I fill out an application form? | 我可以填一份應徵表嗎？
+Can you spell your name for me? | 可以拼一下你的名字嗎？
+Can I have your email address? | 可以給我你的電子郵件嗎？
+What's the best time to call you? | 什麼時間打給你最方便？
+Can you come in for a trial shift? | 你可以來試做一天嗎？
+Sure, what day works for you? | 好啊，哪天方便？
+Can you come back tomorrow? | 你明天可以再來一趟嗎？
+Sorry, could you repeat the question? | 抱歉，可以再說一次問題嗎？
+What does that word mean? | 那個字是什麼意思？
+I don't know yet, but I can learn. | 我還不會，但我可以學。
+I've never done that before. | 我以前沒做過。
+I'm excited about this job. | 我對這份工作很期待。
+I think I'm a good fit. | 我覺得我很適合。
+Thank you for meeting with me. | 謝謝您跟我面談。
+It was nice talking to you. | 很高興跟您聊天。
+When will I know the result? | 我什麼時候會知道結果？
+Please call me if you have any questions. | 如果有任何問題，請打給我。
+I'll wait for your call. | 我等您的電話。
+They offered me the job! | 他們錄取我了！
+`
+});
+
+// 面試實用句（中級）
+addPhrases("interview", {
+  inter: `
+How did you hear about this position? | 你是怎麼得知這個職缺的？
+A former colleague referred me. | 一位前同事推薦我來的。
+I came across the opening on your website. | 我在你們官網上看到這個職缺。
+What attracted you to this role? | 這個職位哪裡吸引你？
+I'm drawn to your focus on sustainability. | 你們對永續的重視很吸引我。
+I've been using your app for years. | 我用你們的 App 好多年了。
+How would your colleagues describe you? | 你的同事會怎麼形容你？
+They'd say I'm reliable and easy to work with. | 他們會說我很可靠、很好共事。
+What motivates you at work? | 什麼會激勵你工作？
+I'm motivated by solving real problems for customers. | 幫客戶解決實際問題最能激勵我。
+What are you most proud of in your career? | 你職涯中最自豪的是什麼？
+I'm most proud of training five new hires last year. | 我最自豪的是去年訓練了五位新人。
+Tell me about a mistake you made at work. | 說說你在工作上犯過的一個錯。
+I once sent a report with the wrong figures. | 我曾經寄出一份數字錯誤的報告。
+I told my manager right away and corrected it the same day. | 我馬上告訴主管，當天就改正了。
+Now I always double-check my numbers. | 現在我都會再次核對數字。
+How do you handle criticism? | 你怎麼面對批評？
+I see feedback as a chance to improve. | 我把回饋視為進步的機會。
+How do you handle tight deadlines? | 你怎麼應付很趕的期限？
+I break big tasks into smaller steps. | 我會把大任務拆成小步驟。
+Tell me about a time you helped a coworker. | 說說你幫助同事的經驗。
+Have you ever had a conflict with a coworker? | 你曾經跟同事起衝突嗎？
+We talked it through privately and found a compromise. | 我們私下談開，找到折衷方案。
+Do you prefer working alone or in a team? | 你比較喜歡獨立作業還是團隊合作？
+I enjoy both, depending on the task. | 兩種我都喜歡，看任務而定。
+What kind of manager do you work best with? | 你跟哪種主管合作最好？
+I work best with a manager who gives clear goals. | 我跟會給明確目標的主管合作最好。
+What do you do in your free time? | 你空閒時做什麼？
+I run three times a week; it helps me stay focused. | 我一週跑三次步，讓我保持專注。
+Are you applying to other companies? | 你有應徵其他公司嗎？
+Yes, but this role is my top choice. | 有，但這個職位是我的第一志願。
+What was your biggest achievement in your last job? | 你上一份工作最大的成就是什麼？
+I reduced customer complaints by 25 percent. | 我讓客訴減少了 25%。
+What did you like least about your last job? | 你上一份工作最不喜歡哪一點？
+I wanted more chances to work with overseas clients. | 我希望有更多跟海外客戶合作的機會。
+Can you explain this gap in your resume? | 可以說明一下履歷上這段空白嗎？
+I took six months off to travel and study English. | 我花了半年去旅行和學英文。
+How soon could you join us? | 你最快什麼時候可以加入？
+I could start in two weeks. | 我兩週後可以上班。
+How do you keep your skills up to date? | 你怎麼讓自己的技能保持最新？
+I take online courses and read industry news. | 我上線上課程、看產業新聞。
+What would you do in your first week here? | 你來這裡第一週會做什麼？
+I'd get to know the team and learn how things work. | 我會先認識團隊、了解運作方式。
+Are you comfortable with shift work? | 你可以接受輪班嗎？
+How much notice do you need to give? | 你需要提前多久提離職？
+What's your current salary? | 你目前的薪水是多少？
+I'd rather focus on the value I can bring to this role. | 我比較想聚焦在我能為這個職位帶來的價值。
+Is the salary negotiable? | 薪水可以談嗎？
+What benefits do you offer? | 你們提供哪些福利？
+How many days of annual leave do I get? | 一年有幾天特休？
+Is there a probation period? | 有試用期嗎？
+Are there opportunities for promotion? | 有升遷機會嗎？
+What's the dress code here? | 這裡的服裝規定是什麼？
+Is hybrid work possible? | 可以混合辦公嗎？
+What tools does the team use? | 團隊用哪些工具？
+What's the biggest challenge for someone in this role? | 這個職位最大的挑戰是什麼？
+How would you describe the company culture? | 你會怎麼形容公司文化？
+Is there anything else you'd like to know about me? | 還有什麼想了解我的嗎？
+I'm sorry, the connection dropped. Could you repeat that? | 抱歉，剛剛斷線了，可以再說一次嗎？
+Can you hear me clearly? | 您聽得清楚嗎？
+I'll send you my portfolio after the interview. | 面試後我會把作品集寄給您。
+Here are my references. | 這是我的推薦人資料。
+My former manager is happy to give a reference. | 我前主管很樂意幫我寫推薦。
+We'd like to invite you to a second interview. | 我們想邀請您來第二次面試。
+Does Thursday at 2 p.m. work for you? | 週四下午兩點您方便嗎？
+Could we reschedule the interview? | 我們可以改面試時間嗎？
+I'm writing to confirm my interview on Monday. | 寫信來確認我週一的面試。
+I'm still very interested in the role. | 我仍然對這個職位很有興趣。
+We'd like to offer you the position. | 我們想錄取您。
+Thank you for considering me. | 謝謝您考慮我。
+`
+});
+
+// 面試實用句（高級）
+addPhrases("interview", {
+  adv: `
+What's a professional risk you took, and how did it turn out? | 你冒過什麼職涯風險？結果如何？
+Tell me about a time you had to deliver bad news to a client. | 說說你必須向客戶傳達壞消息的經驗。
+How do you make decisions when the data is conflicting? | 數據互相矛盾時，你怎麼做決定？
+Describe a time you pushed back on a senior leader. | 說說你反駁高層的經驗。
+How do you build credibility with a new team? | 你怎麼在新團隊中建立信任？
+What's the hardest feedback you've ever received? | 你收過最難接受的回饋是什麼？
+How do you decide what not to do? | 你怎麼決定哪些事不做？
+Tell me about a time you had to let someone go. | 說說你必須資遣某人的經驗。
+How do you manage a team across different time zones? | 你怎麼管理跨時區的團隊？
+What would your harshest critic say about you? | 對你最嚴厲的批評者會怎麼說你？
+I tend to set the bar high, and I've learned to adjust it for each person. | 我習慣把標準訂得很高，後來學會依每個人調整。
+I don't shy away from difficult conversations. | 我不會逃避困難的對話。
+I escalated the issue only after exhausting other options. | 我是在其他方法都試過後才往上呈報。
+I aligned the stakeholders around a shared goal. | 我讓各利害關係人圍繞共同目標達成共識。
+I brought data to the discussion instead of opinions. | 我在討論時拿出數據，而不是意見。
+We scaled the team from five to thirty people in eighteen months. | 我們在十八個月內把團隊從五人擴編到三十人。
+I owned the P&L for a 20-million-dollar business unit. | 我負責一個兩千萬美元事業部的損益。
+I championed the move to a data-driven culture. | 我推動公司轉向數據導向的文化。
+I mentored junior staff through a formal program. | 我透過正式計畫輔導資淺同仁。
+The key lesson was to communicate early and often. | 最重要的教訓是要及早且經常溝通。
+Looking back, I underestimated how much change people can absorb. | 回頭看，我低估了大家能承受的改變程度。
+I'd frame it as a learning experience rather than a failure. | 我會把它看成學習經驗，而不是失敗。
+My philosophy is to hire people smarter than me. | 我的理念是聘用比我更聰明的人。
+I measure success by the team's results, not my own. | 我用團隊的成果衡量成功，而不是我個人的。
+I'm drawn to roles where I can build something from the ground up. | 我喜歡能從零開始打造東西的職位。
+This role sits right at the intersection of my experience and interests. | 這個職位正好結合了我的經驗和興趣。
+I've reached a ceiling in my current organization. | 我在現在的公司已經碰到天花板了。
+I'm looking for a mission I can fully stand behind. | 我在找一個能全心認同的使命。
+How does the company measure the impact of this role? | 公司怎麼衡量這個職位的影響？
+What keeps you up at night about this business? | 這個事業最讓您擔心的是什麼？
+Where did the last person in this role succeed or struggle? | 前一位在這個職位的人，哪裡做得好、哪裡吃力？
+How are decisions made between product and engineering? | 產品和工程之間怎麼做決策？
+What's the company's runway, and when is the next funding round? | 公司資金還能撐多久？下一輪募資是什麼時候？
+How has the team handled the recent reorganization? | 團隊怎麼因應最近的組織調整？
+What does career progression look like from this role? | 從這個職位往上的職涯發展路徑是什麼？
+How do you see the team evolving over the next two years? | 您認為團隊未來兩年會怎麼發展？
+What would make you hesitate to hire me? | 有什麼會讓您猶豫是否錄用我？
+I'd like to clarify a point I made earlier. | 我想補充說明我剛才提到的一點。
+To put it in context, the market shrank by 30 percent that year. | 補充背景，那一年市場萎縮了 30%。
+I'd rather not speculate, but here's how I'd approach it. | 我不想隨便猜測，但我會這樣處理。
+I don't have direct experience with that, but here's something comparable. | 我沒有直接相關的經驗，但有一個類似的例子。
+I'd need to understand the constraints before giving a firm answer. | 我需要先了解限制條件，才能給出明確答案。
+I'm open to discussing a lower base with a higher bonus. | 我願意談較低的底薪搭配較高的獎金。
+Could the title be revisited given the scope of the role? | 考量職責範圍，職稱能否再調整？
+I'd like to negotiate an extra week of vacation. | 我想爭取多一週的假。
+Would the company cover relocation expenses? | 公司會負擔搬遷費用嗎？
+Is there a guaranteed salary review after six months? | 六個月後一定會有調薪評估嗎？
+Could we agree on a start date that allows a proper handover? | 我們能否訂一個可以好好交接的到職日？
+I'd like some time to discuss the offer with my family. | 我想花點時間跟家人討論這份錄取通知。
+Thank you for your patience while I considered the offer. | 謝謝您在我考慮期間的耐心等候。
+I've received the written offer and everything looks in order. | 我收到書面錄取通知了，一切都沒問題。
+A good interview feels more like a conversation than an interrogation. | 好的面試比較像對話，而不是審問。
+Prepare stories, not scripts. | 準備故事，不是背稿。
+Mirror the interviewer's tone without copying it. | 配合面試官的語氣，但不要照抄。
+The last question often matters more than you think. | 最後一個問題往往比你以為的重要。
+Research your interviewers on LinkedIn beforehand. | 事先在 LinkedIn 上查一下面試官。
+Close the interview by restating why you're a strong fit. | 用重申你為何非常適合來結束面試。
+A thoughtful follow-up email can set you apart. | 一封用心的追蹤信能讓你脫穎而出。
+Silence after an offer is a negotiation tool. | 收到錄取後的沉默也是一種談判工具。
+Know your walk-away number before you negotiate. | 談判前要先知道你的底線數字。
+`
+});

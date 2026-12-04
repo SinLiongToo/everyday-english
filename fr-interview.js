@@ -665,3 +665,230 @@ What is the budget and headcount for the team? | Quels sont le budget et l'effec
 How has the role evolved since it was created? | Comment le poste a-t-il évolué depuis sa création ?
 `,
 });
+
+// 面試實用句（基礎）
+addFrench("interview", {
+  words: `
+
+`,
+  phrases: `
+Good morning. I have an interview at ten o'clock. | Bonjour. J'ai un entretien à dix heures.
+Who should I ask for? | À qui dois-je m'adresser ?
+Where should I wait? | Où dois-je attendre ?
+Sorry I'm late. The bus was slow. | Désolé pour le retard. Le bus était lent.
+Here is my resume. | Voici mon CV.
+I brought a copy of my resume. | J'ai apporté une copie de mon CV.
+I'm 18 and I just finished high school. | J'ai 18 ans et je viens de finir le lycée.
+I'm in my second year of college. | Je suis en deuxième année à l'université.
+I study business. | J'étudie le commerce.
+I'm from Taichung. | Je viens de Taichung.
+I moved here last year. | J'ai emménagé ici l'année dernière.
+I saw your sign in the window. | J'ai vu votre affiche sur la vitrine.
+My friend told me about this job. | Un ami m'a parlé de ce poste.
+I saw the job online. | J'ai vu l'offre en ligne.
+I want to learn new skills. | Je veux apprendre de nouvelles compétences.
+I want to practice my English. | Je veux pratiquer mon anglais.
+I like helping customers. | J'aime aider les clients.
+I enjoy working in a team. | J'aime travailler en équipe.
+I worked at a restaurant last summer. | J'ai travaillé dans un restaurant l'été dernier.
+I was a waiter for six months. | J'ai été serveur pendant six mois.
+I worked as a cashier. | J'ai travaillé comme caissier.
+I took orders and served food. | Je prenais les commandes et je servais les plats.
+I stocked the shelves. | Je remplissais les rayons.
+I've done some babysitting. | J'ai fait du baby-sitting.
+I helped at my family's shop. | J'ai aidé dans le magasin de ma famille.
+I'm patient. | Je suis patient.
+I'm honest. | Je suis honnête.
+I'm organized. | Je suis organisé.
+I'm good at making coffee. | Je sais bien faire le café.
+I can type fast. | Je tape vite.
+I can use Word and Excel. | Je sais utiliser Word et Excel.
+I have a driver's license. | J'ai le permis de conduire.
+I can lift heavy boxes. | Je peux porter des cartons lourds.
+I don't mind standing all day. | Ça ne me dérange pas de rester debout toute la journée.
+I can work on holidays. | Je peux travailler les jours fériés.
+I can work evenings. | Je peux travailler le soir.
+I can work full-time in the summer. | Je peux travailler à temps plein l'été.
+I'm looking for a part-time job. | Je cherche un travail à temps partiel.
+Is this job full-time or part-time? | Ce poste est à temps plein ou à temps partiel ?
+How many days a week is it? | C'est combien de jours par semaine ?
+What are the working hours? | Quels sont les horaires de travail ?
+Do you pay weekly or monthly? | Vous payez à la semaine ou au mois ?
+Is there overtime pay? | Les heures supplémentaires sont-elles payées ?
+Do I get free meals? | Les repas sont-ils offerts ?
+Is there a staff discount? | Y a-t-il une réduction pour le personnel ?
+Where is the job located? | Où se trouve le lieu de travail ?
+Can I change my shifts? | Est-ce que je peux changer mes horaires ?
+What should I wear to work? | Qu'est-ce que je dois porter au travail ?
+Do I need any experience? | Faut-il de l'expérience ?
+Do you have any openings? | Avez-vous des postes vacants ?
+Are you still hiring? | Vous recrutez encore ?
+Can I fill out an application form? | Je peux remplir un formulaire de candidature ?
+Can you spell your name for me? | Vous pouvez épeler votre nom ?
+Can I have your email address? | Je peux avoir votre adresse e-mail ?
+What's the best time to call you? | Quel est le meilleur moment pour vous appeler ?
+Can you come in for a trial shift? | Pouvez-vous venir faire une journée d'essai ?
+Sure, what day works for you? | Bien sûr, quel jour vous convient ?
+Can you come back tomorrow? | Vous pouvez revenir demain ?
+Sorry, could you repeat the question? | Désolé, vous pouvez répéter la question ?
+What does that word mean? | Que veut dire ce mot ?
+I don't know yet, but I can learn. | Je ne sais pas encore, mais je peux apprendre.
+I've never done that before. | Je ne l'ai jamais fait.
+I'm excited about this job. | Ce poste me motive beaucoup.
+I think I'm a good fit. | Je pense que je corresponds bien au poste.
+Thank you for meeting with me. | Merci de m'avoir reçu.
+It was nice talking to you. | J'ai été ravi de discuter avec vous.
+When will I know the result? | Quand vais-je connaître le résultat ?
+Please call me if you have any questions. | Appelez-moi si vous avez des questions.
+I'll wait for your call. | J'attends votre appel.
+They offered me the job! | Ils m'ont proposé le poste !
+`,
+});
+
+// 面試實用句（中級）
+addFrench("interview", {
+  words: `
+
+`,
+  phrases: `
+How did you hear about this position? | Comment avez-vous entendu parler de ce poste ?
+A former colleague referred me. | Un ancien collègue m'a recommandé.
+I came across the opening on your website. | J'ai vu l'offre sur votre site web.
+What attracted you to this role? | Qu'est-ce qui vous a attiré dans ce poste ?
+I'm drawn to your focus on sustainability. | Votre engagement pour le développement durable m'attire.
+I've been using your app for years. | J'utilise votre application depuis des années.
+How would your colleagues describe you? | Comment vos collègues vous décriraient-ils ?
+They'd say I'm reliable and easy to work with. | Ils diraient que je suis fiable et qu'on travaille facilement avec moi.
+What motivates you at work? | Qu'est-ce qui vous motive au travail ?
+I'm motivated by solving real problems for customers. | Ce qui me motive, c'est de résoudre de vrais problèmes pour les clients.
+What are you most proud of in your career? | De quoi êtes-vous le plus fier dans votre carrière ?
+I'm most proud of training five new hires last year. | Je suis surtout fier d'avoir formé cinq nouvelles recrues l'année dernière.
+Tell me about a mistake you made at work. | Parlez-moi d'une erreur que vous avez commise au travail.
+I once sent a report with the wrong figures. | J'ai une fois envoyé un rapport avec de mauvais chiffres.
+I told my manager right away and corrected it the same day. | J'ai prévenu mon responsable tout de suite et je l'ai corrigé le jour même.
+Now I always double-check my numbers. | Maintenant, je vérifie toujours deux fois mes chiffres.
+How do you handle criticism? | Comment gérez-vous la critique ?
+I see feedback as a chance to improve. | Je vois les retours comme une occasion de progresser.
+How do you handle tight deadlines? | Comment gérez-vous les délais serrés ?
+I break big tasks into smaller steps. | Je divise les grosses tâches en petites étapes.
+Tell me about a time you helped a coworker. | Parlez-moi d'une fois où vous avez aidé un collègue.
+Have you ever had a conflict with a coworker? | Avez-vous déjà eu un conflit avec un collègue ?
+We talked it through privately and found a compromise. | On en a discuté en privé et on a trouvé un compromis.
+Do you prefer working alone or in a team? | Préférez-vous travailler seul ou en équipe ?
+I enjoy both, depending on the task. | J'aime les deux, selon la tâche.
+What kind of manager do you work best with? | Avec quel type de responsable travaillez-vous le mieux ?
+I work best with a manager who gives clear goals. | Je travaille mieux avec un responsable qui fixe des objectifs clairs.
+What do you do in your free time? | Que faites-vous pendant votre temps libre ?
+I run three times a week; it helps me stay focused. | Je cours trois fois par semaine ; ça m'aide à rester concentré.
+Are you applying to other companies? | Postulez-vous dans d'autres entreprises ?
+Yes, but this role is my top choice. | Oui, mais ce poste est mon premier choix.
+What was your biggest achievement in your last job? | Quelle a été votre plus grande réussite dans votre dernier emploi ?
+I reduced customer complaints by 25 percent. | J'ai réduit les réclamations clients de 25 %.
+What did you like least about your last job? | Qu'est-ce que vous aimiez le moins dans votre dernier emploi ?
+I wanted more chances to work with overseas clients. | Je voulais plus d'occasions de travailler avec des clients étrangers.
+Can you explain this gap in your resume? | Pouvez-vous expliquer ce trou dans votre CV ?
+I took six months off to travel and study English. | J'ai pris six mois pour voyager et étudier l'anglais.
+How soon could you join us? | Dans combien de temps pourriez-vous nous rejoindre ?
+I could start in two weeks. | Je pourrais commencer dans deux semaines.
+How do you keep your skills up to date? | Comment maintenez-vous vos compétences à jour ?
+I take online courses and read industry news. | Je suis des cours en ligne et je lis l'actualité du secteur.
+What would you do in your first week here? | Que feriez-vous pendant votre première semaine ici ?
+I'd get to know the team and learn how things work. | J'apprendrais à connaître l'équipe et la façon dont les choses fonctionnent.
+Are you comfortable with shift work? | Le travail en horaires décalés vous convient-il ?
+How much notice do you need to give? | Quel est votre préavis ?
+What's your current salary? | Quel est votre salaire actuel ?
+I'd rather focus on the value I can bring to this role. | Je préfère me concentrer sur ce que je peux apporter à ce poste.
+Is the salary negotiable? | Le salaire est-il négociable ?
+What benefits do you offer? | Quels avantages proposez-vous ?
+How many days of annual leave do I get? | Combien de jours de congés annuels ai-je ?
+Is there a probation period? | Y a-t-il une période d'essai ?
+Are there opportunities for promotion? | Y a-t-il des possibilités de promotion ?
+What's the dress code here? | Quel est le code vestimentaire ici ?
+Is hybrid work possible? | Le travail hybride est-il possible ?
+What tools does the team use? | Quels outils l'équipe utilise-t-elle ?
+What's the biggest challenge for someone in this role? | Quel est le plus grand défi pour quelqu'un à ce poste ?
+How would you describe the company culture? | Comment décririez-vous la culture d'entreprise ?
+Is there anything else you'd like to know about me? | Y a-t-il autre chose que vous aimeriez savoir sur moi ?
+I'm sorry, the connection dropped. Could you repeat that? | Désolé, la connexion a coupé. Pouvez-vous répéter ?
+Can you hear me clearly? | Vous m'entendez bien ?
+I'll send you my portfolio after the interview. | Je vous enverrai mon portfolio après l'entretien.
+Here are my references. | Voici mes références.
+My former manager is happy to give a reference. | Mon ancien responsable est prêt à donner une référence.
+We'd like to invite you to a second interview. | Nous aimerions vous inviter à un deuxième entretien.
+Does Thursday at 2 p.m. work for you? | Jeudi à 14 h, ça vous convient ?
+Could we reschedule the interview? | Pourrions-nous reporter l'entretien ?
+I'm writing to confirm my interview on Monday. | Je vous écris pour confirmer mon entretien de lundi.
+I'm still very interested in the role. | Ce poste m'intéresse toujours beaucoup.
+We'd like to offer you the position. | Nous aimerions vous proposer le poste.
+Thank you for considering me. | Merci d'avoir examiné ma candidature.
+`,
+});
+
+// 面試實用句（高級）
+addFrench("interview", {
+  words: `
+
+`,
+  phrases: `
+What's a professional risk you took, and how did it turn out? | Quel risque professionnel avez-vous pris, et comment cela s'est-il passé ?
+Tell me about a time you had to deliver bad news to a client. | Parlez-moi d'une fois où vous avez dû annoncer une mauvaise nouvelle à un client.
+How do you make decisions when the data is conflicting? | Comment prenez-vous des décisions quand les données se contredisent ?
+Describe a time you pushed back on a senior leader. | Décrivez une fois où vous avez tenu tête à un dirigeant.
+How do you build credibility with a new team? | Comment gagnez-vous en crédibilité auprès d'une nouvelle équipe ?
+What's the hardest feedback you've ever received? | Quel est le retour le plus difficile que vous ayez reçu ?
+How do you decide what not to do? | Comment décidez-vous de ce qu'il ne faut pas faire ?
+Tell me about a time you had to let someone go. | Parlez-moi d'une fois où vous avez dû licencier quelqu'un.
+How do you manage a team across different time zones? | Comment gérez-vous une équipe répartie sur plusieurs fuseaux horaires ?
+What would your harshest critic say about you? | Que dirait de vous votre critique le plus sévère ?
+I tend to set the bar high, and I've learned to adjust it for each person. | J'ai tendance à placer la barre haut, et j'ai appris à l'ajuster pour chacun.
+I don't shy away from difficult conversations. | Je n'évite pas les conversations difficiles.
+I escalated the issue only after exhausting other options. | Je n'ai fait remonter le problème qu'après avoir épuisé les autres options.
+I aligned the stakeholders around a shared goal. | J'ai rallié les parties prenantes autour d'un objectif commun.
+I brought data to the discussion instead of opinions. | J'ai apporté des données à la discussion plutôt que des opinions.
+We scaled the team from five to thirty people in eighteen months. | Nous avons fait passer l'équipe de cinq à trente personnes en dix-huit mois.
+I owned the P&L for a 20-million-dollar business unit. | J'étais responsable du compte de résultat d'une unité de 20 millions de dollars.
+I championed the move to a data-driven culture. | J'ai porté le passage à une culture fondée sur les données.
+I mentored junior staff through a formal program. | J'ai encadré des collaborateurs juniors dans le cadre d'un programme officiel.
+The key lesson was to communicate early and often. | La leçon clé, c'était de communiquer tôt et souvent.
+Looking back, I underestimated how much change people can absorb. | Avec le recul, j'ai sous-estimé la quantité de changement que les gens peuvent absorber.
+I'd frame it as a learning experience rather than a failure. | Je le présenterais comme une expérience d'apprentissage plutôt qu'un échec.
+My philosophy is to hire people smarter than me. | Ma philosophie est d'embaucher des gens plus brillants que moi.
+I measure success by the team's results, not my own. | Je mesure la réussite aux résultats de l'équipe, pas aux miens.
+I'm drawn to roles where I can build something from the ground up. | Je suis attiré par les postes où je peux construire quelque chose à partir de zéro.
+This role sits right at the intersection of my experience and interests. | Ce poste se situe exactement au croisement de mon expérience et de mes intérêts.
+I've reached a ceiling in my current organization. | J'ai atteint un plafond dans mon organisation actuelle.
+I'm looking for a mission I can fully stand behind. | Je cherche une mission à laquelle je peux adhérer pleinement.
+How does the company measure the impact of this role? | Comment l'entreprise mesure-t-elle l'impact de ce poste ?
+What keeps you up at night about this business? | Qu'est-ce qui vous empêche de dormir concernant cette activité ?
+Where did the last person in this role succeed or struggle? | Où la personne précédente à ce poste a-t-elle réussi ou rencontré des difficultés ?
+How are decisions made between product and engineering? | Comment les décisions sont-elles prises entre le produit et l'ingénierie ?
+What's the company's runway, and when is the next funding round? | Quelle est la trésorerie de l'entreprise, et à quand la prochaine levée de fonds ?
+How has the team handled the recent reorganization? | Comment l'équipe a-t-elle vécu la récente réorganisation ?
+What does career progression look like from this role? | À quoi ressemble l'évolution de carrière à partir de ce poste ?
+How do you see the team evolving over the next two years? | Comment voyez-vous l'équipe évoluer au cours des deux prochaines années ?
+What would make you hesitate to hire me? | Qu'est-ce qui vous ferait hésiter à m'embaucher ?
+I'd like to clarify a point I made earlier. | J'aimerais préciser un point que j'ai évoqué plus tôt.
+To put it in context, the market shrank by 30 percent that year. | Pour remettre les choses en contexte, le marché a reculé de 30 % cette année-là.
+I'd rather not speculate, but here's how I'd approach it. | Je préfère ne pas spéculer, mais voici comment je l'aborderais.
+I don't have direct experience with that, but here's something comparable. | Je n'ai pas d'expérience directe, mais voici quelque chose de comparable.
+I'd need to understand the constraints before giving a firm answer. | J'aurais besoin de comprendre les contraintes avant de donner une réponse ferme.
+I'm open to discussing a lower base with a higher bonus. | Je suis ouvert à un salaire de base plus bas avec une prime plus élevée.
+Could the title be revisited given the scope of the role? | Le titre pourrait-il être revu compte tenu de l'étendue du poste ?
+I'd like to negotiate an extra week of vacation. | J'aimerais négocier une semaine de congés supplémentaire.
+Would the company cover relocation expenses? | L'entreprise prendrait-elle en charge les frais de déménagement ?
+Is there a guaranteed salary review after six months? | Une révision salariale est-elle garantie après six mois ?
+Could we agree on a start date that allows a proper handover? | Pourrions-nous convenir d'une date de début qui permette une bonne passation ?
+I'd like some time to discuss the offer with my family. | J'aimerais un peu de temps pour discuter de l'offre avec ma famille.
+Thank you for your patience while I considered the offer. | Merci pour votre patience pendant que j'examinais l'offre.
+I've received the written offer and everything looks in order. | J'ai reçu l'offre écrite et tout semble en ordre.
+A good interview feels more like a conversation than an interrogation. | Un bon entretien ressemble plus à une conversation qu'à un interrogatoire.
+Prepare stories, not scripts. | Préparez des histoires, pas des scripts.
+Mirror the interviewer's tone without copying it. | Adaptez-vous au ton de l'interlocuteur sans le copier.
+The last question often matters more than you think. | La dernière question compte souvent plus qu'on ne le pense.
+Research your interviewers on LinkedIn beforehand. | Renseignez-vous sur vos interlocuteurs sur LinkedIn avant l'entretien.
+Close the interview by restating why you're a strong fit. | Concluez l'entretien en rappelant pourquoi vous correspondez bien au poste.
+A thoughtful follow-up email can set you apart. | Un e-mail de suivi réfléchi peut vous démarquer.
+Silence after an offer is a negotiation tool. | Le silence après une offre est un outil de négociation.
+Know your walk-away number before you negotiate. | Connaissez votre seuil de refus avant de négocier.
+`,
+});
