@@ -57,3 +57,234 @@ B | Got it. When should we come back? | 了解。我們什麼時候回診？
 A | Come back in one week. If he faints or has chest pain, go to the ER right away. | 一週後回診。如果他昏倒或胸痛，馬上去急診。
 B | Thank you, doctor. That really helps. | 謝謝醫生，這真的很有幫助。
 `);
+
+// Job interview scenario dialogues (10 x 20 lines)
+addDialog("interview", "basic", { zh: "咖啡店兼職面試", en: "A Part-Time Job Interview at a Café" }, `
+A | Hi, are you Kevin? I'm Lisa, the store manager. | 嗨，你是凱文嗎？我是店長麗莎。
+B | Yes, hi Lisa. Thank you for seeing me today. | 是的，麗莎你好。謝謝你今天跟我見面。
+A | Please have a seat. Would you like some water? | 請坐。要喝點水嗎？
+B | No, thank you. I'm fine. | 不用了，謝謝，我很好。
+A | So, why do you want to work at our café? | 那麼，你為什麼想來我們咖啡店工作？
+B | I come here often, and I love the friendly atmosphere. | 我常來這裡，很喜歡這裡友善的氣氛。
+A | Have you ever made coffee before? | 你以前煮過咖啡嗎？
+B | Only at home, but I watch a lot of videos and I learn fast. | 只在家裡煮過，不過我看了很多影片，而且學得很快。
+A | That's okay. We'll train you. What days can you work? | 沒關係，我們會訓練你。你哪幾天可以上班？
+B | I'm free on weekends and on Wednesday afternoons. | 我週末和週三下午有空。
+A | Our weekend shift starts at seven in the morning. Is that okay? | 我們週末的班早上七點開始，可以嗎？
+B | Yes, I'm an early riser. That's no problem. | 可以，我很早起，沒問題。
+A | Great. The pay is 200 dollars an hour, plus tips. | 很好。時薪 200 元，另外有小費。
+B | That sounds good. Do staff get free drinks? | 聽起來不錯。員工有免費飲料嗎？
+A | Yes, one free drink per shift and half price on food. | 有，每班一杯免費飲料，餐點半價。
+B | Nice! Do I need to wear a uniform? | 太好了！需要穿制服嗎？
+A | We give you an apron. Just wear black pants and comfortable shoes. | 我們會發圍裙給你，你穿黑色長褲和好走的鞋就好。
+B | Got it. When will I hear from you? | 了解。我什麼時候會收到通知？
+A | Can you come in on Saturday for a trial shift? | 你週六可以來試做一班嗎？
+B | Absolutely. See you on Saturday! | 當然可以。週六見！
+`);
+
+addDialog("interview", "basic", { zh: "便利商店夜班面試", en: "Interviewing for a Night Shift at a Convenience Store" }, `
+A | Good evening. You're here about the night shift, right? | 晚安。你是來應徵夜班的，對嗎？
+B | Yes. I saw the sign on the door. | 對，我看到門上貼的告示。
+A | The shift is from 11 p.m. to 7 a.m. Can you stay awake all night? | 班是晚上十一點到早上七點，你能整晚不睡嗎？
+B | Yes. I'm a night owl, so it's not hard for me. | 可以，我是夜貓子，對我來說不難。
+A | Have you worked in a store before? | 你以前在店裡工作過嗎？
+B | Yes, I worked at a supermarket for one year. | 有，我在超市做過一年。
+A | What did you do there? | 你在那裡做什麼？
+B | I worked the cash register and stocked the shelves. | 我負責收銀和補貨上架。
+A | Good. At night we also clean the store and check deliveries. | 很好。晚上我們還要打掃店面、點收進貨。
+B | That's fine. I don't mind cleaning. | 沒問題，我不介意打掃。
+A | Sometimes drunk customers come in. How would you handle that? | 有時候會有喝醉的客人進來，你會怎麼處理？
+B | I'd stay calm and polite, and call the police if there's danger. | 我會保持冷靜、有禮貌，有危險就報警。
+A | That's the right answer. Safety comes first. | 這是正確答案，安全第一。
+B | Is there a break during the night? | 晚上有休息時間嗎？
+A | Yes, you get a one-hour break around 3 a.m. | 有，凌晨三點左右可以休息一小時。
+B | And is the night shift paid more? | 夜班薪水比較高嗎？
+A | Yes, there's an extra 30 dollars an hour for night work. | 對，夜班每小時多 30 元。
+B | Great. I can start next Monday. | 太好了，我下週一就可以開始。
+A | Perfect. Bring your ID and bank book on your first day. | 很好。第一天帶身分證和存摺來。
+B | I will. Thank you very much! | 我會的，非常謝謝你！
+`);
+
+addDialog("interview", "basic", { zh: "接到錄取電話", en: "Getting the Job Offer Call" }, `
+A | Hello, is this Mia Wang? | 喂，請問是王米亞嗎？
+B | Yes, speaking. | 是，我就是。
+A | Hi Mia, this is David from Sunny Bakery. We met last Tuesday. | 嗨米亞，我是陽光麵包店的大衛，我們上週二見過面。
+B | Oh, hi David! Nice to hear from you. | 噢，嗨大衛！很高興接到你的電話。
+A | I have good news. We'd like to offer you the job. | 我有好消息，我們想錄用你。
+B | Really? That's wonderful! Thank you so much! | 真的嗎？太棒了！非常謝謝你！
+A | You're welcome. Can you start on the first of next month? | 不客氣。你下個月一號可以開始上班嗎？
+B | Yes, I can. What time should I come in? | 可以。我應該幾點到？
+A | Please come at 8 a.m. on your first day. | 第一天請早上八點到。
+B | Okay. Where should I go when I arrive? | 好。到的時候要去哪裡？
+A | Use the back door and ask for Jenny. She'll train you. | 走後門，找珍妮，她會帶你。
+B | Should I bring anything? | 我需要帶什麼嗎？
+A | Bring your ID and a photo for your staff card. | 帶身分證和一張照片做員工證。
+B | No problem. Will I get a contract? | 沒問題。會有合約嗎？
+A | Yes, we'll sign it on your first day. Please read it carefully. | 會，第一天簽。請仔細看。
+B | I will. And what about the uniform? | 我會的。那制服呢？
+A | We'll give you two shirts and a hat. | 我們會給你兩件上衣和一頂帽子。
+B | Great. I'm really excited to join the team. | 太好了。我真的很期待加入團隊。
+A | We're excited too. See you on the first! | 我們也很期待。一號見！
+B | See you then. Thanks again, David! | 到時見。再次謝謝你，大衛！
+`);
+
+addDialog("interview", "inter", { zh: "電話初篩面試", en: "A Phone Screening with a Recruiter" }, `
+A | Hi, is this Jason Lee? This is Karen from ABC Tech's HR team. | 嗨，請問是李傑森嗎？我是 ABC 科技人資部的凱倫。
+B | Yes, hi Karen. Thanks for calling. | 是的，凱倫你好，謝謝你打來。
+A | Is now still a good time to talk for about fifteen minutes? | 現在還方便聊十五分鐘左右嗎？
+B | Yes, it's a good time. | 方便，現在可以。
+A | Great. Could you give me a quick overview of your background? | 很好。可以簡單介紹一下你的背景嗎？
+B | Sure. I've worked in IT support for four years, mostly at a logistics company. | 好的。我做 IT 支援四年了，大部分在一家物流公司。
+A | What made you apply for our help desk lead position? | 你為什麼應徵我們的服務台主管職位？
+B | I've been training new team members, and I'm ready to take on a leadership role. | 我一直在帶新進同仁，已經準備好擔任主管角色。
+A | How many tickets does your team handle each day? | 你們團隊每天處理多少張工單？
+B | About two hundred, and we resolve most of them within four hours. | 大約兩百張，大部分在四小時內解決。
+A | Impressive. Are you comfortable supporting users in English? | 很厲害。你可以用英文支援使用者嗎？
+B | Yes, about a third of our users are overseas, so I use English every day. | 可以，我們大約三分之一的使用者在海外，所以我每天都用英文。
+A | What are your salary expectations for this role? | 這個職位你的期望薪資是多少？
+B | I'm looking for around 60,000 a month, but I'm open to discussion. | 我希望月薪六萬左右，但可以再談。
+A | That's within our range. What's your notice period? | 這在我們的範圍內。你的離職預告期是多久？
+B | One month. | 一個月。
+A | Good. The next step is a video interview with the IT manager. | 好的。下一步是跟 IT 經理視訊面試。
+B | Sounds great. Could you tell me what that interview will focus on? | 太好了。可以告訴我那場面試會著重在哪些方面嗎？
+A | Mostly technical questions and how you'd lead the team. I'll email you some time slots. | 主要是技術問題和你會怎麼帶團隊。我會把可以的時段寄給你。
+B | Thank you, Karen. I look forward to it. | 謝謝你，凱倫，我很期待。
+`);
+
+addDialog("interview", "inter", { zh: "視訊面試出狀況", en: "Technical Problems in a Video Interview" }, `
+A | Hi Sophie, can you hear me? | 嗨蘇菲，聽得到我嗎？
+B | Yes, but your video is frozen. | 聽得到，但你的畫面卡住了。
+A | Sorry about that. Is it better now? | 抱歉，現在好一點了嗎？
+B | Yes, now I can see you clearly. | 好了，現在看得很清楚。
+A | Great. Let's start. Tell me about your current role. | 很好，我們開始吧。說說你現在的工作。
+B | I'm a marketing coordinator. I plan events and manage our social media. | 我是行銷專員，負責規劃活動和管理社群媒體。
+A | Sorry, you cut out for a second. Could you repeat the last part? | 抱歉，你剛剛斷了一下，可以再說一次最後那段嗎？
+B | Of course. I said I manage our social media accounts. | 當然。我說我負責管理社群帳號。
+A | Thanks. What results are you most proud of? | 謝謝。你最自豪的成果是什麼？
+B | Last year, our Instagram followers doubled, and event sign-ups rose by 40 percent. | 去年我們的 IG 追蹤數翻倍，活動報名人數增加了 40%。
+A | How did you achieve that? | 你是怎麼做到的？
+B | We posted short videos three times a week and worked with local influencers. | 我們每週發三次短影音，並跟在地網紅合作。
+A | Sounds effective. There's some background noise on your side. | 聽起來很有效。你那邊有點背景噪音。
+B | I'm sorry, that's construction next door. Let me close the window. | 抱歉，是隔壁在施工，我把窗戶關起來。
+A | Thanks, that's much better. Do you have any questions for me? | 謝謝，好多了。你有什麼問題想問我嗎？
+B | Yes. How does the marketing team work with the sales team? | 有。行銷團隊和業務團隊怎麼合作？
+A | We have a joint meeting every Monday to plan campaigns together. | 我們每週一開聯合會議，一起規劃活動。
+B | That sounds great. What are the next steps? | 聽起來很好。下一步是什麼？
+A | We'll get back to you by Friday. Thanks for your patience with the technical issues. | 我們週五前會回覆你。謝謝你對技術問題的耐心。
+B | No problem at all. Thank you for your time! | 一點都不麻煩，謝謝你撥空！
+`);
+
+addDialog("interview", "inter", { zh: "行為面試題（STAR 回答）", en: "Answering Behavioral Questions" }, `
+A | Tell me about a time you had to deal with an angry customer. | 說說你處理生氣客人的經驗。
+B | Sure. A customer's order was delayed by a week, and he called me very upset. | 好的。有位客人的訂單延遲了一週，他打電話來非常生氣。
+A | What did you do? | 你怎麼做？
+B | First, I listened without interrupting and apologized for the delay. | 首先，我不打斷地聽他說，並為延遲道歉。
+A | And then? | 然後呢？
+B | I checked the shipment and found it was stuck at customs. | 我查了貨運，發現卡在海關。
+A | How did you solve it? | 你怎麼解決？
+B | I worked with our logistics team to speed it up and gave him a discount on his next order. | 我跟物流團隊合作加快處理，並給他下一張訂單折扣。
+A | What was the result? | 結果呢？
+B | He got the order two days later, and he's still one of our regular customers. | 他兩天後收到貨，現在仍是我們的常客。
+A | Good. Now tell me about a time you disagreed with a teammate. | 很好。現在說說你跟隊友意見不合的經驗。
+B | A coworker wanted to cut testing to meet a deadline, but I was worried about quality. | 有位同事想為了趕期限減少測試，但我擔心品質。
+A | How did you handle it? | 你怎麼處理？
+B | I suggested we test only the most important features first and finish the rest after launch. | 我建議先測最重要的功能，其餘上線後再補。
+A | Did your coworker agree? | 你同事同意嗎？
+B | Yes. We met the deadline, and there were no major bugs. | 同意。我們趕上期限，也沒有重大錯誤。
+A | What did you learn from that? | 你從中學到什麼？
+B | That a compromise is often better than proving who's right. | 折衷往往比證明誰對更好。
+A | That's a good lesson. You give very clear examples. | 這是很好的一課。你舉的例子很清楚。
+B | Thank you. I try to prepare real stories before interviews. | 謝謝，我面試前都會準備真實的例子。
+`);
+
+addDialog("interview", "inter", { zh: "談錄取條件與福利", en: "Discussing the Offer and Benefits" }, `
+A | Hi Daniel, thanks for coming back in. We'd like to offer you the position. | 嗨丹尼爾，謝謝你再來一趟。我們想錄用你。
+B | Thank you! I'm very happy to hear that. | 謝謝！聽到這個消息我很開心。
+A | The starting salary is 52,000 a month. | 起薪是每月五萬二。
+B | Thank you. Could you tell me more about the benefits? | 謝謝。可以多說一點福利嗎？
+A | You'll get labor and health insurance, a year-end bonus, and 10 days of annual leave. | 你會有勞健保、年終獎金和十天特休。
+B | How is the year-end bonus calculated? | 年終獎金怎麼計算？
+A | It's usually two months' salary, depending on company performance. | 通常是兩個月薪水，視公司營運狀況而定。
+B | I see. Is there any flexibility on the base salary? | 了解。底薪有調整空間嗎？
+A | What did you have in mind? | 你希望多少？
+B | Based on my experience and the market rate, I was hoping for 56,000. | 根據我的經驗和市場行情，我希望是五萬六。
+A | I can't promise that, but I'll talk to my manager. | 我沒辦法保證，但我會跟主管討論。
+B | Thank you. I'd also like to ask about working from home. | 謝謝。我也想問在家工作的事。
+A | After the three-month probation, you can work from home two days a week. | 三個月試用期後，每週可以在家工作兩天。
+B | That's great. Is there a training budget? | 太好了。有訓練預算嗎？
+A | Yes, each employee gets 20,000 a year for courses or certifications. | 有，每位員工每年有兩萬元可以上課或考證照。
+B | That's very generous. When do you need my answer? | 很大方。你們需要我什麼時候回覆？
+A | Could you let us know by next Wednesday? | 下週三前可以告訴我們嗎？
+B | Sure. Could you send me the offer in writing as well? | 可以。也可以把錄取條件以書面寄給我嗎？
+A | Of course. I'll email it to you this afternoon. | 當然，我今天下午寄給你。
+B | Thank you. I'll review it and get back to you soon. | 謝謝，我看過後會盡快回覆。
+`);
+
+addDialog("interview", "adv", { zh: "主管職終面：與總經理對談", en: "Final Round with the General Manager" }, `
+A | Thanks for making it to the final round. I've read the panel's notes, so let's go a bit deeper. | 謝謝你進到最後一關。我看過面試小組的紀錄，我們聊得深入一點。
+B | Thank you. I appreciate the chance to meet you in person. | 謝謝，很高興有機會當面見到您。
+A | Our sales have been flat for two years. What would you do in your first ninety days? | 我們業績已經兩年持平。你上任前九十天會做什麼？
+B | I'd start by listening: meeting key clients, the sales team, and product, to understand why growth stalled. | 我會先傾聽：拜訪重要客戶、業務團隊和產品部門，了解成長停滯的原因。
+A | And if the answer is that our product is simply outdated? | 如果答案是我們的產品就是過時了呢？
+B | Then I'd be honest about it and build a case for investment, backed by customer data. | 那我會坦白說，並用客戶數據建立投資提案。
+A | You'd be inheriting a team where two senior people applied for this job. | 你會接手一個團隊，裡面有兩位資深同仁也應徵了這個職位。
+B | I'd meet them one-on-one early, acknowledge their experience, and give them real ownership. | 我會盡早跟他們一對一談，肯定他們的經驗，並給他們真正的主導權。
+A | What if one of them keeps undermining you? | 如果其中一位一直扯你後腿呢？
+B | I'd address it directly and privately, set clear expectations, and document the follow-up. | 我會私下直接處理，設定明確期望，並記錄後續追蹤。
+A | Tell me about a strategy of yours that didn't work. | 說說你有哪個策略沒有成功。
+B | I pushed a premium pricing model too early, and we lost two mid-sized clients. | 我太早推高價方案，結果流失了兩家中型客戶。
+A | What did you change afterward? | 之後你改了什麼？
+B | We introduced tiered pricing, won one client back, and now I pilot big changes with a small group first. | 我們推出分級定價，挽回一家客戶，現在重大改變我都會先小規模試行。
+A | Why are you leaving a stable role for a company that's struggling? | 你為什麼要離開穩定的工作，來一家正在掙扎的公司？
+B | Because turnarounds are where I've had the most impact, and I believe in your product's core. | 因為轉型期是我最能發揮影響力的時候，而且我相信你們產品的核心價值。
+A | That's a good answer. What questions do you have for me? | 好答案。你有什麼問題想問我？
+B | How much freedom would I have to restructure the team and the budget? | 我在調整團隊和預算上會有多大的自主權？
+A | Within the first year, you'd have full authority, as long as we agree on the targets. | 第一年內，只要我們對目標有共識，你有完全的決定權。
+B | That's exactly what I was hoping to hear. Thank you for your candor. | 這正是我希望聽到的，謝謝您的坦誠。
+`);
+
+addDialog("interview", "adv", { zh: "談薪與比較兩份錄取", en: "Negotiating with a Competing Offer" }, `
+A | Hi Rachel, I hear you have some thoughts on our offer. | 嗨瑞秋，聽說你對我們的錄取條件有些想法。
+B | Yes. First, I want to say I'm genuinely excited about the role and the team. | 對。首先我想說，我真的很期待這個職位和團隊。
+A | We're glad to hear that. What's on your mind? | 很高興聽到這樣說。你在想什麼？
+B | I've received another offer with a base salary about 15 percent higher. | 我收到另一份錄取，底薪大約高 15%。
+A | I see. Can you share which part of the package matters most to you? | 了解。可以說說整體條件中你最在意哪部分嗎？
+B | Base salary is important, but long-term growth matters more. | 底薪很重要，但長期發展更重要。
+A | Our base is fairly fixed for this level, but there may be room elsewhere. | 這個職級的底薪相當固定，但其他地方可能有空間。
+B | Would a signing bonus or additional stock options be possible? | 有可能給簽約獎金或額外的股票選擇權嗎？
+A | I could likely get approval for a one-time signing bonus. | 一次性的簽約獎金我應該能爭取到核准。
+B | That would help close the gap. What about the performance review timing? | 那能縮小差距。績效考核的時間呢？
+A | Normally it's after twelve months. | 通常是滿十二個月後。
+B | Could we agree on a review at six months, with a salary adjustment if I meet the targets? | 我們能否約定六個月考核，達標就調薪？
+A | That's reasonable. I'll need to put the targets in writing. | 這很合理，我需要把目標寫成書面。
+B | That works for me. Clear targets help both sides. | 我可以接受，明確的目標對雙方都好。
+A | If we can do the bonus and the six-month review, are you ready to accept? | 如果我們能給簽約獎金和六個月考核，你準備好接受了嗎？
+B | If those are confirmed in the written offer, yes, I'd be happy to accept. | 如果這些都寫進書面錄取通知，是的，我很樂意接受。
+A | Great. I'll go back to the hiring manager today. | 很好，我今天就回去跟用人主管談。
+B | Thank you for working with me on this. I know these conversations aren't always easy. | 謝謝你願意跟我一起談，我知道這種對話不一定容易。
+A | Not at all. It shows you know your value. | 一點也不會，這表示你知道自己的價值。
+B | I appreciate that. I look forward to your update. | 謝謝你這樣說，期待你的消息。
+`);
+
+addDialog("interview", "adv", { zh: "被拒後請求回饋", en: "Asking for Feedback After a Rejection" }, `
+A | Hi Tom, thanks for taking my call. I know you've already sent the decision. | 嗨湯姆，謝謝你接我電話。我知道你已經寄出結果了。
+B | Of course, Grace. I'm sorry it wasn't better news. | 當然，葛蕾絲。很抱歉不是好消息。
+A | I'm disappointed, but I'd really value any feedback you can share. | 我很失望，但非常希望能聽聽你的回饋。
+B | I'm happy to. Honestly, it was a very close decision. | 很樂意。老實說，這是很接近的決定。
+A | That's good to know. What tipped the balance? | 很高興知道這點。最後是什麼讓結果傾向另一邊？
+B | The other candidate had more hands-on experience with large-scale data migration. | 另一位候選人在大規模資料轉移上有更多實務經驗。
+A | That makes sense. Was there anything in how I answered that held me back? | 這說得通。我回答的方式有沒有扣分的地方？
+B | Your answers were strong, but sometimes you said "we" so much that it was hard to see your own role. | 你的回答很好，但有時一直說「我們」，比較難看出你個人的角色。
+A | That's really helpful. I'll be more specific about my own contributions. | 這很有幫助，我會更具體說明自己的貢獻。
+B | Also, the case study was good, but you could have explained your assumptions earlier. | 另外，案例分析不錯，但你可以更早說明你的假設。
+A | I see. I jumped into the numbers too quickly. | 了解，我太快跳進數字了。
+B | Exactly. Walking us through your thinking first would have helped. | 沒錯，先帶我們了解你的思路會更好。
+A | Thank you for being so candid. Would you consider me for future openings? | 謝謝你這麼坦白。未來有職缺時會考慮我嗎？
+B | Definitely. The team liked you, and we may open a similar role next quarter. | 一定會。團隊很喜歡你，我們下一季可能會開類似的職位。
+A | I'd love to stay in touch. May I connect with you on LinkedIn? | 我很想保持聯絡，可以在 LinkedIn 加你嗎？
+B | Please do. I'll let you know if something comes up. | 請加。有機會我會通知你。
+A | In the meantime, I'll take a course on data migration to close that gap. | 這段期間，我會去上資料轉移的課來補足不足。
+B | That's a great idea. It will make you an even stronger candidate. | 好主意，這會讓你成為更有競爭力的人選。
+A | Thanks again, Tom. This conversation was really valuable. | 再次謝謝你，湯姆，這次談話很有價值。
+B | My pleasure, Grace. Best of luck, and I hope we work together soon. | 不客氣，葛蕾絲。祝你好運，希望很快能一起共事。
+`);
