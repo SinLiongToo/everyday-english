@@ -475,3 +475,15 @@ lose steam | 失去動力；後繼無力 | Many projects lose steam after the fi
 break the bank | 花大錢；花很多錢 | A nice dinner doesn't have to break the bank. | 💸
 `
 });
+
+// Short everyday expressions: running on coffee, what gives, I gotta run
+addVocab("friends", {
+  inter: `
+running on coffee | 全靠咖啡撐著；靠咖啡續命 | I barely slept last night. I'm running on coffee today. | ☕
+six seven | 6-7（網路迷因用語，沒有固定意思） | Why does everyone keep saying six seven? | 🤷
+on the dot | 準時；分秒不差 | The train arrived at 9:00 on the dot. | ⏰
+I gotta run | 我得先走了 | It's getting late. I gotta run! | 🏃
+have a good one | 祝你今天愉快（道別用語） | Thanks for your help. Have a good one! | 👋
+what gives | 怎麼回事？到底發生什麼事？ | You've been acting strangely all day. What gives? | 🤨
+`
+});

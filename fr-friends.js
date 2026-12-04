@@ -941,3 +941,29 @@ This phone won't break the bank. | Ce téléphone ne va pas vous ruiner.
 We'll be there, rain or shine. | Nous serons là, qu'il pleuve ou qu'il vente.
 `,
 });
+
+// Short everyday expressions: running on coffee, what gives, I gotta run
+addFrench("friends", {
+  words: `
+running on coffee | carburer au café | J'ai à peine dormi cette nuit. Aujourd'hui, je carbure au café.
+six seven | six seven (mème internet) | Pourquoi tout le monde n'arrête pas de dire six seven ?
+on the dot | pile | Le train est arrivé à 9 h pile.
+I gotta run | je dois filer | Il se fait tard. Je dois filer !
+have a good one | bonne journée | Merci pour votre aide. Bonne journée !
+what gives | qu'est-ce qui se passe | Tu es bizarre depuis ce matin. Qu'est-ce qui se passe ?
+`,
+  phrases: `
+I'm running on coffee and four hours of sleep. | Je carbure au café et à quatre heures de sommeil.
+Please keep me in the loop if anything changes. | Tiens-moi au courant s'il y a du changement.
+Before we start, let's make sure we're on the same page. | Avant de commencer, assurons-nous d'être sur la même longueur d'onde.
+I've been cleaning the house all afternoon. I'm beat! | J'ai fait le ménage tout l'après-midi. Je suis crevé !
+Sorry I forgot to bring your book. | Désolé, j'ai oublié d'apporter ton livre.
+Don't sweat it. You can bring it next time. | Ne t'en fais pas. Tu l'apporteras la prochaine fois.
+The movie starts at 7:30, so let's be there right on the dot. | Le film commence à 19 h 30, alors soyons là pile à l'heure.
+Don't worry about the test. It's a piece of cake. | Ne t'inquiète pas pour l'examen. C'est du gâteau.
+My brother lives abroad, so I only see him once in a blue moon. | Mon frère vit à l'étranger, alors je ne le vois que tous les trente-six du mois.
+Sorry, I gotta run. Talk later! | Désolé, je dois filer. On se parle plus tard !
+You too, have a good one! | Toi aussi, bonne journée !
+The store was supposed to open at nine. What gives? | Le magasin devait ouvrir à neuf heures. Qu'est-ce qui se passe ?
+`,
+});

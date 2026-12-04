@@ -836,3 +836,21 @@ This phone won't break the bank. | 這支手機不會讓你大失血。
 We'll be there, rain or shine. | 不論晴雨我們都會到。
 `
 });
+
+// Short everyday expressions: running on coffee, what gives, I gotta run
+addPhrases("friends", {
+  inter: `
+I'm running on coffee and four hours of sleep. | 我只睡四小時，全靠咖啡撐著。
+Please keep me in the loop if anything changes. | 如果有任何變動，請隨時讓我知道。
+Before we start, let's make sure we're on the same page. | 開始之前，我們先確認彼此想法一致。
+I've been cleaning the house all afternoon. I'm beat! | 我整個下午都在打掃房子，累翻了！
+Sorry I forgot to bring your book. | 抱歉，我忘記帶你的書了。
+Don't sweat it. You can bring it next time. | 沒關係，下次再帶就好。
+The movie starts at 7:30, so let's be there right on the dot. | 電影七點半開始，我們準時到吧。
+Don't worry about the test. It's a piece of cake. | 別擔心考試，簡單得很。
+My brother lives abroad, so I only see him once in a blue moon. | 我哥哥住在國外，所以我很少見到他。
+Sorry, I gotta run. Talk later! | 抱歉，我得先走了，晚點聊！
+You too, have a good one! | 你也是，祝你愉快！
+The store was supposed to open at nine. What gives? | 店不是九點要開嗎？怎麼回事？
+`
+});
