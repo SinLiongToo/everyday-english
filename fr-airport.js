@@ -726,3 +726,14 @@ Could I change rooms? It's too noisy. | Pourrais-je changer de chambre ? C'est t
 Can you keep my bags after check-out? | Pouvez-vous garder mes bagages après le départ ?
 `,
 });
+
+// Hotel stay: toilet problems
+addFrench("airport", {
+  words: `
+
+`,
+  phrases: `
+The toilet in my room is clogged. | Les toilettes de ma chambre sont bouchées.
+The toilet in my room won't flush. Could you send someone up? | La chasse d'eau de ma chambre ne fonctionne pas. Pourriez-vous envoyer quelqu'un ?
+`,
+});

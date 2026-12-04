@@ -699,3 +699,20 @@ The pipe is leaking. | Le tuyau fuit.
 Fix the pipes. | Répare les tuyaux.
 `,
 });
+
+// Toilet clogged vs won't flush
+addFrench("repairs", {
+  words: `
+unclog | déboucher | Utilisez une ventouse pour déboucher les toilettes.
+`,
+  phrases: `
+The toilet is clogged. Can you help me? | Les toilettes sont bouchées. Vous pouvez m'aider ?
+The toilet won't flush. What should I do? | La chasse d'eau ne fonctionne pas. Qu'est-ce que je dois faire ?
+I tried flushing it, but it won't flush. | J'ai essayé de tirer la chasse, mais ça ne marche pas.
+The bathroom sink is clogged. | Le lavabo de la salle de bains est bouché.
+The drain is clogged. | La canalisation est bouchée.
+The kitchen sink is clogged again. | L'évier de la cuisine est encore bouché.
+Don't flush paper towels down the toilet. | Ne jetez pas d'essuie-tout dans les toilettes.
+The water is rising. Don't flush again! | L'eau monte. Ne tirez plus la chasse !
+`,
+});

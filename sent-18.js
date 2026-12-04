@@ -336,3 +336,17 @@ The pipe is leaking. | 水管漏水了。
 Fix the pipes. | 修理水管。
 `
 });
+
+// Toilet clogged vs won't flush
+addPhrases("repairs", {
+  basic: `
+The toilet is clogged. Can you help me? | 馬桶堵住了，你可以幫我處理一下嗎？
+The toilet won't flush. What should I do? | 馬桶沖不了水，我該怎麼辦？
+I tried flushing it, but it won't flush. | 我試著沖水了，但馬桶還是沖不了。
+The bathroom sink is clogged. | 浴室的洗手台排水孔堵住了。
+The drain is clogged. | 排水管堵住了。
+The kitchen sink is clogged again. | 廚房水槽又堵住了。
+Don't flush paper towels down the toilet. | 不要把擦手紙丟進馬桶沖掉。
+The water is rising. Don't flush again! | 水快滿出來了，別再沖了！
+`
+});

@@ -739,3 +739,11 @@ Could I change rooms? It's too noisy. | 可以換房間嗎？太吵了。
 Can you keep my bags after check-out? | 退房後可以幫我寄放行李嗎？
 `
 });
+
+// Hotel stay: toilet problems
+addPhrases("airport", {
+  basic: `
+The toilet in my room is clogged. | 我房間的馬桶堵住了。
+The toilet in my room won't flush. Could you send someone up? | 我房間的馬桶沖不了水，可以派人上來看看嗎？
+`
+});

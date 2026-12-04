@@ -528,3 +528,10 @@ do not disturb | 請勿打擾 | Hang the do not disturb sign on the door. | 🚫
 room service | 客房服務（送餐） | We ordered room service for dinner. | 🍽️
 `
 });
+
+// Toilet clogged vs won't flush
+addVocab("repairs", {
+  basic: `
+unclog | 疏通（堵塞處） | Use a plunger to unclog the toilet. | 🪠
+`
+});
