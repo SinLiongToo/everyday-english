@@ -990,3 +990,35 @@ Thanks for going out of your way to help me. | Merci de t'être donné du mal po
 Which way are you heading? | Tu vas dans quelle direction ?
 `,
 });
+
+// 12 everyday expressions: thanks but no thanks, cold fish...
+addFrench("friends", {
+  words: `
+thanks, but no thanks | merci, mais non merci | Il a proposé de m'aider, mais j'ai dit merci, mais non merci.
+I second that | je suis d'accord | Une pizza ce soir ? Je suis d'accord !
+go to the dogs | aller à vau-l'eau | Sans bons managers, l'entreprise pourrait aller à vau-l'eau.
+let's do this | c'est parti | Tout le monde est prêt ? C'est parti !
+home bird | le casanier | Mon frère est un casanier et sort rarement.
+use your noodle | faire travailler ses méninges | Fais travailler tes méninges et relis la question.
+long in the tooth | pas tout jeune | Ma voiture n'est plus toute jeune.
+all for nothing | pour rien | On s'est entraînés pendant des mois, et tout ça pour rien.
+cold fish | un pisse-froid | Son nouveau patron a l'air d'être un pisse-froid.
+`,
+  phrases: `
+Do you fancy coming to the cinema with us tonight? | Ça te dirait de venir au cinéma avec nous ce soir ?
+Thanks, but no thanks. I'm a little tired. | Merci, mais non merci. Je suis un peu fatigué.
+I think we should take a break. | Je pense qu'on devrait faire une pause.
+I second that! | Je suis tout à fait d'accord !
+This neighborhood has really gone to the dogs. | Ce quartier est vraiment parti à vau-l'eau.
+We've got a big project ahead of us. Let's do this! | On a un gros projet devant nous. C'est parti !
+She's a real home bird. She prefers staying in. | C'est une vraie casanière. Elle préfère rester à la maison.
+Come on, use your noodle! You can figure it out. | Allez, fais travailler tes méninges ! Tu peux trouver.
+This computer is getting a bit long in the tooth. | Cet ordinateur commence à dater un peu.
+She's your double! | C'est ton sosie !
+She's the spitting image of her mother. | C'est le portrait craché de sa mère.
+My dad will go bananas if he finds out. | Mon père va péter les plombs s'il l'apprend.
+Stop dilly-dallying! We're going to be late. | Arrête de traîner ! On va être en retard.
+I worked so hard, but it was all for nothing. | J'ai travaillé si dur, mais tout ça pour rien.
+He's a real cold fish. He never shows any emotion. | C'est un vrai pisse-froid. Il ne montre jamais ses émotions.
+`,
+});

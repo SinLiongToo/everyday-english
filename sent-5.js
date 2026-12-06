@@ -871,3 +871,24 @@ Thanks for going out of your way to help me. | 謝謝你特地來幫我。
 Which way are you heading? | 你要往哪個方向？
 `
 });
+
+// 12 everyday expressions: thanks but no thanks, cold fish...
+addPhrases("friends", {
+  inter: `
+Do you fancy coming to the cinema with us tonight? | 今晚想跟我們一起去看電影嗎？
+Thanks, but no thanks. I'm a little tired. | 謝謝，不過不用了。我有點累。
+I think we should take a break. | 我覺得我們應該休息一下。
+I second that! | 我完全贊成！
+This neighborhood has really gone to the dogs. | 這個社區真的變得越來越糟了。
+We've got a big project ahead of us. Let's do this! | 我們接下來有個大專案要做，開始吧！
+She's a real home bird. She prefers staying in. | 她真的很宅，比較喜歡待在家裡。
+Come on, use your noodle! You can figure it out. | 拜託，動動腦筋！你一定想得出來。
+This computer is getting a bit long in the tooth. | 這台電腦已經有點老舊了。
+She's your double! | 她長得跟你好像！
+She's the spitting image of her mother. | 她長得跟她媽媽一模一樣。
+My dad will go bananas if he finds out. | 如果我爸知道了，他一定會氣瘋。
+Stop dilly-dallying! We're going to be late. | 別再磨蹭了！我們要遲到了。
+I worked so hard, but it was all for nothing. | 我這麼努力工作，結果卻全都白費了。
+He's a real cold fish. He never shows any emotion. | 他真是個冷漠的人，從來不表露情緒。
+`
+});

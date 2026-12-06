@@ -497,3 +497,18 @@ out of my way | 讓我繞路的；不順路的 | Sorry, the airport is a bit out
 go out of your way | 特地；刻意費心（去做） | You didn't have to go out of your way for me. | 🙏
 `
 });
+
+// 12 everyday expressions: thanks but no thanks, cold fish...
+addVocab("friends", {
+  inter: `
+thanks, but no thanks | 謝謝，不用了（委婉拒絕） | He offered to help, but I said thanks, but no thanks. | 🙅
+I second that | 我贊成；我附議 | Pizza tonight? I second that! | ✌️
+go to the dogs | 走下坡；每況愈下 | Without good managers, the company could go to the dogs. | 🐕
+let's do this | 我們開始吧；放手去做 | Everyone ready? Let's do this! | 💪
+home bird | （英式）愛待在家的人 | My brother is a home bird and rarely goes out. | 🏠
+use your noodle | 動動腦筋 | Use your noodle and read the question again. | 🧠
+long in the tooth | 年紀大了；老舊 | My car is a bit long in the tooth now. | 🦷
+all for nothing | 白費力氣；一場空 | We trained for months, and it was all for nothing. | 💨
+cold fish | 冷漠的人；不苟言笑的人 | Her new boss seems like a cold fish. | 🐟
+`
+});
