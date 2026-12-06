@@ -1098,3 +1098,39 @@ I'm in two minds about taking the job. | J'hésite à accepter ce poste.
 Just pick one. You can't go wrong. | Choisis-en un. Tu ne peux pas te tromper.
 `,
 });
+
+// TV-show phrases: hang tight, do the honors, dog-tired
+addFrench("friends", {
+  words: `
+January and May | un couple avec une grande différence d'âge | Les gens disaient que leur mariage était celui d'un couple avec une grande différence d'âge.
+feel like | avoir envie de | Tu as envie de manger des nouilles ?
+bump into | tomber sur | On ne sait jamais sur qui on va tomber au marché de nuit.
+little did I know | j'étais loin de me douter | J'étais loin de me douter que le petit voisin timide deviendrait mon mari.
+hang tight | patiente un peu | Patiente un peu, le bus arrive bientôt.
+have a heart | avoir du cœur | Aie un peu de cœur et laisse les enfants veiller un peu plus.
+do the honors | faire les honneurs | C'est toi qui as trouvé l'endroit, alors fais les honneurs et commande.
+dog-tired | crevé | Après le déménagement, on était tous crevés.
+`,
+  phrases: `
+Their relationship is a real January and May romance. | Entre eux, il y a une vraie grande différence d'âge.
+I feel like having something sweet. | J'ai envie de manger quelque chose de sucré.
+I don't feel like going out tonight. | Je n'ai pas envie de sortir ce soir.
+I bumped into my former classmate at the supermarket. | Je suis tombé sur un ancien camarade de classe au supermarché.
+Spill the tea! I want to know what happened. | Balance tout ! Je veux savoir ce qui s'est passé.
+Who's got the tea about their breakup? | Qui connaît les dessous de leur rupture ?
+Little did I know that he would become my best friend. | J'étais loin de me douter qu'il deviendrait mon meilleur ami.
+Hang tight. I'll be right back. | Patiente un peu. Je reviens tout de suite.
+Hang tight while I check your reservation. | Patientez un instant, je vérifie votre réservation.
+No way! You actually met him? | Sans blague ! Tu l'as vraiment rencontré ?
+No way am I paying for all of this. | Pas question que je paie tout ça.
+I'm exhausted. I'm going to hit the sack. | Je suis épuisé. Je vais me coucher.
+It's getting late. Let's hit the sack. | Il se fait tard. Allons nous coucher.
+Have a heart! She's having a really hard day. | Aie un peu de cœur ! Elle passe une journée vraiment difficile.
+Would you do the honors and open the gift? | Veux-tu faire les honneurs et ouvrir le cadeau ?
+Who wants to do the honors and make the first toast? | Qui veut faire les honneurs et porter le premier toast ?
+I've been running around all day. I'm dog-tired. | J'ai couru partout toute la journée. Je suis crevé.
+She came home dog-tired after work. | Elle est rentrée crevée après le travail.
+He's always late, so don't hold your breath. | Il est toujours en retard, alors n'y compte pas trop.
+Don't hold your breath waiting for an apology. | N'attends pas d'excuses, tu risques d'attendre longtemps.
+`,
+});

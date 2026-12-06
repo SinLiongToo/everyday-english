@@ -943,3 +943,29 @@ I'm in two minds about taking the job. | 我還在猶豫要不要接受這份工
 Just pick one. You can't go wrong. | 隨便選一個吧，選哪個都不會錯。
 `
 });
+
+// TV-show phrases: hang tight, do the honors, dog-tired
+addPhrases("friends", {
+  inter: `
+Their relationship is a real January and May romance. | 他們真的是一對年齡差距很大的伴侶。
+I feel like having something sweet. | 我想吃點甜食。
+I don't feel like going out tonight. | 我今晚不太想出門。
+I bumped into my former classmate at the supermarket. | 我在超市偶然遇到了以前的同學。
+Spill the tea! I want to know what happened. | 快說！我想知道到底發生什麼事了。
+Who's got the tea about their breakup? | 誰知道他們分手的內幕？
+Little did I know that he would become my best friend. | 當時我完全沒想到，他後來會成為我最好的朋友。
+Hang tight. I'll be right back. | 稍等一下，我馬上回來。
+Hang tight while I check your reservation. | 請稍等，我確認一下你的預約。
+No way! You actually met him? | 不會吧！你真的遇到他了？
+No way am I paying for all of this. | 我才不要付全部的錢！
+I'm exhausted. I'm going to hit the sack. | 我累壞了，準備上床睡覺。
+It's getting late. Let's hit the sack. | 時間不早了，我們睡覺吧。
+Have a heart! She's having a really hard day. | 發發善心吧！她今天真的很不好過。
+Would you do the honors and open the gift? | 可以請你來拆開這份禮物嗎？
+Who wants to do the honors and make the first toast? | 誰想來帶頭舉杯致詞？
+I've been running around all day. I'm dog-tired. | 我忙了一整天，真的累壞了。
+She came home dog-tired after work. | 她下班回家時已經累得筋疲力盡。
+He's always late, so don't hold your breath. | 他總是遲到，你就別期待他會準時了。
+Don't hold your breath waiting for an apology. | 別指望他會向你道歉。
+`
+});

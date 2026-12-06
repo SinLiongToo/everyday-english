@@ -549,3 +549,17 @@ flip-flopping | 反覆改變主意 | Stop flip-flopping and pick a date. | 🔄
 in two minds | （英式）拿不定主意 | I'm in two minds about moving to Taipei. | ⚖️
 `
 });
+
+// TV-show phrases: hang tight, do the honors, dog-tired
+addVocab("friends", {
+  inter: `
+January and May | 年齡差距很大的伴侶 | People called their marriage a case of January and May. | 💑
+feel like | 想要（做某事） | Do you feel like getting some noodles? | 🍜
+bump into | 偶然遇見 | You never know who you'll bump into at the night market. | 🙌
+little did I know | 當時我完全沒想到 | Little did I know the shy kid next door would become my husband. | 🔮
+hang tight | 稍等一下；耐心等候 | Hang tight, the bus is almost here. | ⏳
+have a heart | 發發善心；體諒一下 | Have a heart and let the kids stay up a bit longer. | ❤️
+do the honors | 請你來做（帶頭的事） | You found the place, so you can do the honors and order. | 🎀
+dog-tired | 累得精疲力盡 | After moving house, we were all dog-tired. | 🐶
+`
+});
