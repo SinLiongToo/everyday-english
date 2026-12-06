@@ -826,3 +826,24 @@ eat like a horse | manger comme quatre | Les ados mangent comme quatre.
 He eats like a horse. | Il mange comme quatre.
 `,
 });
+
+// Meat names: animal vs meat (cow/beef, pig/pork, sheep/mutton)
+addFrench("food", {
+  words: `
+mutton | le mouton | Le mouton a un goût plus prononcé que l'agneau.
+veal | le veau | Le veau est plus tendre que le bœuf.
+poultry | la volaille | Gardez la volaille crue à l'écart des autres aliments.
+`,
+  phrases: `
+I usually eat chicken for lunch. | Je mange généralement du poulet le midi.
+We need some beef for dinner. | Il nous faut du bœuf pour le dîner.
+This restaurant serves pork noodles. | Ce restaurant sert des nouilles au porc.
+Mutton has a stronger flavor than chicken. | Le mouton a un goût plus prononcé que le poulet.
+I had fish for dinner. | J'ai mangé du poisson au dîner.
+He cooked sausages for breakfast. | Il a fait cuire des saucisses au petit-déjeuner.
+I ordered a steak. | J'ai commandé un steak.
+I don't eat much meat. | Je ne mange pas beaucoup de viande.
+Is this beef or pork? | C'est du bœuf ou du porc ?
+Is there any meat in this dish? | Y a-t-il de la viande dans ce plat ?
+`,
+});

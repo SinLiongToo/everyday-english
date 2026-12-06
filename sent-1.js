@@ -756,3 +756,19 @@ addPhrases("food", {
 He eats like a horse. | 他食量超大，特別能吃。
 `
 });
+
+// Meat names: animal vs meat (cow/beef, pig/pork, sheep/mutton)
+addPhrases("food", {
+  basic: `
+I usually eat chicken for lunch. | 我午餐通常會吃雞肉。
+We need some beef for dinner. | 我們晚餐需要一些牛肉。
+This restaurant serves pork noodles. | 這間餐廳有賣豬肉麵。
+Mutton has a stronger flavor than chicken. | 羊肉的味道比雞肉更重。
+I had fish for dinner. | 我晚餐吃了魚。
+He cooked sausages for breakfast. | 他早餐煎了香腸。
+I ordered a steak. | 我點了一份牛排。
+I don't eat much meat. | 我不太常吃肉。
+Is this beef or pork? | 這是牛肉還是豬肉？
+Is there any meat in this dish? | 這道菜裡有肉嗎？
+`
+});

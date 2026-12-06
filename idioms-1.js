@@ -535,3 +535,12 @@ addVocab("repairs", {
 unclog | 疏通（堵塞處） | Use a plunger to unclog the toilet. | 🪠
 `
 });
+
+// Meat names: animal vs meat (cow/beef, pig/pork, sheep/mutton)
+addVocab("food", {
+  basic: `
+mutton | （成年）羊肉 | Mutton has a stronger flavor than lamb. | 🐑
+veal | 小牛肉 | Veal is more tender than beef. | 🐄
+poultry | 禽肉（雞、鴨、火雞等） | Keep raw poultry away from other food. | 🍗
+`
+});
