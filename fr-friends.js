@@ -1074,3 +1074,27 @@ I'm delulu if I think he'll text me back. | Je rêve si je crois qu'il va me ré
 Delulu is the solulu. | Rêver, c'est la solution. (jeu de mots)
 `,
 });
+
+// Can't decide: torn, indecisive, in two minds
+addFrench("friends", {
+  words: `
+can't decide | n'arrive pas à choisir | Je n'arrive pas à choisir entre le rouge et le bleu.
+torn between | partagé entre | Elle est partagée entre deux offres d'emploi.
+indecisive | indécis | Mon père est tellement indécis au restaurant.
+having a crisis | faire une crise | Je fais une crise à cause de ma coupe de cheveux.
+flip-flopping | changer d'avis sans arrêt | Arrête de changer d'avis sans arrêt et choisis une date.
+in two minds | partagé | Je suis partagé à l'idée de déménager à Taipei.
+`,
+  phrases: `
+I can't decide what to eat tonight. | Je n'arrive pas à décider ce que je vais manger ce soir.
+I can't decide between pasta and pizza. | Je n'arrive pas à choisir entre les pâtes et la pizza.
+I'm still on the fence about buying this phone. | J'hésite encore à acheter ce téléphone.
+I'm torn between staying home and going out. | Je suis partagé entre rester à la maison et sortir.
+I think I'm overthinking this. | Je crois que je réfléchis trop.
+I'm so indecisive when it comes to shopping. | Je suis tellement indécis quand il s'agit de faire les magasins.
+I'm having a crisis over what to wear tonight. | C'est la crise : je ne sais pas quoi mettre ce soir.
+I keep flip-flopping between the two options. | Je n'arrête pas d'hésiter entre les deux options.
+I'm in two minds about taking the job. | J'hésite à accepter ce poste.
+Just pick one. You can't go wrong. | Choisis-en un. Tu ne peux pas te tromper.
+`,
+});

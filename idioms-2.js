@@ -537,3 +537,15 @@ bussin | （網路俚語）超好吃；超讚 | Grandma's dumplings are bussin. 
 delulu | （網路俚語）愛幻想；不切實際 | She's a little delulu about becoming famous overnight. | 🤪
 `
 });
+
+// Can't decide: torn, indecisive, in two minds
+addVocab("friends", {
+  inter: `
+can't decide | 決定不了；選不出來 | I can't decide between the red one and the blue one. | 🤷
+torn between | 在……之間左右為難 | She's torn between two job offers. | 💔
+indecisive | 優柔寡斷的 | My dad is so indecisive at restaurants. | 🌀
+having a crisis | （誇張說法）快崩潰了 | I'm having a crisis about my haircut. | 😱
+flip-flopping | 反覆改變主意 | Stop flip-flopping and pick a date. | 🔄
+in two minds | （英式）拿不定主意 | I'm in two minds about moving to Taipei. | ⚖️
+`
+});

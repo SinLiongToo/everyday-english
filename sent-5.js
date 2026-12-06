@@ -927,3 +927,19 @@ I'm delulu if I think he'll text me back. | 如果我真的以為他會回我訊
 Delulu is the solulu. | 愛幻想就是解決之道。（押韻玩笑）
 `
 });
+
+// Can't decide: torn, indecisive, in two minds
+addPhrases("friends", {
+  inter: `
+I can't decide what to eat tonight. | 我決定不了今晚要吃什麼。
+I can't decide between pasta and pizza. | 我無法在義大利麵和披薩之間做決定。
+I'm still on the fence about buying this phone. | 我還在猶豫要不要買這支手機。
+I'm torn between staying home and going out. | 我很糾結，不知道該待在家還是出門。
+I think I'm overthinking this. | 我覺得自己把這件事想得太複雜了。
+I'm so indecisive when it comes to shopping. | 我買東西的時候真的很難做決定。
+I'm having a crisis over what to wear tonight. | 我為了今晚要穿什麼，簡直快崩潰了。
+I keep flip-flopping between the two options. | 我一直在兩個選項之間反覆改變主意。
+I'm in two minds about taking the job. | 我還在猶豫要不要接受這份工作。
+Just pick one. You can't go wrong. | 隨便選一個吧，選哪個都不會錯。
+`
+});
