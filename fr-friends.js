@@ -1027,7 +1027,7 @@ He's a real cold fish. He never shows any emotion. | C'est un vrai pisse-froid. 
 addFrench("friends", {
   words: `
 ten to one | à coup sûr | À coup sûr, il a encore oublié ses clés.
-bite me | va te faire voir | Il a dit à son frère « va te faire voir » et il est parti.
+bite me | va te faire voir | Je lui ai demandé de ranger, et il m'a juste dit : « Va te faire voir. »
 banana oil | des sornettes | Grand-père dit que toutes les pubs, ce sont des sornettes.
 on the go | toujours sur la brèche | Les infirmières sont sur la brèche pendant tout leur service.
 dig | kiffer | Je kiffe vraiment cette chanson.
