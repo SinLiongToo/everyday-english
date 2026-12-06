@@ -1049,3 +1049,28 @@ He's my age. | Il a mon âge.
 She's my age, so we have a lot in common. | Elle a mon âge, donc on a beaucoup de points communs.
 `,
 });
+
+// Gen Z slang: sigma, rizz, no cap, touch grass, delulu
+addFrench("friends", {
+  words: `
+sigma | le loup solitaire | Il pense que ne pas venir à la fête fait de lui un loup solitaire.
+rizz | le charme | Mon cousin n'a aucun charme avec les filles.
+Fanum tax | la taxe des copains | Mon petit frère a prélevé sa taxe sur mes chips.
+no cap | sans mentir | C'est le meilleur burger de la ville, sans mentir.
+that's cap | c'est du flan | Tu as couru dix kilomètres avant le petit-déjeuner ? C'est du flan.
+touch grass | sortir prendre l'air | Pose ton téléphone et va prendre l'air.
+bussin | trop bon | Les raviolis de mamie sont trop bons.
+delulu | à côté de la plaque | Elle est un peu à côté de la plaque en pensant devenir célèbre du jour au lendemain.
+`,
+  phrases: `
+Bro is wearing all black and ignoring everyone... total sigma energy. | Il est tout en noir et il ignore tout le monde... une vraie énergie de loup solitaire.
+How did you get her number? Teach me your rizz! | Comment tu as eu son numéro ? Apprends-moi ton charme !
+Hand over your fries. It's the Fanum tax! | Donne-moi tes frites. C'est la taxe des copains !
+I aced the test, no cap! | J'ai cartonné à l'examen, sans mentir !
+That's cap. | C'est du flan.
+You've been online for ten hours... go touch grass. | Tu es en ligne depuis dix heures... va prendre l'air.
+This pizza is bussin! | Cette pizza est trop bonne !
+I'm delulu if I think he'll text me back. | Je rêve si je crois qu'il va me répondre.
+Delulu is the solulu. | Rêver, c'est la solution. (jeu de mots)
+`,
+});

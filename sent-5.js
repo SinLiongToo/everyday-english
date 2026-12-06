@@ -912,3 +912,18 @@ He's my age. | 他跟我同年紀。
 She's my age, so we have a lot in common. | 她跟我同年紀，所以我們有很多共同點。
 `
 });
+
+// Gen Z slang: sigma, rizz, no cap, touch grass, delulu
+addPhrases("friends", {
+  inter: `
+Bro is wearing all black and ignoring everyone... total sigma energy. | 這傢伙全身穿黑色，還完全不理其他人……根本就是獨行強者的氣場。
+How did you get her number? Teach me your rizz! | 你怎麼拿到她的電話號碼的？快教教我你的撩人技巧！
+Hand over your fries. It's the Fanum tax! | 薯條交出來！這是朋友稅！
+I aced the test, no cap! | 我考試拿了滿分，真的沒吹牛！
+That's cap. | 你在唬爛吧。
+You've been online for ten hours... go touch grass. | 你已經上網十個小時了……快出去走走吧！
+This pizza is bussin! | 這披薩真的太好吃了！
+I'm delulu if I think he'll text me back. | 如果我真的以為他會回我訊息，那我也太愛幻想了。
+Delulu is the solulu. | 愛幻想就是解決之道。（押韻玩笑）
+`
+});

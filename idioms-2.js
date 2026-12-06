@@ -523,3 +523,17 @@ on the go | 忙個不停；四處奔波 | Nurses are on the go for the whole shi
 dig | （俚語）喜歡；欣賞 | I really dig this song. | 😎
 `
 });
+
+// Gen Z slang: sigma, rizz, no cap, touch grass, delulu
+addVocab("friends", {
+  inter: `
+sigma | （網路俚語）獨行強者；常帶反諷 | He thinks skipping the party makes him a sigma. | 🗿
+rizz | （網路俚語）撩人魅力 | My cousin has zero rizz around girls. | 😏
+Fanum tax | （網路俚語）朋友從你食物裡拿的一份 | My little brother took the Fanum tax on my chips. | 🍟
+no cap | （網路俚語）真的，不騙你 | This is the best burger in town, no cap. | 🧢
+that's cap | （網路俚語）你在唬爛 | You ran ten kilometers before breakfast? That's cap. | 🤥
+touch grass | （網路俚語）出去走走，別沉迷網路 | Put the phone down and go touch grass. | 🌱
+bussin | （網路俚語）超好吃；超讚 | Grandma's dumplings are bussin. | 🍕
+delulu | （網路俚語）愛幻想；不切實際 | She's a little delulu about becoming famous overnight. | 🤪
+`
+});
