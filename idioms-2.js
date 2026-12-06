@@ -512,3 +512,14 @@ all for nothing | 白費力氣；一場空 | We trained for months, and it was a
 cold fish | 冷漠的人；不苟言笑的人 | Her new boss seems like a cold fish. | 🐟
 `
 });
+
+// Slang: ten to one, bite me, on the go, I dig your style
+addVocab("friends", {
+  inter: `
+ten to one | 十之八九 | Ten to one, he forgot his keys again. | 🎯
+bite me | 少管我（粗魯） | He told his brother to bite me and walked off. | 😝
+banana oil | （老派俚語）胡說八道 | Grandpa calls all ads banana oil. | 🍌
+on the go | 忙個不停；四處奔波 | Nurses are on the go for the whole shift. | 🏃
+dig | （俚語）喜歡；欣賞 | I really dig this song. | 😎
+`
+});

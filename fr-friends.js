@@ -1022,3 +1022,30 @@ I worked so hard, but it was all for nothing. | J'ai travaillé si dur, mais tou
 He's a real cold fish. He never shows any emotion. | C'est un vrai pisse-froid. Il ne montre jamais ses émotions.
 `,
 });
+
+// Slang: ten to one, bite me, on the go, I dig your style
+addFrench("friends", {
+  words: `
+ten to one | à coup sûr | À coup sûr, il a encore oublié ses clés.
+bite me | va te faire voir | Il a dit à son frère « va te faire voir » et il est parti.
+banana oil | des sornettes | Grand-père dit que toutes les pubs, ce sont des sornettes.
+on the go | toujours sur la brèche | Les infirmières sont sur la brèche pendant tout leur service.
+dig | kiffer | Je kiffe vraiment cette chanson.
+`,
+  phrases: `
+Ten to one, she's already at home. | À coup sûr, elle est déjà rentrée.
+You're not the boss of me. Bite me! | Tu n'es pas mon chef. Va te faire voir !
+That's a bunch of banana oil! | Ce sont des sornettes !
+We had a disagreement, but no hard feelings. | On n'était pas d'accord, mais sans rancune.
+We hit it off at the party. | On a tout de suite accroché à la fête.
+You don't have to impress anyone. Just keep it real. | Tu n'as besoin d'impressionner personne. Reste toi-même.
+I've been on the go all day. | J'ai couru toute la journée.
+It took me months to get over the breakup. | Il m'a fallu des mois pour me remettre de la rupture.
+Forget it! I'm not changing my mind. | Laisse tomber ! Je ne changerai pas d'avis.
+You're speaking too fast. Slow down! | Tu parles trop vite. Ralentis !
+You need to slow down and get some rest. | Tu dois lever le pied et te reposer un peu.
+I dig your style. It's really cool. | Je kiffe ton style. C'est vraiment cool.
+He's my age. | Il a mon âge.
+She's my age, so we have a lot in common. | Elle a mon âge, donc on a beaucoup de points communs.
+`,
+});

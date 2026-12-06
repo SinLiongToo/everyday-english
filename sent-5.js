@@ -892,3 +892,23 @@ I worked so hard, but it was all for nothing. | 我這麼努力工作，結果�
 He's a real cold fish. He never shows any emotion. | 他真是個冷漠的人，從來不表露情緒。
 `
 });
+
+// Slang: ten to one, bite me, on the go, I dig your style
+addPhrases("friends", {
+  inter: `
+Ten to one, she's already at home. | 十之八九，她已經到家了。
+You're not the boss of me. Bite me! | 你又不是我的老闆，少管我！
+That's a bunch of banana oil! | 那根本就是一派胡言！
+We had a disagreement, but no hard feelings. | 我們雖然有過意見不合，但彼此都沒有放在心上。
+We hit it off at the party. | 我們在派對上聊得很投緣。
+You don't have to impress anyone. Just keep it real. | 你不需要刻意討好任何人，做真實的自己就好。
+I've been on the go all day. | 我今天一整天都在忙，幾乎沒停下來過。
+It took me months to get over the breakup. | 我花了好幾個月才從那段分手的傷痛中走出來。
+Forget it! I'm not changing my mind. | 別想了！我不會改變主意的。
+You're speaking too fast. Slow down! | 你講得太快了，慢一點！
+You need to slow down and get some rest. | 你該放慢腳步，好好休息一下了。
+I dig your style. It's really cool. | 我很欣賞你的風格，真的很酷。
+He's my age. | 他跟我同年紀。
+She's my age, so we have a lot in common. | 她跟我同年紀，所以我們有很多共同點。
+`
+});
