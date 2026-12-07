@@ -1157,3 +1157,16 @@ She's always on the ball during meetings. | Elle est toujours très réactive en
 Don't jump the gun. We haven't made a final decision yet. | Ne brûle pas les étapes. Nous n'avons pas encore pris de décision finale.
 `,
 });
+
+// you're something else
+addFrench("friends", {
+  words: `
+something else | quelque chose | La vue d'en haut, c'était quelque chose.
+`,
+  phrases: `
+You are something else! | Tu es incroyable !
+You finished the whole thing in one night? You're something else. | Tu as tout fini en une nuit ? Tu es incroyable.
+Her voice is really something else. | Sa voix, c'est vraiment quelque chose.
+You ate my cake again? You're something else, you know that? | Tu as encore mangé mon gâteau ? Tu es incroyable, tu sais ?
+`,
+});

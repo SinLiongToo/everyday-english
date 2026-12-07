@@ -573,3 +573,10 @@ I'm over you | 我已經放下你了 | Please stop texting me. I'm over you. | �
 get a life | （不客氣）管好你自己的生活 | Some guy online told me to get a life. | 🙄
 `
 });
+
+// you're something else
+addVocab("friends", {
+  inter: `
+something else | （口語）真了不起；真是特別（褒貶看語氣） | That view from the top was something else. | 🌟
+`
+});

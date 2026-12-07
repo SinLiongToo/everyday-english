@@ -986,3 +986,13 @@ She's always on the ball during meetings. | 她在開會時總是反應很快，
 Don't jump the gun. We haven't made a final decision yet. | 別急著行動，我們還沒有做出最後決定。
 `
 });
+
+// you're something else
+addPhrases("friends", {
+  inter: `
+You are something else! | 你真是太厲害了！
+You finished the whole thing in one night? You're something else. | 你一個晚上就全部做完了？你真了不起。
+Her voice is really something else. | 她的歌聲真的是一絕。
+You ate my cake again? You're something else, you know that? | 你又吃了我的蛋糕？你真是夠了，你知道嗎？
+`
+});
