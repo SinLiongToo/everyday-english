@@ -969,3 +969,20 @@ He's always late, so don't hold your breath. | 他總是遲到，你就別期待
 Don't hold your breath waiting for an apology. | 別指望他會向你道歉。
 `
 });
+
+// Everyday phrases: no biggie, she's a ten, I'm over you, get a life
+addPhrases("friends", {
+  inter: `
+You rock! Your advice really helped me. | 你真的太棒了！你的建議幫了我很大的忙。
+Break a leg! I know you're going to do great. | 祝你順利！我相信你一定會表現得很好。
+Sorry I forgot to call you. | 不好意思，我忘了打電話給你。
+No biggie. Don't worry about it. | 沒什麼啦，別放在心上。
+He's a ten in my book. | 在我看來，他簡直是滿分。
+It's time to bite the bullet and have that difficult conversation. | 是時候硬著頭皮，去進行那場困難的談話了。
+Can I take a rain check? I'm tied up this weekend. | 這次可以改天嗎？我這個週末有事走不開。
+I'm finally over him. I feel much better now. | 我終於放下他了，現在感覺好多了。
+Get a life! Stop worrying about what other people do. | 管好你自己的生活吧！別再一直操心別人在做什麼。
+She's always on the ball during meetings. | 她在開會時總是反應很快，掌握狀況也很到位。
+Don't jump the gun. We haven't made a final decision yet. | 別急著行動，我們還沒有做出最後決定。
+`
+});

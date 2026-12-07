@@ -1134,3 +1134,26 @@ He's always late, so don't hold your breath. | Il est toujours en retard, alors 
 Don't hold your breath waiting for an apology. | N'attends pas d'excuses, tu risques d'attendre longtemps.
 `,
 });
+
+// Everyday phrases: no biggie, she's a ten, I'm over you, get a life
+addFrench("friends", {
+  words: `
+no biggie | pas de souci | Tu as renversé mon café ? Pas de souci.
+a ten | un dix sur dix | Mes amies disent qu'il est un dix sur dix, mais moi j'aime surtout ses blagues.
+I'm over you | je t'ai oublié | Arrête de m'écrire, s'il te plaît. Je t'ai oublié.
+get a life | se trouver une vie | Un type en ligne m'a dit de me trouver une vie.
+`,
+  phrases: `
+You rock! Your advice really helped me. | Tu assures ! Tes conseils m'ont vraiment aidé.
+Break a leg! I know you're going to do great. | Merde ! Je sais que tu vas être génial.
+Sorry I forgot to call you. | Désolé, j'ai oublié de t'appeler.
+No biggie. Don't worry about it. | Pas de souci. Ne t'en fais pas.
+He's a ten in my book. | Pour moi, c'est un dix sur dix.
+It's time to bite the bullet and have that difficult conversation. | Il est temps de prendre son courage à deux mains et d'avoir cette conversation difficile.
+Can I take a rain check? I'm tied up this weekend. | On peut remettre ça ? Je suis pris ce week-end.
+I'm finally over him. I feel much better now. | Je l'ai enfin oublié. Je me sens beaucoup mieux.
+Get a life! Stop worrying about what other people do. | Trouve-toi une vie ! Arrête de t'occuper de ce que font les autres.
+She's always on the ball during meetings. | Elle est toujours très réactive en réunion.
+Don't jump the gun. We haven't made a final decision yet. | Ne brûle pas les étapes. Nous n'avons pas encore pris de décision finale.
+`,
+});

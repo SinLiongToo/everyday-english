@@ -563,3 +563,13 @@ do the honors | 請你來做（帶頭的事） | You found the place, so you can
 dog-tired | 累得精疲力盡 | After moving house, we were all dog-tired. | 🐶
 `
 });
+
+// Everyday phrases: no biggie, she's a ten, I'm over you, get a life
+addVocab("friends", {
+  inter: `
+no biggie | 沒什麼大不了；小事 | You spilled my coffee? No biggie. | 👌
+a ten | （以 1 到 10 分評外表）滿分 | My friends say he's a ten, but I just like his jokes. | 🔟
+I'm over you | 我已經放下你了 | Please stop texting me. I'm over you. | 🕊️
+get a life | （不客氣）管好你自己的生活 | Some guy online told me to get a life. | 🙄
+`
+});
