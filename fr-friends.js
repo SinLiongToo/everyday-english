@@ -1198,8 +1198,8 @@ Hold on a second. I'll be right back. | Attends une seconde. Je reviens tout de 
 // fill me in
 addFrench("friends", {
   words: `
-fill someone in | mettre quelqu'un au courant | Tu peux mettre Amy au courant après la réunion ?
-bring someone up to speed | mettre quelqu'un à jour | Laisse-moi te mettre à jour sur le projet.
+fill you in | te mettre au courant | Tu as raté la réunion ? Amy va te mettre au courant.
+up to speed | mettre quelqu'un à jour | Laisse-moi te mettre à jour sur le projet.
 `,
   phrases: `
 I haven't heard the story yet. Fill me in. | Je ne connais pas encore l'histoire. Raconte-moi.

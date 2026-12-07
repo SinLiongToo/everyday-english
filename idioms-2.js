@@ -592,7 +592,7 @@ how big of you | 你真大方（常帶反諷） | You'll let me use my own car? 
 // fill me in
 addVocab("friends", {
   inter: `
-fill someone in | 告訴某人（錯過的）情況 | Can you fill Amy in after the meeting? | 📝
-bring someone up to speed | 讓某人跟上最新進度 | Let me bring you up to speed on the project. | ⏩
+fill you in | 跟你說（你錯過的）情況 | You missed the meeting? Amy will fill you in. | 📝
+up to speed | 跟上最新進度 | Let me bring you up to speed on the project. | ⏩
 `
 });
