@@ -1170,3 +1170,27 @@ Her voice is really something else. | Sa voix, c'est vraiment quelque chose.
 You ate my cake again? You're something else, you know that? | Tu as encore mangé mon gâteau ? Tu es incroyable, tu sais ?
 `,
 });
+
+// 12 natural expressions: how kind of you, chill out, hold your horses...
+addFrench("friends", {
+  words: `
+how kind of you | comme c'est gentil de votre part | Comme c'est gentil de votre part de nous apporter de la soupe !
+how big of you | comme c'est généreux | Tu me laisses utiliser ma propre voiture ? Comme c'est généreux.
+`,
+  phrases: `
+How kind of you to help that old man carry his bags! | C'est vraiment gentil d'aider ce vieil homme à porter ses sacs !
+I stayed up late last night, so I'm not myself today. | Je me suis couché tard hier soir, alors je ne suis pas dans mon assiette aujourd'hui.
+You look so stressed. Why not chill out for a while? | Tu as l'air très stressé. Pourquoi ne pas te détendre un peu ?
+If you keep practicing, you'll ace it. | Si tu continues à t'entraîner, tu vas cartonner.
+You aced the interview! | Tu as cartonné à l'entretien !
+Hold your horses! We still have plenty of time. | Doucement ! On a encore largement le temps.
+The news came out of the blue. | La nouvelle est tombée sans prévenir.
+He called me out of the blue. | Il m'a appelé à l'improviste.
+Don't spill the beans about the surprise party! | Ne vends pas la mèche pour la fête surprise !
+He's rich, but he's still very down to earth. | Il est riche, mais il reste très simple.
+Let's cut to the chase. What's the real problem? | Allons droit au but. Quel est le vrai problème ?
+You hit the nail on the head. That's exactly the problem. | Tu as mis le doigt dessus. C'est exactement le problème.
+Hold on, I'm grabbing my keys. | Attends, je prends mes clés.
+Hold on a second. I'll be right back. | Attends une seconde. Je reviens tout de suite.
+`,
+});

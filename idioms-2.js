@@ -580,3 +580,11 @@ addVocab("friends", {
 something else | （口語）真了不起；真是特別（褒貶看語氣） | That view from the top was something else. | 🌟
 `
 });
+
+// 12 natural expressions: how kind of you, chill out, hold your horses...
+addVocab("friends", {
+  inter: `
+how kind of you | 你真好（感謝對方好意） | How kind of you to bring us soup! | 🤗
+how big of you | 你真大方（常帶反諷） | You'll let me use my own car? How big of you. | 😒
+`
+});

@@ -996,3 +996,23 @@ Her voice is really something else. | 她的歌聲真的是一絕。
 You ate my cake again? You're something else, you know that? | 你又吃了我的蛋糕？你真是夠了，你知道嗎？
 `
 });
+
+// 12 natural expressions: how kind of you, chill out, hold your horses...
+addPhrases("friends", {
+  inter: `
+How kind of you to help that old man carry his bags! | 你真好，還幫那位老人提行李！
+I stayed up late last night, so I'm not myself today. | 我昨晚熬夜了，所以今天整個人不太在狀態。
+You look so stressed. Why not chill out for a while? | 你看起來壓力很大，何不先放鬆一下？
+If you keep practicing, you'll ace it. | 如果你持續練習，一定能表現得非常出色。
+You aced the interview! | 你面試表現得太棒了！
+Hold your horses! We still have plenty of time. | 別急！我們還有很多時間。
+The news came out of the blue. | 這個消息來得非常突然。
+He called me out of the blue. | 他突然打電話給我，完全出乎我的意料。
+Don't spill the beans about the surprise party! | 別把驚喜派對的事情說漏嘴！
+He's rich, but he's still very down to earth. | 他雖然很有錢，卻依然非常平易近人。
+Let's cut to the chase. What's the real problem? | 我們直接說重點吧，真正的問題是什麼？
+You hit the nail on the head. That's exactly the problem. | 你真的說到重點了，那正是問題所在。
+Hold on, I'm grabbing my keys. | 等一下，我去拿鑰匙。
+Hold on a second. I'll be right back. | 稍等一下，我馬上回來。
+`
+});
