@@ -1194,3 +1194,18 @@ Hold on, I'm grabbing my keys. | Attends, je prends mes clés.
 Hold on a second. I'll be right back. | Attends une seconde. Je reviens tout de suite.
 `,
 });
+
+// fill me in
+addFrench("friends", {
+  words: `
+fill someone in | mettre quelqu'un au courant | Tu peux mettre Amy au courant après la réunion ?
+bring someone up to speed | mettre quelqu'un à jour | Laisse-moi te mettre à jour sur le projet.
+`,
+  phrases: `
+I haven't heard the story yet. Fill me in. | Je ne connais pas encore l'histoire. Raconte-moi.
+Fill me in on what I missed. | Raconte-moi ce que j'ai raté.
+I'll fill you in later. | Je te raconterai plus tard.
+Can someone fill me in? What's going on? | Quelqu'un peut me mettre au courant ? Qu'est-ce qui se passe ?
+Let me bring you up to speed. | Laisse-moi te mettre à jour.
+`,
+});

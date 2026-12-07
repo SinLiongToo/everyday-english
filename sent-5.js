@@ -1016,3 +1016,14 @@ Hold on, I'm grabbing my keys. | 等一下，我去拿鑰匙。
 Hold on a second. I'll be right back. | 稍等一下，我馬上回來。
 `
 });
+
+// fill me in
+addPhrases("friends", {
+  inter: `
+I haven't heard the story yet. Fill me in. | 我還沒聽說這件事，跟我說說吧。
+Fill me in on what I missed. | 跟我說說我錯過了什麼。
+I'll fill you in later. | 我晚點再跟你說。
+Can someone fill me in? What's going on? | 誰可以跟我說一下？發生什麼事了？
+Let me bring you up to speed. | 我跟你說一下最新進度。
+`
+});
