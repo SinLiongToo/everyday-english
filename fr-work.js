@@ -975,3 +975,19 @@ Pricing is always a knotty subject. | Le prix est toujours un sujet épineux.
 She untangled a knotty legal problem for us. | Elle a démêlé pour nous un problème juridique épineux.
 `,
 });
+
+// overhead: indirect costs and admin burden
+addFrench("work", {
+  words: `
+overhead | les frais généraux | Le télétravail a réduit nos frais généraux de bureau.
+administrative overhead | la charge administrative | Trop de charge administrative ralentit l'équipe.
+direct cost | le coût direct | Les matériaux et la main-d'œuvre sont des coûts directs.
+`,
+  phrases: `
+The administrative overhead is becoming too much. | La charge administrative devient trop lourde.
+There's too much overhead in this process. | Il y a trop de lourdeur administrative dans ce processus.
+Rent and utilities are part of our overhead. | Le loyer et les charges font partie de nos frais généraux.
+We need to keep overhead low to stay profitable. | Nous devons limiter les frais généraux pour rester rentables.
+Can we cut some of the overhead and just get it done? | Peut-on alléger les formalités et simplement le faire ?
+`,
+});

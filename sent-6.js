@@ -801,3 +801,14 @@ Pricing is always a knotty subject. | 定價一向是個棘手的議題。
 She untangled a knotty legal problem for us. | 她幫我們解開了一個棘手的法律問題。
 `
 });
+
+// overhead: indirect costs and admin burden
+addPhrases("work", {
+  inter: `
+The administrative overhead is becoming too much. | 這些行政上的雜事負擔越來越重了。
+There's too much overhead in this process. | 這個流程的行政雜事太多了。
+Rent and utilities are part of our overhead. | 租金和水電都算在我們的間接成本裡。
+We need to keep overhead low to stay profitable. | 我們得壓低間接成本才能維持獲利。
+Can we cut some of the overhead and just get it done? | 可以省掉一些繁瑣手續，直接把事情做完嗎？
+`
+});

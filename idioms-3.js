@@ -482,3 +482,12 @@ cramp | 抽筋 | I got a cramp in my calf last night. | 🦵
 burning sensation | 灼熱感 | I have a burning sensation when I swallow. | 🔥
 `
 });
+
+// overhead: indirect costs and admin burden
+addVocab("work", {
+  inter: `
+overhead | 間接成本（租金、水電、管理費）；額外的行政負擔 | Working from home cut our office overhead. | 🏢
+administrative overhead | 行政負擔；行政雜事 | Too much administrative overhead slows the team down. | 📑
+direct cost | 直接成本 | Materials and labor are direct costs. | 🧾
+`
+});
