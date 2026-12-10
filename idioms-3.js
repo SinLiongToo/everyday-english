@@ -503,3 +503,25 @@ long position | 多頭部位 | She holds a long position in TSMC. | 🟢
 short position | 空頭部位 | Closing a short position means buying the shares back. | 🔴
 `
 });
+
+// More bull and bear terms: overbought, bull trap, short covering, support
+addVocab("stocks", {
+  inter: `
+buy on margin | 融資買進 | When you buy on margin, your losses can double. | 💳
+short covering | 空頭回補 | Short covering pushed the stock up 8%. | 🔁
+cover | 回補（空單） | Short sellers rushed to cover their positions. | ↩️
+bull trap | 多頭陷阱（假突破） | That breakout turned out to be a bull trap. | 🪤
+bear trap | 空頭陷阱（假跌破） | Selling at the low was a bear trap; the stock bounced right back. | 🪤
+overbought | 超買 | The RSI shows the stock is overbought. | 🔥
+oversold | 超賣 | After a 30% drop, the stock looks oversold. | 🧊
+support level | 支撐位 | The index held above its support level. | 🧱
+resistance level | 壓力位；阻力位 | The stock failed to break its resistance level. | 🚧
+breakout | 突破（壓力位） | Traders bought on the breakout above $100. | 🚀
+range-bound | 區間盤整的 | The market has been range-bound for weeks. | ↔️
+bottom out | 落底；觸底 | Many think the market has started to bottom out. | 🛟
+profit-taking | 獲利了結 | The dip was just profit-taking after a big rally. | 💰
+panic selling | 恐慌性賣壓 | Panic selling wiped out a year of gains. | 😱
+net seller | 賣超（的一方） | Foreign investors were a net seller for five days. | ➖
+buy and hold | 買進持有（長期投資） | Buy and hold works best with good companies. | 🤲
+`
+});

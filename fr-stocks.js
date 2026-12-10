@@ -683,3 +683,40 @@ Short sellers lose money when the price goes up. | Les vendeurs à découvert pe
 Foreign investors are net short on index futures. | Les investisseurs étrangers sont vendeurs nets sur les contrats à terme sur indice.
 `,
 });
+
+// More bull and bear terms: overbought, bull trap, short covering, support
+addFrench("stocks", {
+  words: `
+buy on margin | acheter sur marge | Quand on achète sur marge, les pertes peuvent doubler.
+short covering | le rachat de positions courtes | Le rachat de positions courtes a fait monter l'action de 8 %.
+cover | racheter | Les vendeurs à découvert se sont précipités pour racheter leurs positions.
+bull trap | le piège haussier | Cette cassure s'est révélée être un piège haussier.
+bear trap | le piège baissier | Vendre au plus bas était un piège baissier : l'action est vite remontée.
+overbought | suracheté | Le RSI montre que l'action est surachetée.
+oversold | survendu | Après une baisse de 30 %, l'action semble survendue.
+support level | le niveau de support | L'indice s'est maintenu au-dessus de son niveau de support.
+resistance level | le niveau de résistance | L'action n'a pas réussi à franchir son niveau de résistance.
+breakout | la cassure | Les traders ont acheté sur la cassure au-dessus de 100 dollars.
+range-bound | sans tendance | Le marché évolue sans tendance depuis des semaines.
+bottom out | toucher le fond | Beaucoup pensent que le marché commence à toucher le fond.
+profit-taking | les prises de bénéfices | La baisse n'était qu'une prise de bénéfices après une forte hausse.
+panic selling | les ventes de panique | Les ventes de panique ont effacé une année de gains.
+net seller | le vendeur net | Les investisseurs étrangers ont été vendeurs nets pendant cinq jours.
+buy and hold | acheter et conserver | Acheter et conserver fonctionne mieux avec de bonnes entreprises.
+`,
+  phrases: `
+Short covering sparked a sharp rally. | Le rachat de positions courtes a déclenché une forte hausse.
+Don't get caught in a bull trap. | Ne te fais pas prendre dans un piège haussier.
+The stock is overbought, so a pullback wouldn't surprise me. | L'action est surachetée, donc un repli ne me surprendrait pas.
+It's oversold, but that doesn't mean it can't fall further. | Elle est survendue, mais ça ne veut pas dire qu'elle ne peut pas baisser davantage.
+If it breaks below support, I'm selling. | Si elle casse le support, je vends.
+The index is stuck below resistance. | L'indice reste bloqué sous la résistance.
+Foreign investors were net sellers today. | Les investisseurs étrangers ont été vendeurs nets aujourd'hui.
+Foreign investors were net buyers today. | Les investisseurs étrangers ont été acheteurs nets aujourd'hui.
+I think the market has bottomed out. | Je pense que le marché a touché le fond.
+The bears are in control right now. | Les baissiers ont la main en ce moment.
+The bulls are back. | Les haussiers sont de retour.
+I'm not shorting this market. It's too risky. | Je ne vendrai pas ce marché à découvert. C'est trop risqué.
+He bought on margin and got a margin call. | Il a acheté sur marge et a reçu un appel de marge.
+`,
+});

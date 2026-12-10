@@ -321,3 +321,22 @@ Short sellers lose money when the price goes up. | 股價上漲時，放空的�
 Foreign investors are net short on index futures. | 外資在指數期貨上是淨空單。
 `
 });
+
+// More bull and bear terms: overbought, bull trap, short covering, support
+addPhrases("stocks", {
+  inter: `
+Short covering sparked a sharp rally. | 空頭回補引發一波急漲。
+Don't get caught in a bull trap. | 別被多頭陷阱套住了。
+The stock is overbought, so a pullback wouldn't surprise me. | 這檔股票超買了，拉回我一點也不意外。
+It's oversold, but that doesn't mean it can't fall further. | 它雖然超賣，但不代表不會再跌。
+If it breaks below support, I'm selling. | 如果跌破支撐，我就賣。
+The index is stuck below resistance. | 指數卡在壓力位下面。
+Foreign investors were net sellers today. | 外資今天賣超。
+Foreign investors were net buyers today. | 外資今天買超。
+I think the market has bottomed out. | 我覺得市場已經落底了。
+The bears are in control right now. | 現在是空頭佔上風。
+The bulls are back. | 多頭又回來了。
+I'm not shorting this market. It's too risky. | 我不會放空這個市場，風險太大了。
+He bought on margin and got a margin call. | 他融資買進，結果被追繳保證金。
+`
+});
