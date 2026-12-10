@@ -491,3 +491,15 @@ administrative overhead | 行政負擔；行政雜事 | Too much administrative 
 direct cost | 直接成本 | Materials and labor are direct costs. | 🧾
 `
 });
+
+// Bulls and bears: bullish, bearish, long and short positions
+addVocab("stocks", {
+  inter: `
+bullish | 看多的；看漲的（多頭） | Most analysts are bullish on chip stocks. | 📈
+bearish | 看空的；看跌的（空頭） | He turned bearish after the weak earnings report. | 📉
+go long | 做多；買進持有 | Investors who go long hope the price will rise. | ⬆️
+short | 放空（動詞） | Some funds short stocks they think are overvalued. | ⬇️
+long position | 多頭部位 | She holds a long position in TSMC. | 🟢
+short position | 空頭部位 | Closing a short position means buying the shares back. | 🔴
+`
+});

@@ -661,3 +661,25 @@ Be fearful when others are greedy, and greedy when others are fearful. | Soyez c
 The biggest risk is not knowing what you own. | Le plus grand risque, c'est de ne pas savoir ce que l'on détient.
 `,
 });
+
+// Bulls and bears: bullish, bearish, long and short positions
+addFrench("stocks", {
+  words: `
+bullish | haussier | La plupart des analystes sont haussiers sur les valeurs des semi-conducteurs.
+bearish | baissier | Il est devenu baissier après les résultats décevants.
+go long | prendre une position acheteuse | Les investisseurs qui prennent une position acheteuse espèrent une hausse.
+short | vendre à découvert | Certains fonds vendent à découvert les actions qu'ils jugent surévaluées.
+long position | la position longue | Elle détient une position longue sur TSMC.
+short position | la position courte | Clôturer une position courte, c'est racheter les actions.
+`,
+  phrases: `
+I'm bullish on tech stocks this year. | Je suis haussier sur les valeurs technologiques cette année.
+The market is turning bearish. | Le marché devient baissier.
+Bulls expect prices to rise; bears expect them to fall. | Les haussiers anticipent une hausse, les baissiers une baisse.
+Are you long or short on this stock? | Tu es acheteur ou vendeur sur cette action ?
+He went long on gold. | Il a pris une position acheteuse sur l'or.
+She's shorting the stock because she thinks it's overpriced. | Elle vend l'action à découvert parce qu'elle la trouve trop chère.
+Short sellers lose money when the price goes up. | Les vendeurs à découvert perdent de l'argent quand le cours monte.
+Foreign investors are net short on index futures. | Les investisseurs étrangers sont vendeurs nets sur les contrats à terme sur indice.
+`,
+});

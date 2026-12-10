@@ -307,3 +307,17 @@ Be fearful when others are greedy, and greedy when others are fearful. | 別人�
 The biggest risk is not knowing what you own. | 最大的風險是不知道自己持有什麼。
 `
 });
+
+// Bulls and bears: bullish, bearish, long and short positions
+addPhrases("stocks", {
+  inter: `
+I'm bullish on tech stocks this year. | 我今年看多科技股。
+The market is turning bearish. | 市場開始轉空了。
+Bulls expect prices to rise; bears expect them to fall. | 多頭預期價格上漲，空頭預期價格下跌。
+Are you long or short on this stock? | 你這檔股票是做多還是做空？
+He went long on gold. | 他做多黃金。
+She's shorting the stock because she thinks it's overpriced. | 她在放空這檔股票，因為她覺得股價太高了。
+Short sellers lose money when the price goes up. | 股價上漲時，放空的人會虧錢。
+Foreign investors are net short on index futures. | 外資在指數期貨上是淨空單。
+`
+});
