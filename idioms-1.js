@@ -544,3 +544,19 @@ veal | 小牛肉 | Veal is more tender than beef. | 🐄
 poultry | 禽肉（雞、鴨、火雞等） | Keep raw poultry away from other food. | 🍗
 `
 });
+
+// Ordering coffee: a splash of almond milk, raw sugar, extra shot
+addVocab("food", {
+  basic: `
+a splash of | 加一點點（液體） | I'll have tea with a splash of milk. | 💧
+almond milk | 杏仁奶 | Can I get almond milk in my latte? | 🥛
+raw sugar | 原蔗糖；粗糖 | The café gives you raw sugar in little brown packets. | 🟫
+latte | 拿鐵 | A hot latte, please. | ☕
+Americano | 美式咖啡 | An iced Americano is my go-to. | ☕
+cappuccino | 卡布奇諾 | This cappuccino has thick foam on top. | ☕
+flat white | 馥列白（澳式白咖啡） | A flat white has less foam than a latte. | ☕
+iced | 冰的（飲料） | I always order my coffee iced, even in winter. | 🧊
+extra shot | 多加一份濃縮 | Add an extra shot if you're tired. | ⚡
+for here | 內用 | Is this for here or to go? | 🪑
+`
+});

@@ -772,3 +772,19 @@ Is this beef or pork? | 這是牛肉還是豬肉？
 Is there any meat in this dish? | 這道菜裡有肉嗎？
 `
 });
+
+// Ordering coffee: a splash of almond milk, raw sugar, extra shot
+addPhrases("food", {
+  basic: `
+Can I get a medium latte with a splash of almond milk and two raw sugars? | 我可以點一杯中杯拿鐵，加一點杏仁奶和兩包原蔗糖嗎？
+I'd like a small iced Americano, please. | 我要一杯小杯冰美式，謝謝。
+Can I get an extra shot in that? | 可以幫我多加一份濃縮嗎？
+For here or to go? | 內用還是外帶？
+For here, please. | 內用，謝謝。
+Just a splash of milk, please. | 牛奶加一點點就好。
+Could I have it with almond milk instead? | 可以改用杏仁奶嗎？
+Can you make it half sweet? | 可以做半糖嗎？
+Where can I pick up my order? | 我要在哪裡取餐？
+Can I get a name for the order? | 請問訂單要寫什麼名字？
+`
+});

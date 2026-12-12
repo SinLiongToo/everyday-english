@@ -847,3 +847,31 @@ Is this beef or pork? | C'est du bœuf ou du porc ?
 Is there any meat in this dish? | Y a-t-il de la viande dans ce plat ?
 `,
 });
+
+// Ordering coffee: a splash of almond milk, raw sugar, extra shot
+addFrench("food", {
+  words: `
+a splash of | un nuage de | Je prendrai un thé avec un nuage de lait.
+almond milk | le lait d'amande | Je peux avoir du lait d'amande dans mon latte ?
+raw sugar | le sucre roux | Le café donne du sucre roux en petits sachets marron.
+latte | le latte | Un latte chaud, s'il vous plaît.
+Americano | l'americano | Un americano glacé, c'est ma boisson habituelle.
+cappuccino | le cappuccino | Ce cappuccino a une mousse épaisse.
+flat white | le flat white | Un flat white a moins de mousse qu'un latte.
+iced | glacé | Je commande toujours mon café glacé, même en hiver.
+extra shot | un shot supplémentaire | Ajoutez un shot supplémentaire si vous êtes fatigué.
+for here | sur place | C'est pour consommer sur place ou à emporter ?
+`,
+  phrases: `
+Can I get a medium latte with a splash of almond milk and two raw sugars? | Je peux avoir un latte moyen avec un nuage de lait d'amande et deux sucres roux ?
+I'd like a small iced Americano, please. | Je voudrais un petit americano glacé, s'il vous plaît.
+Can I get an extra shot in that? | Vous pouvez ajouter un shot supplémentaire ?
+For here or to go? | Sur place ou à emporter ?
+For here, please. | Sur place, s'il vous plaît.
+Just a splash of milk, please. | Juste un nuage de lait, s'il vous plaît.
+Could I have it with almond milk instead? | Je pourrais l'avoir avec du lait d'amande à la place ?
+Can you make it half sweet? | Vous pouvez le faire moitié moins sucré ?
+Where can I pick up my order? | Où est-ce que je récupère ma commande ?
+Can I get a name for the order? | Je peux avoir un nom pour la commande ?
+`,
+});
