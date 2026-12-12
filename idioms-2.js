@@ -596,3 +596,13 @@ fill you in | 跟你說（你錯過的）情況 | You missed the meeting? Amy wi
 up to speed | 跟上最新進度 | Let me bring you up to speed on the project. | ⏩
 `
 });
+
+// Accepting things: that's just the way it is, that's life
+addVocab("friends", {
+  inter: `
+the way it is | 事情就是這樣（無法改變） | Rent keeps going up. That's just the way it is. | 🤷
+that's life | 人生就是這樣 | We lost in the final, but that's life. | 🌦️
+that's the way the cookie crumbles | 世事難料；事情就是這樣 | The deal fell through. Oh well, that's the way the cookie crumbles. | 🍪
+such is life | 人生就是如此（較文雅） | I missed the last train again. Such is life. | 🍂
+`
+});

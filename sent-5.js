@@ -1027,3 +1027,14 @@ Can someone fill me in? What's going on? | 誰可以跟我說一下？發生什�
 Let me bring you up to speed. | 我跟你說一下最新進度。
 `
 });
+
+// Accepting things: that's just the way it is, that's life
+addPhrases("friends", {
+  inter: `
+It is the way it is. | 事情就是這樣，沒辦法。
+That's just the way it is. We can't change it. | 事情就是這樣，我們改變不了。
+I don't like it either, but that's the way it is. | 我也不喜歡，但事情就是這樣。
+It rained on our only beach day. That's life. | 我們唯一的海灘日下雨了，人生就是這樣。
+You can't win them all. | 不可能每次都贏。
+`
+});

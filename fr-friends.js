@@ -1209,3 +1209,20 @@ Can someone fill me in? What's going on? | Quelqu'un peut me mettre au courant ?
 Let me bring you up to speed. | Laisse-moi te mettre à jour.
 `,
 });
+
+// Accepting things: that's just the way it is, that's life
+addFrench("friends", {
+  words: `
+the way it is | c'est comme ça | Le loyer n'arrête pas d'augmenter. C'est comme ça.
+that's life | c'est la vie | On a perdu en finale, mais c'est la vie.
+that's the way the cookie crumbles | c'est la vie | L'affaire est tombée à l'eau. Bon, c'est la vie.
+such is life | ainsi va la vie | J'ai encore raté le dernier train. Ainsi va la vie.
+`,
+  phrases: `
+It is the way it is. | C'est comme ça.
+That's just the way it is. We can't change it. | C'est comme ça. On ne peut pas le changer.
+I don't like it either, but that's the way it is. | Ça ne me plaît pas non plus, mais c'est comme ça.
+It rained on our only beach day. That's life. | Il a plu le seul jour de plage. C'est la vie.
+You can't win them all. | On ne peut pas gagner à tous les coups.
+`,
+});
