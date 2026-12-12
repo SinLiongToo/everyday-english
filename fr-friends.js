@@ -1297,3 +1297,17 @@ Sorry, I spaced out. What did you say? | Désolé, j'étais dans la lune. Tu dis
 I just need a breather. | J'ai juste besoin de souffler un peu.
 `,
 });
+
+// blank out vs zone out: my mind went blank
+addFrench("friends", {
+  words: `
+blank out | avoir un trou | J'ai toujours un trou quand on me demande mon numéro de téléphone.
+mind went blank | avoir un blanc | J'ai eu un blanc quand le professeur m'a interrogé.
+`,
+  phrases: `
+I blanked out during the test. | J'ai eu un trou pendant l'examen.
+My mind went blank. | J'ai eu un blanc.
+I was so nervous that my mind went blank on stage. | J'étais si nerveux que j'ai eu un blanc sur scène.
+Sorry, I totally blanked on your name. | Désolé, ton nom m'échappe complètement.
+`,
+});

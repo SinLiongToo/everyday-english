@@ -641,3 +641,11 @@ switch off | （腦袋）關機；不想事情 | I can't switch off, even on vac
 breather | 短暫的休息；喘口氣 | Let's take a breather before the next round. | 😮‍💨
 `
 });
+
+// blank out vs zone out: my mind went blank
+addVocab("friends", {
+  inter: `
+blank out | （腦袋）突然一片空白；忘光 | I always blank out when someone asks my phone number. | ⬜
+mind went blank | 腦袋一片空白 | My mind went blank when the teacher called on me. | 😶
+`
+});

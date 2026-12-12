@@ -1086,3 +1086,13 @@ Sorry, I spaced out. What did you say? | 抱歉，我剛剛恍神了，你說什
 I just need a breather. | 我只是需要喘口氣。
 `
 });
+
+// blank out vs zone out: my mind went blank
+addPhrases("friends", {
+  inter: `
+I blanked out during the test. | 考試時我腦袋一片空白。
+My mind went blank. | 我腦袋一片空白。
+I was so nervous that my mind went blank on stage. | 我太緊張了，上台時腦袋一片空白。
+Sorry, I totally blanked on your name. | 抱歉，我一時想不起你的名字。
+`
+});
