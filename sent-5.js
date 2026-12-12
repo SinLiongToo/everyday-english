@@ -1072,3 +1072,17 @@ That's enough, thanks. | 這樣就夠了，謝謝。
 Don't fall for his snow job. He's just trying to sell you something you don't need. | 別被他的話術騙了，他只是想賣你一些根本不需要的東西。
 `
 });
+
+// I need to zone out: clear my head, unwind, veg out, decompress
+addPhrases("friends", {
+  inter: `
+I need to zone out for a bit. | 我需要放空一下。
+I need to clear my head. | 我需要讓腦袋放空一下。
+My brain is fried. I need to switch off for a while. | 我腦袋燒壞了，需要放空一陣子。
+After that exam, I just want to veg out. | 考完試我只想耍廢放空。
+I'm going to sit by the sea and do nothing. | 我要去海邊坐著，什麼都不做。
+Leave me alone for ten minutes. I need to decompress. | 讓我自己待十分鐘，我需要紓壓一下。
+Sorry, I spaced out. What did you say? | 抱歉，我剛剛恍神了，你說什麼？
+I just need a breather. | 我只是需要喘口氣。
+`
+});

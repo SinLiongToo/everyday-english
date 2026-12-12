@@ -1275,3 +1275,25 @@ That's enough, thanks. | Ça suffit, merci.
 Don't fall for his snow job. He's just trying to sell you something you don't need. | Ne te laisse pas avoir par son baratin. Il veut juste te vendre quelque chose dont tu n'as pas besoin.
 `,
 });
+
+// I need to zone out: clear my head, unwind, veg out, decompress
+addFrench("friends", {
+  words: `
+clear my head | me vider la tête | Je vais faire une promenade pour me vider la tête.
+unwind | décompresser | Un bain chaud m'aide à décompresser après le travail.
+decompress | souffler | Laisse-moi dix minutes pour souffler après la réunion.
+veg out | glander | Ce week-end, je veux juste glander sur le canapé.
+switch off | déconnecter | Je n'arrive pas à déconnecter, même en vacances.
+breather | une pause | Faisons une pause avant le prochain tour.
+`,
+  phrases: `
+I need to zone out for a bit. | J'ai besoin de décrocher un peu.
+I need to clear my head. | J'ai besoin de me vider la tête.
+My brain is fried. I need to switch off for a while. | J'ai le cerveau grillé. J'ai besoin de déconnecter un moment.
+After that exam, I just want to veg out. | Après cet examen, je veux juste glander.
+I'm going to sit by the sea and do nothing. | Je vais m'asseoir au bord de la mer et ne rien faire.
+Leave me alone for ten minutes. I need to decompress. | Laisse-moi seul dix minutes. J'ai besoin de souffler.
+Sorry, I spaced out. What did you say? | Désolé, j'étais dans la lune. Tu disais quoi ?
+I just need a breather. | J'ai juste besoin de souffler un peu.
+`,
+});

@@ -629,3 +629,15 @@ one-eighty | （態度）一百八十度大轉變 | After the trip, she did a on
 snow job | 花言巧語；話術 | The salesman gave us a real snow job. | ❄️
 `
 });
+
+// I need to zone out: clear my head, unwind, veg out, decompress
+addVocab("friends", {
+  inter: `
+clear my head | 讓腦袋放空；理清思緒 | I'm going for a walk to clear my head. | 🌬️
+unwind | 放鬆（緊繃後） | A hot bath helps me unwind after work. | 🛁
+decompress | （壓力後）放鬆、紓壓 | Give me ten minutes to decompress after the meeting. | 🎈
+veg out | （耍廢）什麼都不做 | This weekend I just want to veg out on the couch. | 🛋️
+switch off | （腦袋）關機；不想事情 | I can't switch off, even on vacation. | 📴
+breather | 短暫的休息；喘口氣 | Let's take a breather before the next round. | 😮‍💨
+`
+});
