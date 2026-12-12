@@ -991,3 +991,21 @@ We need to keep overhead low to stay profitable. | Nous devons limiter les frais
 Can we cut some of the overhead and just get it done? | Peut-on alléger les formalités et simplement le faire ?
 `,
 });
+
+// monetize: turning things into money
+addFrench("work", {
+  words: `
+monetize | monétiser | Beaucoup de créateurs monétisent leurs vidéos grâce à la publicité.
+monetization | la monétisation | Le plan de monétisation de l'application repose sur les abonnements.
+demonetize | démonétiser | YouTube peut démonétiser les vidéos qui enfreignent ses règles.
+revenue stream | la source de revenus | Les cours en ligne sont devenus sa deuxième source de revenus.
+ad revenue | les revenus publicitaires | La plupart des sites gratuits vivent des revenus publicitaires.
+`,
+  phrases: `
+How do you plan to monetize your channel? | Comment comptes-tu monétiser ta chaîne ?
+My channel just got monetized! | Ma chaîne vient d'être monétisée !
+We have lots of users, but we haven't figured out how to monetize them. | Nous avons beaucoup d'utilisateurs, mais nous n'avons pas encore trouvé comment les monétiser.
+The video was demonetized because of copyrighted music. | La vidéo a été démonétisée à cause d'une musique protégée par le droit d'auteur.
+Ads are only one way to monetize a blog. | La publicité n'est qu'un moyen parmi d'autres de monétiser un blog.
+`,
+});

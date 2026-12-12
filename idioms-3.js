@@ -525,3 +525,14 @@ net seller | 賣超（的一方） | Foreign investors were a net seller for fiv
 buy and hold | 買進持有（長期投資） | Buy and hold works best with good companies. | 🤲
 `
 });
+
+// monetize: turning things into money
+addVocab("work", {
+  inter: `
+monetize | 變現；從中賺錢 | Many creators monetize their videos with ads. | 💵
+monetization | 變現；營利化 | The app's monetization plan depends on subscriptions. | 💰
+demonetize | 取消（影片的）廣告收益 | YouTube can demonetize videos that break its rules. | 🚫
+revenue stream | 收入來源 | Online courses became her second revenue stream. | 🌊
+ad revenue | 廣告收入 | Most free websites live on ad revenue. | 📺
+`
+});

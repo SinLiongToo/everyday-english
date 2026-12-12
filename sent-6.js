@@ -812,3 +812,14 @@ We need to keep overhead low to stay profitable. | 我們得壓低間接成本�
 Can we cut some of the overhead and just get it done? | 可以省掉一些繁瑣手續，直接把事情做完嗎？
 `
 });
+
+// monetize: turning things into money
+addPhrases("work", {
+  inter: `
+How do you plan to monetize your channel? | 你打算怎麼讓你的頻道賺錢？
+My channel just got monetized! | 我的頻道剛開通營利了！
+We have lots of users, but we haven't figured out how to monetize them. | 我們用戶很多，但還沒想到怎麼變現。
+The video was demonetized because of copyrighted music. | 這支影片因為用了有版權的音樂被取消廣告收益。
+Ads are only one way to monetize a blog. | 廣告只是部落格變現的其中一種方式。
+`
+});
