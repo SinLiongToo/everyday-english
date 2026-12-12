@@ -1038,3 +1038,14 @@ It rained on our only beach day. That's life. | 我們唯一的海灘日下雨�
 You can't win them all. | 不可能每次都贏。
 `
 });
+
+// on a winning streak
+addPhrases("friends", {
+  inter: `
+I'm on a winning streak. | 我最近連戰連勝／一路順。
+I've won three games in a row. I'm on a winning streak! | 我已經連贏三場了，正在連勝！
+Let's keep the streak going. | 我們繼續保持連勝吧。
+Our team is on a losing streak. | 我們隊正在連敗。
+My lucky streak finally ran out. | 我的好運終於用完了。
+`
+});

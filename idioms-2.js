@@ -606,3 +606,12 @@ that's the way the cookie crumbles | 世事難料；事情就是這樣 | The dea
 such is life | 人生就是如此（較文雅） | I missed the last train again. Such is life. | 🍂
 `
 });
+
+// on a winning streak
+addVocab("friends", {
+  inter: `
+winning streak | 連勝；一路順 | He's been on a winning streak at chess all month. | 🏆
+losing streak | 連敗；一路衰 | Our team finally ended its losing streak. | 📉
+lucky streak | 手氣正旺；好運連連 | My lucky streak ended when I lost my wallet. | 🍀
+`
+});

@@ -1226,3 +1226,19 @@ It rained on our only beach day. That's life. | Il a plu le seul jour de plage. 
 You can't win them all. | On ne peut pas gagner à tous les coups.
 `,
 });
+
+// on a winning streak
+addFrench("friends", {
+  words: `
+winning streak | la série de victoires | Il enchaîne les victoires aux échecs depuis un mois.
+losing streak | la série de défaites | Notre équipe a enfin mis fin à sa série de défaites.
+lucky streak | la période de chance | Ma période de chance s'est terminée quand j'ai perdu mon portefeuille.
+`,
+  phrases: `
+I'm on a winning streak. | Je suis sur une série de victoires.
+I've won three games in a row. I'm on a winning streak! | J'ai gagné trois parties d'affilée. Je suis sur une série de victoires !
+Let's keep the streak going. | Continuons sur cette lancée.
+Our team is on a losing streak. | Notre équipe enchaîne les défaites.
+My lucky streak finally ran out. | Ma chance a fini par tourner.
+`,
+});
