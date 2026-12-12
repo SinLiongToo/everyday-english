@@ -615,3 +615,17 @@ losing streak | 連敗；一路衰 | Our team finally ended its losing streak. |
 lucky streak | 手氣正旺；好運連連 | My lucky streak ended when I lost my wallet. | 🍀
 `
 });
+
+// She's salty, your move, forty winks, ditto, snow job
+addVocab("friends", {
+  inter: `
+salty about | （俚語）對……不爽、不服氣 | He's still salty about not getting picked for the team. | 🧂
+your move | 輪到你了；接下來看你的 | I said sorry first. Your move. | ♟️
+forty winks | 小睡一下 | Grandpa catches forty winks after lunch. | 😴
+ditto | 我也一樣；同上 | You're hungry? Ditto. | 🙋
+five by five | （無線電）訊號清晰 | Radio check: I hear you five by five. | 📻
+loud and clear | 聽得很清楚 | Can you hear me? Loud and clear. | 📢
+one-eighty | （態度）一百八十度大轉變 | After the trip, she did a one-eighty on camping. | 🔄
+snow job | 花言巧語；話術 | The salesman gave us a real snow job. | ❄️
+`
+});

@@ -1049,3 +1049,26 @@ Our team is on a losing streak. | 我們隊正在連敗。
 My lucky streak finally ran out. | 我的好運終於用完了。
 `
 });
+
+// She's salty, your move, forty winks, ditto, snow job
+addPhrases("friends", {
+  inter: `
+She's salty. | 她很不爽。
+She's still salty about losing the game. | 她還在為輸掉比賽而不爽。
+I've made my offer. Your move. | 我已經提出我的條件了，接下來看你的。
+I'm going to catch forty winks before dinner. | 我打算在晚餐前小睡一下。
+I really need a vacation. | 我真的需要放個假。
+Ditto! | 我也是！
+Fixing this computer problem is a piece of cake for him. | 對他來說，解決這個電腦問題簡直是小菜一碟。
+It was a piece of cake! | 這根本沒什麼難的！
+She's been on cloud nine since she got the promotion. | 自從升職後，她一直開心得不得了。
+I read you five by five. Go ahead. | 我聽得很清楚，請繼續。
+Loud and clear. | 聽得非常清楚。
+He did a one-eighty on the issue. | 他對這件事的態度來了個 180 度大轉變。
+Can I ask you a few questions? | 我可以問你幾個問題嗎？
+Sure, fire away! | 當然，儘管問吧！
+Let me pour you some water. Say when. | 我幫你倒點水，夠了就說一聲。
+That's enough, thanks. | 這樣就夠了，謝謝。
+Don't fall for his snow job. He's just trying to sell you something you don't need. | 別被他的話術騙了，他只是想賣你一些根本不需要的東西。
+`
+});

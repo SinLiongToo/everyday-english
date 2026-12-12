@@ -1242,3 +1242,36 @@ Our team is on a losing streak. | Notre équipe enchaîne les défaites.
 My lucky streak finally ran out. | Ma chance a fini par tourner.
 `,
 });
+
+// She's salty, your move, forty winks, ditto, snow job
+addFrench("friends", {
+  words: `
+salty about | rageux à cause de | Il est encore rageux de ne pas avoir été choisi pour l'équipe.
+your move | à toi de jouer | Je me suis excusé en premier. À toi de jouer.
+forty winks | une petite sieste | Grand-père fait une petite sieste après le déjeuner.
+ditto | pareil | Tu as faim ? Pareil.
+five by five | cinq sur cinq | Essai radio : je te reçois cinq sur cinq.
+loud and clear | fort et clair | Tu m'entends ? Fort et clair.
+one-eighty | un virage à 180 degrés | Après le voyage, elle a fait un virage à 180 degrés sur le camping.
+snow job | du baratin | Le vendeur nous a servi du vrai baratin.
+`,
+  phrases: `
+She's salty. | Elle est rageuse.
+She's still salty about losing the game. | Elle est encore rageuse d'avoir perdu la partie.
+I've made my offer. Your move. | J'ai fait mon offre. À toi de jouer.
+I'm going to catch forty winks before dinner. | Je vais faire une petite sieste avant le dîner.
+I really need a vacation. | J'ai vraiment besoin de vacances.
+Ditto! | Pareil !
+Fixing this computer problem is a piece of cake for him. | Pour lui, régler ce problème d'ordinateur, c'est du gâteau.
+It was a piece of cake! | C'était du gâteau !
+She's been on cloud nine since she got the promotion. | Elle est aux anges depuis sa promotion.
+I read you five by five. Go ahead. | Je te reçois cinq sur cinq. Vas-y.
+Loud and clear. | Fort et clair.
+He did a one-eighty on the issue. | Il a fait un virage à 180 degrés sur la question.
+Can I ask you a few questions? | Je peux te poser quelques questions ?
+Sure, fire away! | Bien sûr, vas-y !
+Let me pour you some water. Say when. | Je te sers de l'eau. Dis-moi stop.
+That's enough, thanks. | Ça suffit, merci.
+Don't fall for his snow job. He's just trying to sell you something you don't need. | Ne te laisse pas avoir par son baratin. Il veut juste te vendre quelque chose dont tu n'as pas besoin.
+`,
+});
