@@ -972,3 +972,50 @@ I'd look at what users already pay for before choosing a pricing model. | J'exam
 How does this company make money? | Comment cette entreprise gagne-t-elle de l'argent ?
 `,
 });
+
+// Application form and self-introduction fields
+addFrench("interview", {
+  words: `
+salary expectations | les prétentions salariales | Veuillez indiquer vos prétentions salariales en TWD.
+reason for leaving | le motif de départ | Dans motif de départ, j'ai écrit « évolution de carrière ».
+date of availability | la date de disponibilité | Ma date de disponibilité est le 1er mars.
+marital status | la situation familiale | Certains formulaires en Asie demandent encore votre situation familiale.
+highest level of education | le niveau d'études le plus élevé | Sélectionnez votre niveau d'études le plus élevé dans la liste.
+field of study | le domaine d'études | Mon domaine d'études était le génie électrique.
+minor | la mineure | J'ai fait une majeure en finance avec une mineure en français.
+alma mater | l'alma mater | L'Université nationale de Taïwan est mon alma mater.
+cum laude | avec mention | Elle a obtenu son diplôme avec mention en 2020.
+gap year | l'année sabbatique | J'ai pris une année sabbatique pour voyager en Europe.
+employment history | le parcours professionnel | Indiquez votre parcours professionnel, en commençant par le poste le plus récent.
+current employer | l'employeur actuel | Pouvons-nous contacter votre employeur actuel ?
+professional summary | le profil professionnel | Limitez votre profil professionnel à trois ou quatre lignes.
+hard skills | les compétences techniques | Python et Excel sont des compétences techniques.
+proficient | compétent | Je suis compétent en Python et en SQL.
+mother tongue | la langue maternelle | Ma langue maternelle est le mandarin.
+native speaker | le locuteur natif | Je suis locuteur natif du taïwanais et du mandarin.
+conversational | de niveau conversationnel | Mon japonais est de niveau conversationnel.
+certification | la certification | J'ai une certification PMP.
+willing to relocate | prêt à déménager | Êtes-vous prêt à déménager à Hsinchu ?
+work authorization | l'autorisation de travail | Avez-vous une autorisation de travail dans ce pays ?
+visa sponsorship | le parrainage de visa | Aurez-vous besoin, maintenant ou à l'avenir, d'un parrainage de visa ?
+criminal record | le casier judiciaire | Avez-vous un casier judiciaire ?
+mandatory field | le champ obligatoire | Les champs marqués d'une étoile sont des champs obligatoires.
+declaration | la déclaration | Lisez la déclaration avant de signer le formulaire.
+`,
+  phrases: `
+Tell us about yourself in 200 words or less. | Présentez-vous en 200 mots maximum.
+My expected salary is negotiable. | Mon salaire est négociable.
+When is the earliest you can start? | Quand pouvez-vous commencer au plus tôt ?
+I can start two weeks after receiving an offer. | Je peux commencer deux semaines après avoir reçu une offre.
+What is your reason for leaving your current job? | Pourquoi quittez-vous votre emploi actuel ?
+I'm looking for more room to grow. | Je cherche davantage de possibilités d'évolution.
+Please list two professional references. | Veuillez indiquer deux références professionnelles.
+Are you legally authorized to work in this country? | Êtes-vous légalement autorisé à travailler dans ce pays ?
+Please rate your English: basic, conversational, fluent, or native. | Évaluez votre anglais : notions, conversationnel, courant ou langue maternelle.
+Please explain any gaps in your employment history. | Veuillez expliquer les interruptions dans votre parcours professionnel.
+Briefly describe your greatest professional achievement. | Décrivez brièvement votre plus grande réussite professionnelle.
+Why do you want to work for us? | Pourquoi voulez-vous travailler chez nous ?
+Is there anything else you would like us to know? | Y a-t-il autre chose que vous aimeriez nous dire ?
+I certify that the information above is true and complete. | Je certifie que les informations ci-dessus sont exactes et complètes.
+`,
+});

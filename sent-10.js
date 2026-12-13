@@ -587,3 +587,23 @@ I'd look at what users already pay for before choosing a pricing model. | 決定
 How does this company make money? | 這家公司是怎麼賺錢的？
 `
 });
+
+// Application form and self-introduction fields
+addPhrases("interview", {
+  inter: `
+Tell us about yourself in 200 words or less. | 請用 200 字以內介紹你自己。
+My expected salary is negotiable. | 我的期望薪資可以面議。
+When is the earliest you can start? | 你最快什麼時候可以到職？
+I can start two weeks after receiving an offer. | 收到錄取通知後兩週就可以到職。
+What is your reason for leaving your current job? | 你離開現職的原因是什麼？
+I'm looking for more room to grow. | 我在找更多成長空間。
+Please list two professional references. | 請列出兩位工作上的推薦人。
+Are you legally authorized to work in this country? | 你在這個國家有合法工作的資格嗎？
+Please rate your English: basic, conversational, fluent, or native. | 請評估你的英文程度：基礎、會話、流利或母語。
+Please explain any gaps in your employment history. | 請說明你工作經歷中的空窗期。
+Briefly describe your greatest professional achievement. | 請簡述你在工作上最大的成就。
+Why do you want to work for us? | 你為什麼想來我們公司工作？
+Is there anything else you would like us to know? | 還有其他想讓我們知道的事嗎？
+I certify that the information above is true and complete. | 我保證以上資料真實且完整。
+`
+});

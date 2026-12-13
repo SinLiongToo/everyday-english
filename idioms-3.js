@@ -547,3 +547,34 @@ results-driven | 以成果為導向的 | I'm a results-driven marketer who loves
 user acquisition | 獲取新用戶；拉新 | I managed a user acquisition budget of two million dollars. | 🧲
 `
 });
+
+// Application form and self-introduction fields
+addVocab("interview", {
+  inter: `
+salary expectations | 期望薪資 | Please state your salary expectations in TWD. | 💲
+reason for leaving | 離職原因 | Under reason for leaving, I wrote "career growth." | 🚪
+date of availability | 可到職日 | My date of availability is March 1. | 📅
+marital status | 婚姻狀況 | Some forms in Asia still ask for your marital status. | 💍
+highest level of education | 最高學歷 | Select your highest level of education from the list. | 🎓
+field of study | 主修領域；科系 | My field of study was electrical engineering. | 📚
+minor | 輔系 | I majored in finance with a minor in French. | 📘
+alma mater | 母校 | National Taiwan University is my alma mater. | 🏛️
+cum laude | 以優等成績畢業 | She graduated cum laude in 2020. | 🏅
+gap year | 空檔年（升學或就業前休息一年） | I took a gap year to travel in Europe. | 🌍
+employment history | 工作經歷 | List your employment history, starting with the most recent job. | 🗂️
+current employer | 現職公司 | May we contact your current employer? | 🏢
+professional summary | 個人簡介（履歷開頭的摘要） | Keep your professional summary to three or four lines. | 📝
+hard skills | 專業技能（可量化的技術） | Python and Excel are hard skills. | 🛠️
+proficient | 熟練的；精通的 | I'm proficient in Python and SQL. | 💻
+mother tongue | 母語 | My mother tongue is Mandarin. | 🗣️
+native speaker | 母語人士 | I'm a native speaker of Taiwanese and Mandarin. | 👄
+conversational | （語言）會話程度的 | My Japanese is conversational. | 💬
+certification | 證照；認證 | I hold a PMP certification. | 📜
+willing to relocate | 願意搬遷（到外地工作） | Are you willing to relocate to Hsinchu? | 🚚
+work authorization | 工作許可 | Do you have work authorization in this country? | 🪪
+visa sponsorship | （公司）簽證擔保 | Will you now or in the future require visa sponsorship? | 🛂
+criminal record | 犯罪紀錄；前科 | Do you have a criminal record? | ⚖️
+mandatory field | 必填欄位 | Fields with a star are mandatory fields. | ⭐
+declaration | 聲明（表格最後的確認） | Read the declaration before you sign the form. | ✍️
+`
+});
