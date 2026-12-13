@@ -1062,3 +1062,36 @@ I'm looking for a total package of around 1.5 million a year. | Je recherche une
 My goal is to grow into a team lead role within three years. | Mon objectif est de devenir chef d'équipe d'ici trois ans.
 `,
 });
+
+// Job levels and grades (職等) and salary bands
+addFrench("interview", {
+  words: `
+job level | niveau de poste | À quel niveau de poste correspond ce rôle ?
+job grade | échelon | Ce poste est à l'échelon 8 dans notre grille.
+pay grade | grade salarial | Chaque grade salarial a un salaire minimum et maximum.
+salary band | fourchette salariale | La fourchette salariale pour ce niveau va de 60 000 à 80 000 par mois.
+midpoint | point médian | La plupart des nouvelles recrues commencent sous le point médian de la fourchette.
+entry-level | de premier niveau | C'est un poste de premier niveau, aucune expérience n'est requise.
+mid-level | de niveau intermédiaire | Nous recrutons un ingénieur de niveau intermédiaire avec trois à cinq ans d'expérience.
+senior-level | de niveau senior | Un poste de niveau senior s'accompagne d'une fourchette salariale plus élevée.
+individual contributor | contributeur individuel | J'aimerais évoluer comme contributeur individuel, pas comme manager.
+people manager | manager d'équipe | En tant que manager d'équipe, vous dirigeriez six personnes.
+merit increase | augmentation au mérite | Les augmentations au mérite dépendent de votre évaluation annuelle.
+title bump | promotion de titre | J'ai eu une promotion de titre comme analyste senior, mais une petite hausse.
+level up | monter d'un niveau | Pour monter d'un niveau jusqu'à l'échelon 9, il faut diriger un projet entier.
+`,
+  phrases: `
+What job level would I be hired at? | À quel niveau de poste serais-je embauché ?
+Which grade is this position in your system? | À quel échelon correspond ce poste dans votre grille ?
+What's the salary band for this level? | Quelle est la fourchette salariale pour ce niveau ?
+Where in the band would my offer fall? | Où se situerait mon offre dans la fourchette ?
+Given my experience, I believe I'm closer to a senior level. | Vu mon expérience, je pense être plus proche d'un niveau senior.
+If the level is fixed, could we revisit it after six months? | Si le niveau est fixé, pourrions-nous le revoir après six mois ?
+How long does it usually take to move up a level? | Combien de temps faut-il en général pour monter d'un niveau ?
+Is there a separate track for individual contributors? | Existe-t-il une filière distincte pour les contributeurs individuels ?
+I'm flexible on the number if the level and growth are right. | Je suis flexible sur le montant si le niveau et l'évolution conviennent.
+I'd rather start at the right level than get a higher number at a lower one. | Je préfère commencer au bon niveau plutôt qu'un meilleur salaire à un niveau inférieur.
+My range is 65,000 to 70,000 a month, depending on the full package. | Ma fourchette est de 65 000 à 70 000 par mois, selon l'ensemble du package.
+I'd like to learn more about the role before we talk numbers. | J'aimerais en savoir plus sur le poste avant de parler chiffres.
+`,
+});

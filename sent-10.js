@@ -631,3 +631,21 @@ I'm looking for a total package of around 1.5 million a year. | 我希望整體�
 My goal is to grow into a team lead role within three years. | 我的目標是三年內成為團隊主管。
 `
 });
+
+// Job levels and grades (職等) and salary bands
+addPhrases("interview", {
+  inter: `
+What job level would I be hired at? | 我會以哪個職等錄用？
+Which grade is this position in your system? | 這個職位在貴公司是第幾職等？
+What's the salary band for this level? | 這個職等的薪資級距是多少？
+Where in the band would my offer fall? | 我的薪資會落在級距的哪個位置？
+Given my experience, I believe I'm closer to a senior level. | 以我的經驗，我認為比較接近資深職等。
+If the level is fixed, could we revisit it after six months? | 如果職等已經固定，可以六個月後再評估嗎？
+How long does it usually take to move up a level? | 通常要多久才能升一個職等？
+Is there a separate track for individual contributors? | 不帶人的專業職有獨立的晉升路線嗎？
+I'm flexible on the number if the level and growth are right. | 如果職等和發展對了，數字我可以彈性。
+I'd rather start at the right level than get a higher number at a lower one. | 我寧願職等對，也不要低職等拿較高的數字。
+My range is 65,000 to 70,000 a month, depending on the full package. | 我的期望是每月六萬五到七萬，視整體條件而定。
+I'd like to learn more about the role before we talk numbers. | 在談數字前，我想多了解這個職位。
+`
+});

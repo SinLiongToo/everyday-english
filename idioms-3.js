@@ -601,3 +601,22 @@ gross salary | 稅前薪資 | Is that the gross salary or the take-home pay? | �
 skill set | 技能組合；專長 | My skill set includes data analysis and project management. | 🧰
 `
 });
+
+// Job levels and grades (職等) and salary bands
+addVocab("interview", {
+  inter: `
+job level | 職級、職等 | What job level is this position? | 🪜
+job grade | 職等（公司內部分級，如 G7、G8） | This role is a job grade 8 in our system. | 🏷️
+pay grade | 薪資等級 | Each pay grade has a minimum and a maximum salary. | 📶
+salary band | 薪資級距（某職等的薪資上下限） | The salary band for this level is 60,000 to 80,000 a month. | 📏
+midpoint | 級距中位數 | Most new hires start below the midpoint of the band. | 🎯
+entry-level | 初階、新鮮人等級 | This is an entry-level role, so no experience is required. | 🌱
+mid-level | 中階 | We're hiring a mid-level engineer with three to five years of experience. | 🧗
+senior-level | 資深級 | A senior-level role comes with a higher salary band. | 🏔️
+individual contributor | 個人貢獻者（不帶人的專業職，IC） | I'd like to grow as an individual contributor, not a manager. | 🧑‍💻
+people manager | 帶人主管 | As a people manager, you'd lead a team of six. | 👥
+merit increase | 績效調薪 | Merit increases are based on your annual review. | 📈
+title bump | 職稱升級（薪水未必大漲） | I got a title bump to senior analyst, but only a small raise. | 🎖️
+level up | 升級、往上一階 | To level up to grade 9, you need to lead a full project. | ⬆️
+`
+});

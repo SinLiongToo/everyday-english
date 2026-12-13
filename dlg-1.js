@@ -288,3 +288,48 @@ B | That's a great idea. It will make you an even stronger candidate. | 好主�
 A | Thanks again, Tom. This conversation was really valuable. | 再次謝謝你，湯姆，這次談話很有價值。
 B | My pleasure, Grace. Best of luck, and I hope we work together soon. | 不客氣，葛蕾絲。祝你好運，希望很快能一起共事。
 `);
+
+addDialog("interview", "inter", { zh: "面試時被問期望薪資", en: "When the Interviewer Asks About Salary" }, `
+A | Before we wrap up, what are you looking for in terms of salary? | 結束前，你對薪資的期望是多少？
+B | I'd like to learn more about the role first. Could you share the budgeted range? | 我想先多了解這個職位。可以分享一下預算的範圍嗎？
+A | Sure. For this position, it's 55,000 to 68,000 a month. | 當然。這個職位是每月五萬五到六萬八。
+B | Thank you. Is that monthly figure for twelve months, or is there a guaranteed year-end bonus? | 謝謝。那是以十二個月計算，還是有保障的年終獎金？
+A | We pay fourteen months: twelve months of salary plus two months of guaranteed bonus. | 我們發十四個月：十二個月薪水加兩個月保障年終。
+B | That's helpful. Are there any other bonuses on top of that? | 這很有幫助。另外還有其他獎金嗎？
+A | There's a performance bonus and profit sharing, depending on the year. | 還有績效獎金和員工分紅，視年度而定。
+A | Great. And what's your current salary, if you don't mind me asking? | 好的。方便問一下你目前的薪水嗎？
+B | I'm currently at about 1.2 million a year, including bonuses. | 我目前含獎金年薪大約一百二十萬。
+A | So what number would make you seriously consider a move? | 那多少數字會讓你認真考慮轉職？
+B | Based on the range you shared, I'm looking at 65,000 to 68,000 a month. | 根據你提供的範圍，我希望每月六萬五到六萬八。
+A | That's at the top of our range. Can you tell me why? | 那在我們範圍的上緣。可以說說原因嗎？
+B | I have five years in testing, and I can lead a project from day one. | 我有五年測試經驗，第一天就能帶專案。
+A | Fair enough. Is the number flexible? | 有道理。這個數字有彈性嗎？
+B | Somewhat. If the growth path and the benefits are strong, I'm open to discussing it. | 有一些。如果發展路線和福利夠好，我願意討論。
+A | Good to know. How soon could you start if we made an offer? | 了解。如果我們錄取，你多快能到職？
+B | I'd need to give one month's notice, so about four to five weeks. | 我需要提前一個月離職通知，大約四到五週。
+A | That works. I'll share your expectations with the hiring manager. | 可以。我會把你的期望轉達給用人主管。
+B | Thank you. I look forward to hearing about the next steps. | 謝謝，期待後續的消息。
+`);
+
+addDialog("interview", "adv", { zh: "確認職等與薪資級距", en: "Clarifying the Job Level and Salary Band" }, `
+A | Thanks for joining the call. I'd like to walk you through the offer. | 謝謝你上線。我想跟你說明錄取條件。
+B | Thank you. Before the numbers, could you tell me what job level the offer is at? | 謝謝。在談數字前，可以告訴我這份錄取是哪個職等嗎？
+A | It's a grade 7, which is our mid-level engineer grade. | 是第七職等，也就是我們的中階工程師職等。
+B | I see. What's the salary band for grade 7? | 了解。第七職等的薪資級距是多少？
+A | It's 60,000 to 80,000 a month, and your offer is 66,000. | 每月六萬到八萬，你的報價是六萬六。
+B | So that's below the midpoint of the band. | 所以是低於級距的中位數。
+A | Yes. New hires usually start a bit below the midpoint. | 對，新進人員通常從中位數稍低一點開始。
+B | I understand. But given my five years of experience, I believe I'm closer to a senior level. | 我理解。但以我五年的經驗，我認為比較接近資深職等。
+A | What makes you see it that way? | 你為什麼這樣認為？
+B | In my current role, I already lead projects and train new engineers. | 我現在的職位已經在帶專案、訓練新進工程師。
+A | That's useful to know. Grade 8 would mean higher expectations, though. | 這點很有用。不過第八職等的期望也會更高。
+B | I'm comfortable with that. I'd rather start at the right level than get a higher number at a lower one. | 我可以接受。我寧願職等對，也不要低職等拿較高的數字。
+A | I can't promise grade 8 right now, but I'll ask the hiring manager. | 我現在無法保證第八職等，但我會問用人主管。
+B | Thank you. If the level is fixed, could we revisit it after six months? | 謝謝。如果職等已經固定，可以六個月後再評估嗎？
+A | That's possible. We could put a level review in your offer letter. | 有可能。我們可以把職等評估寫進錄取通知。
+B | That would be great. How long does it usually take to move up a level? | 那就太好了。通常要多久才能升一個職等？
+A | Usually two to three years, but strong performers can move faster. | 通常兩到三年，但表現好的人可以更快。
+B | And is there a separate track for individual contributors? | 不帶人的專業職有獨立的晉升路線嗎？
+A | Yes. You can grow to principal engineer without managing people. | 有。你可以不帶人，一路升到首席工程師。
+B | That's exactly what I wanted to hear. I look forward to the updated offer. | 這正是我想聽到的。期待更新後的錄取條件。
+`);
