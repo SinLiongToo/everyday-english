@@ -578,3 +578,26 @@ mandatory field | 必填欄位 | Fields with a star are mandatory fields. | ⭐
 declaration | 聲明（表格最後的確認） | Read the declaration before you sign the form. | ✍️
 `
 });
+
+// Self-introduction: skills, nationality, religion, bonds, annual salary and pay structure
+addVocab("interview", {
+  inter: `
+nationality | 國籍 | Please write your nationality as shown on your passport. | 🌏
+religion | 宗教 | Most job forms don't ask about religion. | 🛐
+prefer not to say | 不願透露（表格選項） | For religion, I chose prefer not to say. | 🤐
+non-compete agreement | 競業禁止協議 | My non-compete agreement lasts for one year. | 🚷
+training bond | 培訓綁約（受訓後須服務一定期間） | The training bond requires two years of service after the course. | ⛓️
+service agreement | 服務合約；綁約 | I signed a three-year service agreement. | 📄
+penalty for early departure | 提前離職違約金 | Is there a penalty for early departure? | 💸
+annual salary | 年薪 | My current annual salary is NT$1.2 million. | 💰
+monthly salary | 月薪 | The monthly salary is fixed, but bonuses vary. | 🗓️
+salary structure | 薪資結構 | Can you explain the salary structure? | 🧩
+compensation package | 整體薪酬方案（薪水＋獎金＋福利） | The compensation package includes stock and health insurance. | 🎁
+guaranteed bonus | 保障獎金（如保障年終） | We offer a guaranteed bonus of two months' pay. | ✅
+performance bonus | 績效獎金 | The performance bonus depends on your yearly review. | 📊
+profit sharing | 員工分紅 | Profit sharing is paid once a year. | 🤝
+RSU | 限制型股票（RSU） | Part of my pay comes as RSUs that vest over four years. | 📈
+gross salary | 稅前薪資 | Is that the gross salary or the take-home pay? | 🧮
+skill set | 技能組合；專長 | My skill set includes data analysis and project management. | 🧰
+`
+});

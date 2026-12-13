@@ -1019,3 +1019,46 @@ Is there anything else you would like us to know? | Y a-t-il autre chose que vou
 I certify that the information above is true and complete. | Je certifie que les informations ci-dessus sont exactes et complètes.
 `,
 });
+
+// Self-introduction: skills, nationality, religion, bonds, annual salary and pay structure
+addFrench("interview", {
+  words: `
+nationality | la nationalité | Veuillez indiquer votre nationalité telle qu'elle figure sur votre passeport.
+religion | la religion | La plupart des formulaires d'emploi ne posent pas de question sur la religion.
+prefer not to say | préfère ne pas répondre | Pour la religion, j'ai choisi « préfère ne pas répondre ».
+non-compete agreement | la clause de non-concurrence | Ma clause de non-concurrence dure un an.
+training bond | l'engagement de formation | L'engagement de formation impose deux ans de service après le cours.
+service agreement | l'engagement de service | J'ai signé un engagement de service de trois ans.
+penalty for early departure | la pénalité de départ anticipé | Y a-t-il une pénalité de départ anticipé ?
+annual salary | le salaire annuel | Mon salaire annuel actuel est de 1,2 million de dollars taïwanais.
+monthly salary | le salaire mensuel | Le salaire mensuel est fixe, mais les primes varient.
+salary structure | la structure salariale | Pouvez-vous expliquer la structure salariale ?
+compensation package | le package de rémunération | Le package de rémunération comprend des actions et une assurance santé.
+guaranteed bonus | la prime garantie | Nous offrons une prime garantie de deux mois de salaire.
+performance bonus | la prime de performance | La prime de performance dépend de votre évaluation annuelle.
+profit sharing | l'intéressement | L'intéressement est versé une fois par an.
+RSU | l'action gratuite (RSU) | Une partie de ma rémunération est versée en RSU acquises sur quatre ans.
+gross salary | le salaire brut | C'est le salaire brut ou le salaire net ?
+skill set | l'ensemble de compétences | Mon ensemble de compétences comprend l'analyse de données et la gestion de projet.
+`,
+  phrases: `
+Hi, I'm Kevin Lin. I'm from Kaohsiung, Taiwan. | Bonjour, je suis Kevin Lin. Je viens de Kaohsiung, à Taïwan.
+I'm Taiwanese, and I don't need a work visa here. | Je suis taïwanais et je n'ai pas besoin de visa de travail ici.
+I have five years of experience in semiconductor testing. | J'ai cinq ans d'expérience dans les tests de semi-conducteurs.
+I'm currently a process engineer at a chip company. | Je suis actuellement ingénieur procédés dans une entreprise de puces.
+My key skills are data analysis, Python and problem-solving. | Mes compétences clés sont l'analyse de données, Python et la résolution de problèmes.
+I speak Mandarin and Taiwanese natively, and my English is fluent. | Le mandarin et le taïwanais sont mes langues maternelles, et je parle couramment anglais.
+I'm known for being detail-oriented and reliable. | On me décrit comme minutieux et fiable.
+I'd prefer not to share my religion. | Je préfère ne pas parler de ma religion.
+I'm not bound by any non-compete agreement. | Je ne suis lié par aucune clause de non-concurrence.
+I have a service agreement until next June. | J'ai un engagement de service jusqu'en juin prochain.
+If I leave early, I have to pay back the training costs. | Si je pars plus tôt, je dois rembourser les frais de formation.
+My current annual salary is about 1.2 million NT dollars. | Mon salaire annuel actuel est d'environ 1,2 million de dollars taïwanais.
+That's fourteen months of base pay plus a performance bonus. | Cela correspond à quatorze mois de salaire de base plus une prime de performance.
+Could you break down the salary structure for me? | Pourriez-vous me détailler la structure salariale ?
+How much of the package is fixed and how much is variable? | Quelle part du package est fixe et quelle part est variable ?
+Is the year-end bonus guaranteed? | La prime de fin d'année est-elle garantie ?
+I'm looking for a total package of around 1.5 million a year. | Je recherche une rémunération globale d'environ 1,5 million par an.
+My goal is to grow into a team lead role within three years. | Mon objectif est de devenir chef d'équipe d'ici trois ans.
+`,
+});

@@ -607,3 +607,27 @@ Is there anything else you would like us to know? | 還有其他想讓我們知�
 I certify that the information above is true and complete. | 我保證以上資料真實且完整。
 `
 });
+
+// Self-introduction: skills, nationality, religion, bonds, annual salary and pay structure
+addPhrases("interview", {
+  inter: `
+Hi, I'm Kevin Lin. I'm from Kaohsiung, Taiwan. | 你好，我是林凱文，來自台灣高雄。
+I'm Taiwanese, and I don't need a work visa here. | 我是台灣籍，在這裡工作不需要簽證。
+I have five years of experience in semiconductor testing. | 我有五年的半導體測試經驗。
+I'm currently a process engineer at a chip company. | 我目前在一家晶片公司擔任製程工程師。
+My key skills are data analysis, Python and problem-solving. | 我的主要技能是資料分析、Python 和解決問題。
+I speak Mandarin and Taiwanese natively, and my English is fluent. | 國語和台語是我的母語，英文流利。
+I'm known for being detail-oriented and reliable. | 大家都說我做事細心又可靠。
+I'd prefer not to share my religion. | 我不方便透露宗教信仰。
+I'm not bound by any non-compete agreement. | 我沒有任何競業禁止條款的限制。
+I have a service agreement until next June. | 我的綁約到明年六月。
+If I leave early, I have to pay back the training costs. | 如果提前離職，我得賠償培訓費用。
+My current annual salary is about 1.2 million NT dollars. | 我目前年薪大約一百二十萬台幣。
+That's fourteen months of base pay plus a performance bonus. | 那是十四個月的底薪再加上績效獎金。
+Could you break down the salary structure for me? | 可以幫我拆解一下薪資結構嗎？
+How much of the package is fixed and how much is variable? | 整個薪酬裡，固定和浮動的部分各佔多少？
+Is the year-end bonus guaranteed? | 年終獎金是保障的嗎？
+I'm looking for a total package of around 1.5 million a year. | 我希望整體年薪在一百五十萬左右。
+My goal is to grow into a team lead role within three years. | 我的目標是三年內成為團隊主管。
+`
+});
