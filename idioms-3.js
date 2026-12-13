@@ -641,3 +641,14 @@ Best regards | 敬祝 順心（信尾問候） | Best regards, Kevin Lin | 👋
 enthusiasm | 熱忱、熱情 | Show enthusiasm, but keep the note short and professional. | 🔥
 `
 });
+
+// Marketing yourself: show your value with results and examples
+addVocab("interview", {
+  inter: `
+unique selling point | 獨特賣點（USP） | My unique selling point is that I speak to both engineers and customers. | 💎
+self-promotion | 自我推銷 | A little self-promotion is expected in an interview. | 📣
+go-to person | 大家有事都找的人、首選人物 | She's the go-to person for any Excel problem. | 🙋
+bring to the table | 能帶來的貢獻、優勢 | What can you bring to the table that other candidates can't? | 🍽️
+humblebrag | 假謙虛真炫耀 | "My only weakness is working too hard" sounds like a humblebrag. | 😏
+`
+});

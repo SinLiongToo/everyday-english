@@ -685,3 +685,25 @@ Please pass on my thanks to everyone on the panel. | 請代我向所有面試官
 Thank you again for your time and consideration. | 再次感謝您撥空並考慮我的應徵。
 `
 });
+
+// Marketing yourself: show your value with results and examples
+addPhrases("interview", {
+  inter: `
+What sets me apart is that I understand both the engineering and the customer side. | 我的不同之處在於，我同時懂工程和客戶端。
+I'm the go-to person on my team for test program issues. | 團隊裡測試程式有問題都會來找我。
+In my last role, I cut test time by 30 percent and saved about two million NT dollars a year. | 在上一份工作，我把測試時間縮短 30%，每年省下約兩百萬台幣。
+I bring a mix of technical depth and strong communication skills. | 我同時具備技術深度和良好的溝通能力。
+I don't just fix problems; I find out why they happened so they don't come back. | 我不只解決問題，還會找出根本原因，避免再發生。
+My manager often asks me to train new hires. | 主管常請我訓練新進同仁。
+I've been promoted twice in four years. | 我四年內升遷了兩次。
+I learn fast. I picked up Python in three months and automated our daily reports. | 我學得很快，三個月學會 Python，還把每日報表自動化了。
+I already know your tools, so I can hit the ground running. | 我已經熟悉你們的工具，可以馬上上手。
+I take ownership of my work from start to finish. | 我對自己的工作從頭到尾負責到底。
+Customers trust me because I always follow through on my promises. | 客戶信任我，因為我答應的事一定做到。
+I do my best work under pressure, especially during product launches. | 我在壓力下表現最好，尤其是新產品上市期間。
+I'd love to bring the same results to your team. | 我很希望為你們團隊帶來同樣的成果。
+In short, I combine experience, proven results and a strong work ethic. | 總之，我兼具經驗、實際成果和敬業態度。
+Back up every claim with a number or an example. | 每個自我推銷的說法都要用數字或實例佐證。
+Talk about results, not just responsibilities. | 要講成果，而不只是職責。
+`
+});

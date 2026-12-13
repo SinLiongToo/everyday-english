@@ -1144,3 +1144,32 @@ Please pass on my thanks to everyone on the panel. | Merci de transmettre mes re
 Thank you again for your time and consideration. | Merci encore pour votre temps et votre considération.
 `,
 });
+
+// Marketing yourself: show your value with results and examples
+addFrench("interview", {
+  words: `
+unique selling point | atout distinctif | Mon atout distinctif est que je parle aussi bien aux ingénieurs qu'aux clients.
+self-promotion | autopromotion | Un peu d'autopromotion est attendu lors d'un entretien.
+go-to person | personne de référence | C'est la personne de référence pour tout problème Excel.
+bring to the table | apporter | Qu'est-ce que vous pouvez apporter que les autres candidats ne peuvent pas ?
+humblebrag | fausse modestie | « Mon seul défaut est de trop travailler » sonne comme de la fausse modestie.
+`,
+  phrases: `
+What sets me apart is that I understand both the engineering and the customer side. | Ce qui me distingue, c'est que je comprends à la fois l'ingénierie et le côté client.
+I'm the go-to person on my team for test program issues. | Je suis la personne de référence de mon équipe pour les problèmes de programmes de test.
+In my last role, I cut test time by 30 percent and saved about two million NT dollars a year. | Dans mon dernier poste, j'ai réduit le temps de test de 30 % et économisé environ deux millions de NT dollars par an.
+I bring a mix of technical depth and strong communication skills. | J'apporte à la fois une expertise technique et de solides compétences en communication.
+I don't just fix problems; I find out why they happened so they don't come back. | Je ne me contente pas de régler les problèmes ; je cherche leur cause pour qu'ils ne reviennent pas.
+My manager often asks me to train new hires. | Mon manager me demande souvent de former les nouvelles recrues.
+I've been promoted twice in four years. | J'ai été promu deux fois en quatre ans.
+I learn fast. I picked up Python in three months and automated our daily reports. | J'apprends vite : j'ai appris Python en trois mois et automatisé nos rapports quotidiens.
+I already know your tools, so I can hit the ground running. | Je connais déjà vos outils, je peux donc être opérationnel tout de suite.
+I take ownership of my work from start to finish. | Je prends en charge mon travail du début à la fin.
+Customers trust me because I always follow through on my promises. | Les clients me font confiance parce que je tiens toujours mes promesses.
+I do my best work under pressure, especially during product launches. | Je donne le meilleur de moi-même sous pression, surtout lors des lancements de produits.
+I'd love to bring the same results to your team. | J'aimerais apporter les mêmes résultats à votre équipe.
+In short, I combine experience, proven results and a strong work ethic. | En bref, j'allie expérience, résultats concrets et une solide éthique de travail.
+Back up every claim with a number or an example. | Appuyez chaque affirmation par un chiffre ou un exemple.
+Talk about results, not just responsibilities. | Parlez de résultats, pas seulement de responsabilités.
+`,
+});
