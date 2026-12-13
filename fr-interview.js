@@ -1115,3 +1115,32 @@ Do you have any concerns about my fit for the role? | Avez-vous des réserves qu
 Thank you for your time today. I really enjoyed our conversation. | Merci pour votre temps aujourd'hui. J'ai beaucoup apprécié notre échange.
 `,
 });
+
+// Thank-you note after an interview: sample letter (in order) and useful lines
+addFrench("interview", {
+  words: `
+subject line | objet | Gardez un objet court : Merci – entretien ingénieur procédés.
+reiterate | réitérer | Utilisez le dernier paragraphe pour réitérer votre intérêt pour le poste.
+sign-off | formule de politesse | « Cordialement » est une formule de politesse sûre pour un e-mail de remerciement.
+Best regards | Cordialement | Cordialement, Kevin Lin
+enthusiasm | enthousiasme | Montrez de l'enthousiasme, mais restez bref et professionnel.
+`,
+  phrases: `
+Subject: Thank you – Process Engineer interview | Objet : Merci – entretien ingénieur procédés
+Dear Ms. Chen, | Madame Chen,
+Thank you for taking the time to meet with me yesterday about the Process Engineer position. | Merci d'avoir pris le temps de me rencontrer hier au sujet du poste d'ingénieur procédés.
+I enjoyed learning about your team's plans to expand the testing line. | J'ai apprécié découvrir les projets de votre équipe pour agrandir la ligne de test.
+Our conversation about yield improvement made me even more excited about this role. | Notre échange sur l'amélioration du rendement m'a rendu encore plus enthousiaste pour ce poste.
+I believe my five years in semiconductor testing would help your team reach its goals. | Je pense que mes cinq ans dans le test de semi-conducteurs aideraient votre équipe à atteindre ses objectifs.
+Please let me know if there is any other information I can provide. | N'hésitez pas à me faire savoir si je peux vous fournir d'autres informations.
+I look forward to hearing from you about the next steps. | Au plaisir d'avoir de vos nouvelles concernant les prochaines étapes.
+Best regards, Kevin Lin | Cordialement, Kevin Lin
+It was a pleasure to speak with you and the team today. | Ce fut un plaisir d'échanger avec vous et l'équipe aujourd'hui.
+I especially enjoyed hearing about how your team works together. | J'ai particulièrement apprécié d'entendre comment votre équipe collabore.
+After our conversation, I'm even more confident that I'd be a good fit. | Après notre échange, je suis encore plus convaincu d'être un bon profil pour le poste.
+I forgot to mention that I also hold a Six Sigma Green Belt. | J'ai oublié de mentionner que je suis aussi certifié Six Sigma Green Belt.
+I'd be happy to send work samples if they would be helpful. | Je serais ravi d'envoyer des exemples de travaux si cela peut être utile.
+Please pass on my thanks to everyone on the panel. | Merci de transmettre mes remerciements à tous les membres du jury.
+Thank you again for your time and consideration. | Merci encore pour votre temps et votre considération.
+`,
+});

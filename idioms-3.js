@@ -630,3 +630,14 @@ follow-up email | 追蹤信、後續聯絡信 | I sent a short follow-up email a
 thank-you note | 面試感謝信 | Send a thank-you note within 24 hours of the interview. | 💌
 `
 });
+
+// Thank-you note after an interview: sample letter (in order) and useful lines
+addVocab("interview", {
+  inter: `
+subject line | 信件主旨 | Keep the subject line short: Thank you – Process Engineer interview. | ✉️
+reiterate | 再次表達、重申 | Use the last paragraph to reiterate your interest in the role. | 🔁
+sign-off | 信尾結語（如 Best regards） | "Best regards" is a safe sign-off for a thank-you email. | 🖊️
+Best regards | 敬祝 順心（信尾問候） | Best regards, Kevin Lin | 👋
+enthusiasm | 熱忱、熱情 | Show enthusiasm, but keep the note short and professional. | 🔥
+`
+});

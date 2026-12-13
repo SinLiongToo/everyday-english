@@ -663,3 +663,25 @@ Do you have any concerns about my fit for the role? | 您對我是否適合這�
 Thank you for your time today. I really enjoyed our conversation. | 謝謝您今天撥空，我很喜歡我們的談話。
 `
 });
+
+// Thank-you note after an interview: sample letter (in order) and useful lines
+addPhrases("interview", {
+  inter: `
+Subject: Thank you – Process Engineer interview | 主旨：感謝您－製程工程師面試
+Dear Ms. Chen, | 陳小姐您好：
+Thank you for taking the time to meet with me yesterday about the Process Engineer position. | 謝謝您昨天撥空與我面談製程工程師一職。
+I enjoyed learning about your team's plans to expand the testing line. | 很高興了解貴團隊擴充測試產線的計畫。
+Our conversation about yield improvement made me even more excited about this role. | 我們關於良率改善的討論，讓我對這個職位更加期待。
+I believe my five years in semiconductor testing would help your team reach its goals. | 我相信我五年的半導體測試經驗能幫助團隊達成目標。
+Please let me know if there is any other information I can provide. | 如果需要我提供其他資料，請告訴我。
+I look forward to hearing from you about the next steps. | 期待收到您關於後續流程的消息。
+Best regards, Kevin Lin | 敬祝 順心　林凱文 敬上
+It was a pleasure to speak with you and the team today. | 今天很高興能與您和團隊交談。
+I especially enjoyed hearing about how your team works together. | 我特別喜歡聽您分享團隊合作的方式。
+After our conversation, I'm even more confident that I'd be a good fit. | 談過之後，我更有信心自己適合這個職位。
+I forgot to mention that I also hold a Six Sigma Green Belt. | 我忘了提到，我也有六標準差綠帶證照。
+I'd be happy to send work samples if they would be helpful. | 如果有幫助，我很樂意寄上作品範例。
+Please pass on my thanks to everyone on the panel. | 請代我向所有面試官致謝。
+Thank you again for your time and consideration. | 再次感謝您撥空並考慮我的應徵。
+`
+});
