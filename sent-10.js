@@ -571,3 +571,19 @@ Is there anything about this role that worries you? | 這個職位有讓你擔�
 Stay calm; a tough question often tests composure, not knowledge. | 保持冷靜，難題往往考的是沉著，而不是知識。
 `
 });
+
+// Interview: talking about monetization, revenue and results
+addPhrases("interview", {
+  inter: `
+How would you monetize this product? | 你會怎麼讓這個產品賺錢？
+I'd start with a freemium model and add a paid tier later. | 我會先用免費增值模式，之後再加付費方案。
+In my last role, I helped launch a new revenue stream. | 在上一份工作中，我協助開發了一個新的收入來源。
+Our ad revenue grew by forty percent in one year. | 我們的廣告收入一年成長了百分之四十。
+I improved the conversion rate by testing different landing pages. | 我透過測試不同的到達頁面提升了轉換率。
+Can you give me a number? How much revenue did that bring in? | 可以給我一個數字嗎？那帶來了多少營收？
+What metrics did you use to measure success? | 你用哪些指標來衡量成果？
+We balanced growth and user experience, so we didn't add too many ads. | 我們在成長和使用者體驗之間取得平衡，所以沒有放太多廣告。
+I'd look at what users already pay for before choosing a pricing model. | 決定定價模式之前，我會先看使用者已經願意付錢買什麼。
+How does this company make money? | 這家公司是怎麼賺錢的？
+`
+});

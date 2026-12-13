@@ -536,3 +536,14 @@ revenue stream | 收入來源 | Online courses became her second revenue stream.
 ad revenue | 廣告收入 | Most free websites live on ad revenue. | 📺
 `
 });
+
+// Interview: talking about monetization, revenue and results
+addVocab("interview", {
+  inter: `
+business model | 商業模式；營利模式 | Can you walk me through our business model? | 🏗️
+conversion rate | 轉換率 | I raised the conversion rate from 2% to 3.5%. | 🔄
+freemium | 免費增值模式（基本免費、進階付費） | A freemium app makes money from a small group of paying users. | 🆓
+results-driven | 以成果為導向的 | I'm a results-driven marketer who loves data. | 🎯
+user acquisition | 獲取新用戶；拉新 | I managed a user acquisition budget of two million dollars. | 🧲
+`
+});

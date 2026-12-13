@@ -949,3 +949,26 @@ Is there anything about this role that worries you? | Y a-t-il quelque chose dan
 Stay calm; a tough question often tests composure, not knowledge. | Restez calme ; une question difficile teste souvent le sang-froid, pas les connaissances.
 `,
 });
+
+// Interview: talking about monetization, revenue and results
+addFrench("interview", {
+  words: `
+business model | le modèle économique | Pouvez-vous m'expliquer notre modèle économique ?
+conversion rate | le taux de conversion | J'ai fait passer le taux de conversion de 2 % à 3,5 %.
+freemium | le freemium | Une application freemium gagne de l'argent grâce à un petit groupe d'utilisateurs payants.
+results-driven | axé sur les résultats | Je suis un marketeur axé sur les résultats qui adore les données.
+user acquisition | l'acquisition d'utilisateurs | J'ai géré un budget d'acquisition d'utilisateurs de deux millions de dollars.
+`,
+  phrases: `
+How would you monetize this product? | Comment monétiseriez-vous ce produit ?
+I'd start with a freemium model and add a paid tier later. | Je commencerais par un modèle freemium, puis j'ajouterais une offre payante.
+In my last role, I helped launch a new revenue stream. | Dans mon dernier poste, j'ai aidé à lancer une nouvelle source de revenus.
+Our ad revenue grew by forty percent in one year. | Nos revenus publicitaires ont augmenté de quarante pour cent en un an.
+I improved the conversion rate by testing different landing pages. | J'ai amélioré le taux de conversion en testant différentes pages d'atterrissage.
+Can you give me a number? How much revenue did that bring in? | Pouvez-vous me donner un chiffre ? Combien de revenus cela a-t-il rapporté ?
+What metrics did you use to measure success? | Quels indicateurs avez-vous utilisés pour mesurer le succès ?
+We balanced growth and user experience, so we didn't add too many ads. | Nous avons équilibré croissance et expérience utilisateur, donc nous n'avons pas ajouté trop de publicités.
+I'd look at what users already pay for before choosing a pricing model. | J'examinerais ce que les utilisateurs paient déjà avant de choisir un modèle de prix.
+How does this company make money? | Comment cette entreprise gagne-t-elle de l'argent ?
+`,
+});
