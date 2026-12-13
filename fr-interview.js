@@ -1095,3 +1095,23 @@ My range is 65,000 to 70,000 a month, depending on the full package. | Ma fourch
 I'd like to learn more about the role before we talk numbers. | J'aimerais en savoir plus sur le poste avant de parler chiffres.
 `,
 });
+
+// Ending the interview: asking about next steps
+addFrench("interview", {
+  words: `
+next steps | prochaines étapes | Pourriez-vous m'expliquer les prochaines étapes ?
+hiring timeline | calendrier de recrutement | À quoi ressemble le calendrier de recrutement ?
+follow-up email | e-mail de relance | J'ai envoyé un court e-mail de relance une semaine plus tard.
+thank-you note | mot de remerciement | Envoyez un mot de remerciement dans les 24 heures après l'entretien.
+`,
+  phrases: `
+Is there anything else I can provide to help with your decision? | Y a-t-il autre chose que je puisse fournir pour vous aider à décider ?
+How many more rounds are there? | Combien de tours reste-t-il ?
+Who would I be meeting in the next round? | Qui rencontrerais-je au prochain tour ?
+When do you hope to make a final decision? | Quand espérez-vous prendre une décision finale ?
+Is it all right if I follow up if I haven't heard back by then? | Puis-je vous relancer si je n'ai pas de nouvelles d'ici là ?
+Who should I contact if I have any questions? | Qui dois-je contacter si j'ai des questions ?
+Do you have any concerns about my fit for the role? | Avez-vous des réserves quant à mon adéquation avec le poste ?
+Thank you for your time today. I really enjoyed our conversation. | Merci pour votre temps aujourd'hui. J'ai beaucoup apprécié notre échange.
+`,
+});

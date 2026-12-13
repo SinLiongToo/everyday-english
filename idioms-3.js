@@ -620,3 +620,13 @@ title bump | 職稱升級（薪水未必大漲） | I got a title bump to senior
 level up | 升級、往上一階 | To level up to grade 9, you need to lead a full project. | ⬆️
 `
 });
+
+// Ending the interview: asking about next steps
+addVocab("interview", {
+  inter: `
+next steps | 後續流程、下一步 | Could you tell me about the next steps? | 👣
+hiring timeline | 招募時程 | What does the hiring timeline look like? | 🗓️
+follow-up email | 追蹤信、後續聯絡信 | I sent a short follow-up email a week later. | 📧
+thank-you note | 面試感謝信 | Send a thank-you note within 24 hours of the interview. | 💌
+`
+});

@@ -649,3 +649,17 @@ My range is 65,000 to 70,000 a month, depending on the full package. | 我的期
 I'd like to learn more about the role before we talk numbers. | 在談數字前，我想多了解這個職位。
 `
 });
+
+// Ending the interview: asking about next steps
+addPhrases("interview", {
+  inter: `
+Is there anything else I can provide to help with your decision? | 還有什麼資料我可以提供，幫助你們做決定嗎？
+How many more rounds are there? | 後面還有幾輪面試？
+Who would I be meeting in the next round? | 下一輪我會跟誰面談？
+When do you hope to make a final decision? | 你們預計什麼時候做最後決定？
+Is it all right if I follow up if I haven't heard back by then? | 如果到時還沒收到消息，我可以主動追蹤嗎？
+Who should I contact if I have any questions? | 如果有問題，我應該聯絡誰？
+Do you have any concerns about my fit for the role? | 您對我是否適合這個職位有任何疑慮嗎？
+Thank you for your time today. I really enjoyed our conversation. | 謝謝您今天撥空，我很喜歡我們的談話。
+`
+});

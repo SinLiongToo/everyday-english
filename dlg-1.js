@@ -333,3 +333,26 @@ B | And is there a separate track for individual contributors? | 不帶人的專
 A | Yes. You can grow to principal engineer without managing people. | 有。你可以不帶人，一路升到首席工程師。
 B | That's exactly what I wanted to hear. I look forward to the updated offer. | 這正是我想聽到的。期待更新後的錄取條件。
 `);
+
+addDialog("interview", "inter", { zh: "面試結束時詢問後續流程", en: "Asking About Next Steps at the End of an Interview" }, `
+A | That's all the questions I have. Do you have any questions for us? | 我的問題就到這裡。你有什麼問題想問我們嗎？
+B | Yes, thank you. Could you tell me about the next steps in the process? | 有的，謝謝。可以說明一下接下來的流程嗎？
+A | Sure. We're interviewing a few more candidates this week. | 當然。我們這週還會再面試幾位應徵者。
+B | I see. How many more rounds are there? | 了解。後面還有幾輪面試？
+A | Just one more. The final round is with the department head and someone from HR. | 只剩一輪。最後一輪是跟部門主管和人資面談。
+B | Will that be in person or online? | 那會是現場還是線上？
+A | In person, at our Hsinchu office. It usually takes about an hour. | 現場，在我們新竹辦公室，通常大約一小時。
+B | Great. Is there anything I should prepare for it? | 好的。有什麼需要事先準備的嗎？
+A | You may be asked to present a project you've worked on, about ten minutes. | 可能會請你簡報一個你做過的專案，大約十分鐘。
+B | Got it. What does the hiring timeline look like? | 了解。整體招募時程大概是怎樣？
+A | We hope to make a final decision by the end of the month. | 我們希望在月底前做最後決定。
+B | And when can I expect to hear back about this round? | 那這一輪的結果，我大概什麼時候會收到回覆？
+A | Within a week. Either way, we'll let you know by email. | 一週內。不論結果如何，我們都會寄信通知你。
+B | Is it all right if I follow up if I haven't heard back by then? | 如果到時還沒收到消息，我可以主動追蹤嗎？
+A | Of course. You can email me directly. | 當然，可以直接寄信給我。
+B | Before I go, do you have any concerns about my fit for the role? | 離開前想請問，您對我是否適合這個職位有任何疑慮嗎？
+A | Honestly, you haven't managed a team yet, but your project experience is strong. | 老實說，你還沒帶過團隊，但專案經驗很扎實。
+B | Thank you for telling me. I've led cross-team projects, and I'd be happy to talk more about that in the final round. | 謝謝您告訴我。我帶過跨團隊專案，很樂意在最後一輪多談這部分。
+A | That would be good. Thanks for coming in today. | 那很好。謝謝你今天過來。
+B | Thank you for your time today. I really enjoyed our conversation. | 謝謝您今天撥空，我很喜歡我們的談話。
+`);
