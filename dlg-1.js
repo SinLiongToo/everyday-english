@@ -356,3 +356,27 @@ B | Thank you for telling me. I've led cross-team projects, and I'd be happy to 
 A | That would be good. Thanks for coming in today. | 那很好。謝謝你今天過來。
 B | Thank you for your time today. I really enjoyed our conversation. | 謝謝您今天撥空，我很喜歡我們的談話。
 `);
+
+addDialog("overseas", "inter", { zh: "向人資詢問簽證、居留與報稅協助", en: "Asking HR About Visa, Residence and Tax Support" }, `
+A | Hi Kevin, congratulations again on the offer. Do you have any questions before you move to Germany? | 嗨凱文，再次恭喜你錄取。搬去德國前有什麼問題嗎？
+B | Yes, quite a few. First, does the company provide visa sponsorship? | 有，還不少。首先，公司有提供簽證擔保嗎？
+A | Yes. We'll sponsor your work visa and handle the work permit application. | 有。我們會擔保你的工作簽證，並辦理工作許可申請。
+B | Great. What documents do I need for the work visa application? | 太好了。申請工作簽證需要哪些文件？
+A | Your passport, degree certificate, a police clearance certificate, and the signed contract. | 護照、學位證書、良民證和簽好的合約。
+B | Do the degree certificate and police record need to be translated? | 學位證書和良民證需要翻譯嗎？
+A | Yes, and certified as well. Our immigration lawyer will tell you exactly what's needed. | 需要，而且要認證。我們的移民律師會告訴你確切需要什麼。
+B | How long does the whole process usually take? | 整個流程通常要多久？
+A | About six to eight weeks, so please send the documents as soon as you can. | 大約六到八週，所以請盡快把文件寄來。
+B | After I arrive, do I need to apply for a residence permit? | 到了之後，我需要申請居留證嗎？
+A | Yes, within 30 days. Our relocation team will book the appointment and go with you. | 要，30 天內。我們的搬遷團隊會幫你預約並陪你去。
+B | That's a big help. Can my wife come with me on a dependent visa? | 幫了大忙。我太太可以用依親簽證一起來嗎？
+A | Yes, and she'll be allowed to work as well. | 可以，而且她也可以工作。
+B | Now, about taxes. Which country will I pay income tax in? | 再來是稅的問題。我要在哪個國家繳所得稅？
+A | Since you'll live here more than 183 days, you'll be a tax resident here. | 你會在這裡住超過 183 天，所以會是這裡的稅務居民。
+B | Do I still need to file a tax return in Taiwan? | 我還需要在台灣報稅嗎？
+A | Possibly, for your first year. That's why we provide a tax advisor for both countries. | 第一年可能要。所以我們提供兩國的稅務顧問。
+B | That's reassuring. Is there any relocation assistance for the move itself? | 那讓我安心多了。搬家本身有搬遷協助嗎？
+A | You'll get a relocation allowance, a moving company, and one month in a serviced apartment. | 你會有搬遷津貼、搬家公司，以及一個月的服務式公寓。
+B | Thank you. Could you send me all of this in writing? | 謝謝。這些可以用書面寄給我嗎？
+A | Of course. I'll email you the relocation guide today. | 當然，我今天就把搬遷指南寄給你。
+`);

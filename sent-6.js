@@ -823,3 +823,30 @@ The video was demonetized because of copyrighted music. | 這支影片因為用�
 Ads are only one way to monetize a blog. | 廣告只是部落格變現的其中一種方式。
 `
 });
+
+// Work visa, residence permit, taxes abroad and company support
+addPhrases("overseas", {
+  inter: `
+What documents do I need for the work visa application? | 申請工作簽證需要哪些文件？
+Will the company handle my work permit application? | 公司會幫我辦工作許可申請嗎？
+Do I need to get the visa before I arrive? | 我需要在入境前先拿到簽證嗎？
+I need my degree certificate and a police clearance certificate. | 我需要學位證書和良民證。
+Can my spouse come with me on a dependent visa? | 我的配偶可以用依親簽證一起來嗎？
+Is my work permit tied to this employer? | 我的工作許可是綁定這家雇主嗎？
+I have to apply for a residence permit within 30 days of arrival. | 我必須在入境 30 天內申請居留證。
+I'm going to the immigration office to pick up my ARC. | 我要去移民署領居留證。
+My residence permit has to be renewed every year. | 我的居留證每年都要延期。
+Can I leave and re-enter the country with my residence permit? | 持居留證可以出入境嗎？
+Which country will I pay income tax in? | 我要在哪個國家繳所得稅？
+Will I be a tax resident here if I stay more than 183 days? | 如果我待超過 183 天，在這裡會算稅務居民嗎？
+Do I still need to file a tax return in Taiwan? | 我還需要在台灣報稅嗎？
+Can I claim a foreign tax credit for the tax I paid abroad? | 我在國外繳的稅可以申請扣抵嗎？
+Keep your pay slips and tax certificates from both countries. | 兩國的薪資單和扣繳憑單都要保留。
+Does the company provide visa sponsorship? | 公司有提供簽證擔保嗎？
+Is there any relocation assistance? | 有提供搬遷協助嗎？
+Does the company cover the visa and work permit fees? | 公司會負擔簽證和工作許可的費用嗎？
+Will the company provide a tax advisor to help with my tax return? | 公司會提供稅務顧問協助我報稅嗎？
+Is there a tax equalization policy for overseas staff? | 外派人員有稅務平衡政策嗎？
+Does the package include housing and flights home? | 整體條件有包含住宿和返鄉機票嗎？
+`
+});

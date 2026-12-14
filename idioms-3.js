@@ -652,3 +652,22 @@ bring to the table | 能帶來的貢獻、優勢 | What can you bring to the tab
 humblebrag | 假謙虛真炫耀 | "My only weakness is working too hard" sounds like a humblebrag. | 😏
 `
 });
+
+// Work visa, residence permit, taxes abroad and company support
+addVocab("overseas", {
+  inter: `
+work visa | 工作簽證 | It took six weeks to get my work visa. | 🛂
+work permit | 工作許可 | You can't start working until your work permit is approved. | 📄
+visa application | 簽證申請 | The company's HR team helped with my visa application. | 📝
+employer-sponsored | 雇主擔保的 | This is an employer-sponsored visa, so it's tied to the job. | 🏢
+relocation assistance | 搬遷協助（找房、搬家、手續等） | The relocation assistance included a moving company and two weeks in a hotel. | 🚚
+relocation allowance | 搬遷津貼（一次性補助金） | I got a relocation allowance of 100,000 NT dollars. | 💵
+tax resident | 稅務居民、稅務居住者 | If you stay 183 days in a year, you usually become a tax resident. | 🏠
+183-day rule | 183 天規則（判定稅務居民） | Under the 183-day rule, my first year was taxed differently. | 📆
+worldwide income | 全球所得 | Some countries tax residents on their worldwide income. | 🌍
+foreign tax credit | 國外稅額扣抵 | A foreign tax credit stops you from paying tax twice on the same income. | ➖
+tax equalization | 稅務平衡（公司補貼外派稅負差額） | With tax equalization, I pay the same tax as if I'd stayed home. | ⚖️
+tax clearance | 完稅證明、離境前結清稅款 | You may need a tax clearance before you leave the country for good. | ✅
+immigration lawyer | 移民律師 | The company paid for an immigration lawyer to handle my case. | ⚖️
+`
+});

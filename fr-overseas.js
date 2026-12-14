@@ -660,3 +660,45 @@ Employers must not confiscate workers' passports. | Les employeurs ne doivent pa
 Ethical recruitment means workers pay no fees to get a job. | Le recrutement éthique signifie que les travailleurs ne paient aucun frais pour obtenir un emploi.
 `,
 });
+
+// Work visa, residence permit, taxes abroad and company support
+addFrench("overseas", {
+  words: `
+work visa | visa de travail | Il m'a fallu six semaines pour obtenir mon visa de travail.
+work permit | permis de travail | Vous ne pouvez pas commencer avant l'approbation de votre permis de travail.
+visa application | demande de visa | Les RH de l'entreprise m'ont aidé pour ma demande de visa.
+employer-sponsored | parrainé par l'employeur | C'est un visa parrainé par l'employeur, il est donc lié au poste.
+relocation assistance | aide à la relocalisation | L'aide à la relocalisation comprenait un déménageur et deux semaines à l'hôtel.
+relocation allowance | indemnité de relocalisation | J'ai reçu une indemnité de relocalisation de 100 000 NT dollars.
+tax resident | résident fiscal | Si vous restez 183 jours par an, vous devenez généralement résident fiscal.
+183-day rule | règle des 183 jours | Selon la règle des 183 jours, ma première année a été imposée différemment.
+worldwide income | revenu mondial | Certains pays imposent les résidents sur leur revenu mondial.
+foreign tax credit | crédit d'impôt étranger | Un crédit d'impôt étranger évite de payer deux fois l'impôt sur le même revenu.
+tax equalization | égalisation fiscale | Avec l'égalisation fiscale, je paie le même impôt que si j'étais resté chez moi.
+tax clearance | quitus fiscal | Vous aurez peut-être besoin d'un quitus fiscal avant de quitter définitivement le pays.
+immigration lawyer | avocat en immigration | L'entreprise a payé un avocat en immigration pour gérer mon dossier.
+`,
+  phrases: `
+What documents do I need for the work visa application? | Quels documents faut-il pour la demande de visa de travail ?
+Will the company handle my work permit application? | L'entreprise s'occupera-t-elle de ma demande de permis de travail ?
+Do I need to get the visa before I arrive? | Dois-je obtenir le visa avant mon arrivée ?
+I need my degree certificate and a police clearance certificate. | J'ai besoin de mon diplôme et d'un extrait de casier judiciaire.
+Can my spouse come with me on a dependent visa? | Mon conjoint peut-il venir avec moi avec un visa de personne à charge ?
+Is my work permit tied to this employer? | Mon permis de travail est-il lié à cet employeur ?
+I have to apply for a residence permit within 30 days of arrival. | Je dois demander un titre de séjour dans les 30 jours suivant mon arrivée.
+I'm going to the immigration office to pick up my ARC. | Je vais au bureau de l'immigration récupérer mon titre de séjour.
+My residence permit has to be renewed every year. | Mon titre de séjour doit être renouvelé chaque année.
+Can I leave and re-enter the country with my residence permit? | Puis-je quitter le pays et y revenir avec mon titre de séjour ?
+Which country will I pay income tax in? | Dans quel pays paierai-je l'impôt sur le revenu ?
+Will I be a tax resident here if I stay more than 183 days? | Serai-je résident fiscal ici si je reste plus de 183 jours ?
+Do I still need to file a tax return in Taiwan? | Dois-je encore faire une déclaration d'impôts à Taïwan ?
+Can I claim a foreign tax credit for the tax I paid abroad? | Puis-je demander un crédit d'impôt pour l'impôt payé à l'étranger ?
+Keep your pay slips and tax certificates from both countries. | Conservez vos fiches de paie et attestations fiscales des deux pays.
+Does the company provide visa sponsorship? | L'entreprise offre-t-elle un parrainage de visa ?
+Is there any relocation assistance? | Y a-t-il une aide à la relocalisation ?
+Does the company cover the visa and work permit fees? | L'entreprise prend-elle en charge les frais de visa et de permis de travail ?
+Will the company provide a tax advisor to help with my tax return? | L'entreprise fournira-t-elle un conseiller fiscal pour ma déclaration ?
+Is there a tax equalization policy for overseas staff? | Existe-t-il une politique d'égalisation fiscale pour le personnel expatrié ?
+Does the package include housing and flights home? | Le package comprend-il le logement et les billets de retour ?
+`,
+});
