@@ -850,3 +850,29 @@ Is there a tax equalization policy for overseas staff? | 外派人員有稅務�
 Does the package include housing and flights home? | 整體條件有包含住宿和返鄉機票嗎？
 `
 });
+
+// Assignment to the US: visas (L-1, H-1B, E-2) and US taxes
+addPhrases("overseas", {
+  adv: `
+My company is sending me to the US office for two years. | 公司要外派我到美國辦公室兩年。
+Which visa will I be on, an L-1 or an H-1B? | 我會用哪一種簽證，L-1 還是 H-1B？
+To qualify for an L-1, you need at least one year with the company outside the US. | 要符合 L-1 資格，你必須在美國以外的公司任職至少一年。
+The H-1B lottery is in March, and the job can't start until October. | H-1B 抽籤在三月，工作最快十月才能開始。
+I need to book a visa interview at AIT. | 我需要預約 AIT 的簽證面談。
+Can my family get L-2 visas to come with me? | 我的家人可以拿 L-2 簽證跟我一起去嗎？
+Will the company pay the visa and legal fees? | 公司會付簽證和律師費嗎？
+After I land, I have to apply for a Social Security number. | 落地後，我得申請社會安全號碼。
+Make sure the dates on your I-94 match your visa. | 確認你 I-94 上的日期和簽證相符。
+Will I be a US tax resident in my first year? | 我第一年會算美國稅務居民嗎？
+Residents for tax purposes are taxed on their worldwide income. | 美國稅務居民的全球所得都要課稅。
+US tax returns are due on April 15. | 美國報稅截止日是 4 月 15 日。
+I have to file both a federal and a state tax return. | 我要同時申報聯邦稅和州稅。
+Do I still have to pay Social Security tax on an L-1? | 持 L-1 還是要繳社會安全稅嗎？
+Do I need to report my bank accounts in Taiwan? | 我需要申報在台灣的銀行帳戶嗎？
+Will I still be a Taiwan tax resident while I'm in the US? | 我在美國期間還算台灣的稅務居民嗎？
+In Taiwan, overseas income over one million NT dollars counts toward the basic income tax. | 在台灣，海外所得超過一百萬台幣要計入基本所得額。
+Will the company pay for a tax firm to prepare my US returns? | 公司會付錢請稅務事務所幫我準備美國的報稅嗎？
+Is the housing allowance taxable in the US? | 住房津貼在美國要課稅嗎？
+Will my US salary be grossed up to cover the extra tax? | 公司會把美國薪資加碼來補貼多出來的稅嗎？
+`
+});

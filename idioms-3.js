@@ -671,3 +671,23 @@ tax clearance | 完稅證明、離境前結清稅款 | You may need a tax cleara
 immigration lawyer | 移民律師 | The company paid for an immigration lawyer to handle my case. | ⚖️
 `
 });
+
+// Assignment to the US: visas (L-1, H-1B, E-2) and US taxes
+addVocab("overseas", {
+  adv: `
+L-1 visa | L-1 跨國公司內部調派簽證 | My company is transferring me to its US office on an L-1 visa. | 🔀
+H-1B | H-1B 專業工作簽證（需抽籤） | The H-1B has an annual lottery, so there's no guarantee. | 🎰
+E-2 visa | E-2 條約投資者簽證 | As a key employee of a Taiwanese company, he got an E-2 visa. | 🤝
+AIT | 美國在台協會（在台灣辦美簽的地方） | My visa interview is at AIT in Taipei next Tuesday. | 🇺🇸
+I-94 | I-94 入境紀錄（記載身分和可停留期限） | Check your I-94 online to see how long you can stay. | 🗂️
+SSN | 美國社會安全號碼（工作、報稅必備） | You'll need an SSN before you can get paid. | 🔢
+ITIN | 個人納稅識別號（沒有 SSN 的人報稅用） | My wife can't work here, so she applied for an ITIN for our joint tax return. | 🪪
+substantial presence test | 實質居留測試（判定美國稅務居民） | If you pass the substantial presence test, the IRS treats you as a resident. | 📊
+1040-NR | 1040-NR 非居民報稅表 | As a nonresident, he files Form 1040-NR instead of the regular 1040. | 📑
+dual-status | 雙重身分（同一年部分非居民、部分居民） | In the year you arrive, you may have to file a dual-status return. | 🔄
+state income tax | 州所得稅 | Texas has no state income tax, but California does. | 🗺️
+FICA | 美國社安與聯邦醫療保險稅 | FICA covers Social Security and Medicare. | 🏥
+W-4 | W-4 預扣稅申報表（到職時填） | Fill out a W-4 on your first day so the right amount of tax is withheld. | 🖋️
+FBAR | 海外金融帳戶申報 | If your foreign accounts total more than 10,000 dollars, you must file an FBAR. | 🏦
+`
+});

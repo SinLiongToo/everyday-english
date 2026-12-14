@@ -702,3 +702,45 @@ Is there a tax equalization policy for overseas staff? | Existe-t-il une politiq
 Does the package include housing and flights home? | Le package comprend-il le logement et les billets de retour ?
 `,
 });
+
+// Assignment to the US: visas (L-1, H-1B, E-2) and US taxes
+addFrench("overseas", {
+  words: `
+L-1 visa | visa L-1 | Mon entreprise me mute dans son bureau américain avec un visa L-1.
+H-1B | visa H-1B | Le visa H-1B fait l'objet d'un tirage au sort annuel, rien n'est garanti.
+E-2 visa | visa E-2 | En tant qu'employé clé d'une entreprise taïwanaise, il a obtenu un visa E-2.
+AIT | AIT | Mon entretien de visa a lieu à l'AIT à Taipei mardi prochain.
+I-94 | formulaire I-94 | Consultez votre I-94 en ligne pour savoir combien de temps vous pouvez rester.
+SSN | numéro de sécurité sociale | Il vous faudra un numéro de sécurité sociale (SSN) avant d'être payé.
+ITIN | numéro ITIN | Ma femme ne peut pas travailler ici, elle a donc demandé un ITIN pour notre déclaration commune.
+substantial presence test | test de présence substantielle | Si vous remplissez le test de présence substantielle, l'IRS vous considère comme résident.
+1040-NR | formulaire 1040-NR | En tant que non-résident, il remplit le formulaire 1040-NR au lieu du 1040 habituel.
+dual-status | double statut | L'année de votre arrivée, vous devrez peut-être faire une déclaration à double statut.
+state income tax | impôt sur le revenu de l'État | Le Texas n'a pas d'impôt sur le revenu de l'État, mais la Californie en a un.
+FICA | cotisations FICA | Les cotisations FICA financent la Sécurité sociale et Medicare.
+W-4 | formulaire W-4 | Remplissez un W-4 le premier jour pour que le bon montant d'impôt soit retenu.
+FBAR | déclaration FBAR | Si vos comptes étrangers dépassent 10 000 dollars au total, vous devez déposer un FBAR.
+`,
+  phrases: `
+My company is sending me to the US office for two years. | Mon entreprise m'envoie au bureau américain pour deux ans.
+Which visa will I be on, an L-1 or an H-1B? | Quel visa aurai-je, un L-1 ou un H-1B ?
+To qualify for an L-1, you need at least one year with the company outside the US. | Pour obtenir un L-1, il faut au moins un an dans l'entreprise hors des États-Unis.
+The H-1B lottery is in March, and the job can't start until October. | Le tirage du H-1B a lieu en mars, et le poste ne peut commencer qu'en octobre.
+I need to book a visa interview at AIT. | Je dois prendre rendez-vous pour un entretien de visa à l'AIT.
+Can my family get L-2 visas to come with me? | Ma famille peut-elle obtenir des visas L-2 pour m'accompagner ?
+Will the company pay the visa and legal fees? | L'entreprise paiera-t-elle les frais de visa et d'avocat ?
+After I land, I have to apply for a Social Security number. | Après mon arrivée, je dois demander un numéro de sécurité sociale.
+Make sure the dates on your I-94 match your visa. | Vérifiez que les dates de votre I-94 correspondent à votre visa.
+Will I be a US tax resident in my first year? | Serai-je résident fiscal américain dès ma première année ?
+Residents for tax purposes are taxed on their worldwide income. | Les résidents fiscaux sont imposés sur leurs revenus mondiaux.
+US tax returns are due on April 15. | Les déclarations d'impôts américaines doivent être déposées avant le 15 avril.
+I have to file both a federal and a state tax return. | Je dois déposer une déclaration fédérale et une déclaration d'État.
+Do I still have to pay Social Security tax on an L-1? | Dois-je quand même payer la cotisation de sécurité sociale avec un L-1 ?
+Do I need to report my bank accounts in Taiwan? | Dois-je déclarer mes comptes bancaires à Taïwan ?
+Will I still be a Taiwan tax resident while I'm in the US? | Serai-je toujours résident fiscal taïwanais pendant mon séjour aux États-Unis ?
+In Taiwan, overseas income over one million NT dollars counts toward the basic income tax. | À Taïwan, les revenus étrangers de plus d'un million de NT dollars entrent dans le calcul de l'impôt minimum.
+Will the company pay for a tax firm to prepare my US returns? | L'entreprise paiera-t-elle un cabinet fiscal pour préparer mes déclarations américaines ?
+Is the housing allowance taxable in the US? | L'indemnité de logement est-elle imposable aux États-Unis ?
+Will my US salary be grossed up to cover the extra tax? | Mon salaire américain sera-t-il majoré pour couvrir l'impôt supplémentaire ?
+`,
+});
