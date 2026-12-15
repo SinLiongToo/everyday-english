@@ -1096,3 +1096,18 @@ I was so nervous that my mind went blank on stage. | 我太緊張了，上台時
 Sorry, I totally blanked on your name. | 抱歉，我一時想不起你的名字。
 `
 });
+
+// 12 everyday idioms (I'm cooked, kill two birds with one stone, let sleeping dogs lie...)
+addPhrases("friends", {
+  inter: `
+If my boss sees this mistake, I'm cooked. | 要是老闆看到這個錯誤，我就完蛋了。
+You need to pull yourself together before the meeting. | 開會之前，你得先讓自己冷靜下來。
+She got cold feet just before the wedding. | 她在婚禮前突然緊張得想打退堂鼓。
+You should sign up now, or you might miss the boat. | 你最好現在就報名，不然可能會錯過機會。
+My brother cooks dinner once in a blue moon. | 我弟弟難得才會下廚一次。
+Someone spilled the beans about our surprise party. | 有人把我們準備驚喜派對的事說漏嘴了。
+I'm feeling a little under the weather, so I'll stay home today. | 我今天有點不舒服，所以打算待在家。
+We haven't decided where to eat. Let's play it by ear. | 我們還沒決定去哪吃，到時候再看情況吧。
+That restaurant's name rings a bell. Have we been there before? | 那家餐廳的名字聽起來有點耳熟，我們以前去過嗎？
+`
+});

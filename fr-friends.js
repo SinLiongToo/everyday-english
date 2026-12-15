@@ -1311,3 +1311,23 @@ I was so nervous that my mind went blank on stage. | J'étais si nerveux que j'a
 Sorry, I totally blanked on your name. | Désolé, ton nom m'échappe complètement.
 `,
 });
+
+// 12 everyday idioms (I'm cooked, kill two birds with one stone, let sleeping dogs lie...)
+addFrench("friends", {
+  words: `
+cooked | cuit / foutu | J'ai à peine dormi cette nuit. Je suis complètement cuit aujourd'hui.
+kill two birds with one stone | faire d'une pierre deux coups | Je peux faire du sport en promenant mon chien : je fais d'une pierre deux coups.
+let sleeping dogs lie | ne pas réveiller le chat qui dort | Ils ont enfin arrêté de se disputer. Ne réveille pas le chat qui dort.
+`,
+  phrases: `
+If my boss sees this mistake, I'm cooked. | Si mon patron voit cette erreur, je suis foutu.
+You need to pull yourself together before the meeting. | Tu dois te ressaisir avant la réunion.
+She got cold feet just before the wedding. | Elle a eu la frousse juste avant le mariage.
+You should sign up now, or you might miss the boat. | Tu devrais t'inscrire maintenant, sinon tu risques de rater le coche.
+My brother cooks dinner once in a blue moon. | Mon frère cuisine le dîner tous les trente-six du mois.
+Someone spilled the beans about our surprise party. | Quelqu'un a vendu la mèche pour notre fête surprise.
+I'm feeling a little under the weather, so I'll stay home today. | Je ne me sens pas très bien, alors je reste à la maison aujourd'hui.
+We haven't decided where to eat. Let's play it by ear. | On n'a pas décidé où manger. On verra sur le moment.
+That restaurant's name rings a bell. Have we been there before? | Le nom de ce restaurant me dit quelque chose. On y est déjà allés ?
+`,
+});

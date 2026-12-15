@@ -649,3 +649,12 @@ blank out | （腦袋）突然一片空白；忘光 | I always blank out when so
 mind went blank | 腦袋一片空白 | My mind went blank when the teacher called on me. | 😶
 `
 });
+
+// 12 everyday idioms (I'm cooked, kill two birds with one stone, let sleeping dogs lie...)
+addVocab("friends", {
+  inter: `
+cooked | （俚語）累壞了；完蛋了 | I barely slept last night. I'm totally cooked today. | 🍳
+kill two birds with one stone | 一舉兩得 | I walk my dog and exercise at the same time, so I kill two birds with one stone. | 🐦
+let sleeping dogs lie | 別再惹事、別翻舊帳 | They finally stopped arguing. Just let sleeping dogs lie. | 🐕
+`
+});
