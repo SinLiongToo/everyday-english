@@ -380,3 +380,51 @@ A | You'll get a relocation allowance, a moving company, and one month in a serv
 B | Thank you. Could you send me all of this in writing? | 謝謝。這些可以用書面寄給我嗎？
 A | Of course. I'll email you the relocation guide today. | 當然，我今天就把搬遷指南寄給你。
 `);
+
+addDialog("overseas", "adv", { zh: "外派美國：與人資談簽證與報稅", en: "A US Assignment: Talking Visas and Taxes with HR" }, `
+A | Hi Amy, thanks for meeting me. I've accepted the two-year assignment to our Austin office. | 嗨艾咪，謝謝你跟我見面。我已經接受去奧斯汀辦公室外派兩年。
+B | Congratulations, Kevin! Let's go through the visa and tax side so there are no surprises. | 恭喜你，凱文！我們把簽證和稅務的部分過一遍，免得有意外。
+A | First, which visa will I be on, an L-1 or an H-1B? | 首先，我會用哪一種簽證，L-1 還是 H-1B？
+B | An L-1. You've been with us for more than a year, so you qualify, and there's no lottery. | L-1。你在公司超過一年，符合資格，而且不用抽籤。
+A | That's a relief. What do I need to do on my side? | 那就放心了。我這邊需要做什麼？
+B | Our immigration lawyer will file the petition. Once it's approved, you book a visa interview at AIT. | 我們的移民律師會遞送申請，核准後你再去 AIT 預約簽證面談。
+A | Will the company pay the visa and legal fees? | 公司會付簽證和律師費嗎？
+B | Yes, all of them. Your wife and son can apply for L-2 visas at the same time. | 會，全部都付。你太太和兒子可以同時申請 L-2 簽證。
+A | Can my wife work in the US on an L-2? | 我太太持 L-2 可以在美國工作嗎？
+B | Yes. L-2 spouses are allowed to work, but she should check the latest rules with our lawyer. | 可以，L-2 配偶可以工作，不過最新規定她最好跟我們的律師確認。
+A | Great. Now taxes. Will I be a US tax resident in my first year? | 太好了。再來是稅。我第一年會算美國稅務居民嗎？
+B | Most likely, under the substantial presence test. That means the US taxes your worldwide income. | 依照實質居留測試，很可能會。這表示美國會對你的全球所得課稅。
+A | And Texas has no state income tax, right? | 德州沒有州所得稅，對吧？
+B | That's right, but you'll still pay federal tax and FICA. | 對，但你還是要繳聯邦稅和 FICA。
+A | Do I need to report my bank accounts in Taiwan? | 我需要申報在台灣的銀行帳戶嗎？
+B | If they add up to more than 10,000 dollars, yes. You'll file an FBAR every year. | 如果加起來超過一萬美元就要，每年都要申報 FBAR。
+A | That sounds complicated. Will the company pay for a tax firm to prepare my returns? | 聽起來很複雜。公司會付錢請稅務事務所幫我報稅嗎？
+B | Yes, for both the US and Taiwan, every year of the assignment. We also have a tax equalization policy. | 會，外派期間每年美國和台灣都會幫你處理。我們也有稅務平衡政策。
+A | So I won't pay more tax than I would at home? | 所以我繳的稅不會比留在台灣多？
+B | Exactly. We'll gross up your pay if the US tax is higher. | 沒錯。如果美國的稅比較高，我們會把你的薪資加碼補足。
+A | That's very reassuring. Could you send me the assignment letter with all of this? | 那讓我安心很多。可以把這些都寫進外派合約寄給我嗎？
+B | Of course. You'll have it by Friday. | 當然，星期五前給你。
+`);
+
+addDialog("overseas", "inter", { zh: "剛到美國：辦社安號碼和填 W-4", en: "First Week in the US: SSN and W-4" }, `
+A | Welcome to Austin, Kevin! How was the flight? | 歡迎來到奧斯汀，凱文！飛行還順利嗎？
+B | Long, but fine. Thanks. What do I need to do this week? | 很久，但還好，謝謝。我這週需要做什麼？
+A | Two things: apply for your Social Security number and fill out a W-4. | 兩件事：申請社會安全號碼，還有填 W-4。
+B | Where do I apply for the Social Security number? | 社會安全號碼要去哪裡申請？
+A | At the Social Security office downtown. It's best to wait about ten days after you arrive. | 去市中心的社會安全局。最好入境後等十天左右再去。
+B | Why wait? | 為什麼要等？
+A | So your arrival record is in the system. Check your I-94 online first and make sure the dates are correct. | 這樣你的入境紀錄才會進系統。先上網查你的 I-94，確認日期正確。
+B | OK. What should I bring? | 好的。要帶什麼？
+A | Your passport with the L-1 visa, your I-94, and your approval notice. | 有 L-1 簽證的護照、I-94 和核准通知。
+B | Can I get paid before I have the number? | 拿到號碼之前可以領薪水嗎？
+A | Yes. Payroll can pay you and add the number later. | 可以。薪資部門可以先發薪，之後再補號碼。
+B | Good. And what's the W-4 for? | 好。那 W-4 是做什麼的？
+A | It tells payroll how much tax to withhold from each paycheck. | 它告訴薪資部門每次發薪要預扣多少稅。
+B | My wife isn't working yet. Can I file jointly with her? | 我太太還沒工作。我可以跟她合併報稅嗎？
+A | Usually, yes. If she doesn't get an SSN, she can apply for an ITIN when you file. | 通常可以。如果她沒有拿到 SSN，報稅時可以申請 ITIN。
+B | The tax firm will help with that, right? | 稅務事務所會幫忙處理，對吧？
+A | Yes. Just send them your pay slips and any tax forms from Taiwan. | 對。把薪資單和台灣的稅務文件寄給他們就好。
+B | Thanks. One last thing: when are US taxes due? | 謝謝。最後一個問題：美國報稅截止是什麼時候？
+A | April 15. You'll get your W-2 from us by the end of January. | 4 月 15 日。我們會在一月底前把 W-2 給你。
+B | Got it. Thanks for making this so easy. | 了解。謝謝你讓這一切變得這麼簡單。
+`);
