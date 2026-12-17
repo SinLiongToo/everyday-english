@@ -704,3 +704,24 @@ Did you ever get to the bottom of why the bill was so high? | As-tu fini par com
 Let's get to the bottom of it before we blame anyone. | Allons au fond des choses avant d'accuser qui que ce soit.
 `,
 });
+
+// Public opinion: sentiment, consensus, backlash, opinion poll
+addFrench("news", {
+  words: `
+sentiment | sentiment | Le sentiment des investisseurs s'est amélioré après la baisse des taux.
+public sentiment | sentiment public | Le sentiment public envers l'entreprise a changé.
+consumer sentiment | moral des consommateurs | Le moral des consommateurs s'est affaibli avec la hausse des prix.
+nationalist sentiment | sentiment nationaliste | Le différend frontalier a attisé le sentiment nationaliste.
+backlash | levée de boucliers | L'annonce de l'entreprise a provoqué une levée de boucliers.
+opinion poll | sondage d'opinion | Les résultats du sondage d'opinion ont surpris tout le monde.
+shape public opinion | façonner l'opinion publique | La campagne vise à façonner l'opinion publique.
+the tide of public opinion | le vent de l'opinion publique | Le vent de l'opinion publique commence à tourner.
+`,
+  phrases: `
+Public opinion is divided over the proposed changes. | L'opinion publique est divisée sur les changements proposés.
+The mayor needs to consider public opinion before making a decision. | Le maire doit tenir compte de l'opinion publique avant de décider.
+He may win the legal battle, but the court of public opinion is another matter. | Il gagnera peut-être la bataille judiciaire, mais le tribunal de l'opinion publique, c'est autre chose.
+There is a growing consensus that education needs to change. | Un consensus grandissant estime que l'éducation doit changer.
+The team reached a consensus after a long discussion. | L'équipe est parvenue à un consensus après une longue discussion.
+`,
+});

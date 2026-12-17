@@ -876,3 +876,28 @@ Is the housing allowance taxable in the US? | 住房津貼在美國要課稅嗎�
 Will my US salary be grossed up to cover the extra tax? | 公司會把美國薪資加碼來補貼多出來的稅嗎？
 `
 });
+
+// Living in the US: renting an apartment and opening a bank account
+addPhrases("overseas", {
+  inter: `
+I'm looking for a one-bedroom apartment near the office. | 我在找辦公室附近的一房公寓。
+Is the apartment still available? | 這間公寓還在出租嗎？
+Can I schedule a viewing this weekend? | 這週末可以預約看房嗎？
+Are utilities included, or do I pay them separately? | 水電包含在內，還是另外付？
+I just moved here, so I don't have a US credit history yet. | 我剛搬來，還沒有美國的信用紀錄。
+I can show my offer letter and recent pay slips as proof of income. | 我可以提供錄取通知和最近的薪資單作為收入證明。
+Would a larger deposit help since I don't have a credit score? | 我沒有信用分數，多付一點押金會有幫助嗎？
+My company will act as a guarantor for the lease. | 公司會當我租約的保證人。
+Is there a penalty for breaking the lease early? | 提前解約有違約金嗎？
+Are pets allowed, and is there a pet deposit? | 可以養寵物嗎？要付寵物押金嗎？
+Who do I call if something needs to be repaired? | 東西壞了要打給誰？
+I'd like to open a checking account. | 我想開一個支票帳戶（活期帳戶）。
+Can I open an account without a Social Security number? | 沒有社會安全號碼可以開戶嗎？
+I have my passport, visa and a copy of my lease. | 我有護照、簽證和租約影本。
+Is there a monthly fee, and how can I avoid it? | 有帳戶月費嗎？要怎麼免除？
+I'd like to set up direct deposit for my paycheck. | 我想設定薪資直接入帳。
+Can I get a debit card today? | 今天可以拿到金融卡嗎？
+How much does it cost to send money to Taiwan? | 匯款到台灣要多少手續費？
+How can I start building my credit score? | 我要怎麼開始建立信用分數？
+`
+});

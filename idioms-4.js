@@ -321,3 +321,17 @@ addVocab("news", {
 get to the bottom of | 查明真相；查個水落石出 | Police vowed to get to the bottom of the attack. | 🔍
 `
 });
+
+// Public opinion: sentiment, consensus, backlash, opinion poll
+addVocab("news", {
+  inter: `
+sentiment | （群體的）情緒、態度 | Investor sentiment improved after the rate cut. | 💭
+public sentiment | 公眾情緒 | Public sentiment toward the company has changed. | 🌡️
+consumer sentiment | 消費者信心 | Consumer sentiment has weakened amid rising prices. | 🛒
+nationalist sentiment | 民族主義情緒 | The border dispute stirred up nationalist sentiment. | 🚩
+backlash | 強烈反彈 | The company's announcement triggered a public backlash. | 💥
+opinion poll | 民意調查 | The results of the opinion poll surprised everyone. | 📊
+shape public opinion | 影響、塑造輿論 | The campaign aims to shape public opinion. | 🧭
+the tide of public opinion | 輿論風向 | The tide of public opinion is beginning to turn. | 🌊
+`
+});

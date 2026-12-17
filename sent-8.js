@@ -638,3 +638,14 @@ Did you ever get to the bottom of why the bill was so high? | 你後來有查出
 Let's get to the bottom of it before we blame anyone. | 在怪罪任何人之前，先把事情查清楚。
 `
 });
+
+// Public opinion: sentiment, consensus, backlash, opinion poll
+addPhrases("news", {
+  inter: `
+Public opinion is divided over the proposed changes. | 大眾對這項提議的改變看法不一。
+The mayor needs to consider public opinion before making a decision. | 市長在做決定前需要考慮民意。
+He may win the legal battle, but the court of public opinion is another matter. | 他或許能打贏官司，但輿論的評價又是另一回事。
+There is a growing consensus that education needs to change. | 越來越多人形成共識，認為教育需要改革。
+The team reached a consensus after a long discussion. | 團隊經過長時間討論後達成共識。
+`
+});

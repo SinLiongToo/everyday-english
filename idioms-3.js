@@ -691,3 +691,21 @@ W-4 | W-4 預扣稅申報表（到職時填） | Fill out a W-4 on your first da
 FBAR | 海外金融帳戶申報 | If your foreign accounts total more than 10,000 dollars, you must file an FBAR. | 🏦
 `
 });
+
+// Living in the US: renting an apartment and opening a bank account
+addVocab("overseas", {
+  inter: `
+security deposit | 押金、保證金 | The security deposit is one month's rent, and you get it back when you move out. | 🔐
+rental application | 租屋申請表 | I filled out the rental application online. | 📋
+application fee | 申請費（租屋時查信用等） | Most apartments charge an application fee of about 50 dollars. | 💲
+proof of income | 收入證明 | Without a US credit history, they asked for proof of income. | 🧾
+renters insurance | 租屋保險 | The lease requires renters insurance before you move in. | 🛡️
+prorated rent | 按天數計算的房租 | I moved in on the 20th, so I paid prorated rent for the first month. | 📅
+walk-through | 入住或退租時的現場檢查 | Take photos during the walk-through so you get your deposit back. | 🚶
+routing number | 銀行代碼（美國轉帳、薪轉用） | Payroll needs your routing number and account number for direct deposit. | 🔢
+monthly maintenance fee | 帳戶月費 | You can avoid the monthly maintenance fee by setting up direct deposit. | 💸
+secured credit card | 擔保信用卡（先存押金，用來建立信用） | A secured credit card is a good way to build credit in the US. | 💳
+Zelle | Zelle（美國銀行間即時轉帳） | I paid my roommate back with Zelle. | 📲
+cashier's check | 銀行本票 | The landlord wants the first month's rent by cashier's check. | 🏦
+`
+});

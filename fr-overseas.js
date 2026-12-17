@@ -744,3 +744,42 @@ Is the housing allowance taxable in the US? | L'indemnité de logement est-elle 
 Will my US salary be grossed up to cover the extra tax? | Mon salaire américain sera-t-il majoré pour couvrir l'impôt supplémentaire ?
 `,
 });
+
+// Living in the US: renting an apartment and opening a bank account
+addFrench("overseas", {
+  words: `
+security deposit | dépôt de garantie | Le dépôt de garantie est d'un mois de loyer, rendu quand vous partez.
+rental application | dossier de location | J'ai rempli le dossier de location en ligne.
+application fee | frais de dossier | La plupart des appartements facturent des frais de dossier d'environ 50 dollars.
+proof of income | justificatif de revenus | Sans historique de crédit américain, ils ont demandé un justificatif de revenus.
+renters insurance | assurance habitation locataire | Le bail exige une assurance habitation avant l'emménagement.
+prorated rent | loyer au prorata | J'ai emménagé le 20, j'ai donc payé un loyer au prorata le premier mois.
+walk-through | état des lieux | Prenez des photos pendant l'état des lieux pour récupérer votre dépôt.
+routing number | code bancaire (routing number) | La paie a besoin de votre code bancaire et de votre numéro de compte pour le virement.
+monthly maintenance fee | frais de tenue de compte | Vous évitez les frais de tenue de compte en mettant en place un virement de salaire.
+secured credit card | carte de crédit garantie | Une carte de crédit garantie est un bon moyen de se constituer un crédit aux États-Unis.
+Zelle | Zelle | J'ai remboursé mon colocataire avec Zelle.
+cashier's check | chèque de banque | Le propriétaire veut le premier loyer par chèque de banque.
+`,
+  phrases: `
+I'm looking for a one-bedroom apartment near the office. | Je cherche un appartement d'une chambre près du bureau.
+Is the apartment still available? | L'appartement est-il toujours disponible ?
+Can I schedule a viewing this weekend? | Puis-je prévoir une visite ce week-end ?
+Are utilities included, or do I pay them separately? | Les charges sont-elles comprises, ou dois-je les payer à part ?
+I just moved here, so I don't have a US credit history yet. | Je viens d'arriver, je n'ai donc pas encore d'historique de crédit américain.
+I can show my offer letter and recent pay slips as proof of income. | Je peux montrer ma lettre d'embauche et mes fiches de paie comme justificatif de revenus.
+Would a larger deposit help since I don't have a credit score? | Un dépôt plus important aiderait-il, puisque je n'ai pas de score de crédit ?
+My company will act as a guarantor for the lease. | Mon entreprise se portera garante pour le bail.
+Is there a penalty for breaking the lease early? | Y a-t-il une pénalité en cas de rupture anticipée du bail ?
+Are pets allowed, and is there a pet deposit? | Les animaux sont-ils acceptés, et y a-t-il un dépôt pour animaux ?
+Who do I call if something needs to be repaired? | Qui dois-je appeler en cas de réparation ?
+I'd like to open a checking account. | J'aimerais ouvrir un compte courant.
+Can I open an account without a Social Security number? | Puis-je ouvrir un compte sans numéro de sécurité sociale ?
+I have my passport, visa and a copy of my lease. | J'ai mon passeport, mon visa et une copie de mon bail.
+Is there a monthly fee, and how can I avoid it? | Y a-t-il des frais mensuels, et comment les éviter ?
+I'd like to set up direct deposit for my paycheck. | J'aimerais mettre en place le virement direct de mon salaire.
+Can I get a debit card today? | Puis-je obtenir une carte de débit aujourd'hui ?
+How much does it cost to send money to Taiwan? | Combien coûte un envoi d'argent vers Taïwan ?
+How can I start building my credit score? | Comment puis-je commencer à construire mon score de crédit ?
+`,
+});
