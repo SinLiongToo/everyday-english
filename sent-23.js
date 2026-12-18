@@ -393,3 +393,20 @@ Give it time, let it pass. | 給時間時間，讓過去過去。
 Wander where the WiFi is weak. | 去訊號弱的地方漫遊。
 `
 });
+
+// Life lessons: serve a purpose, come at a cost, reason for being, every coin has two sides
+addPhrases("inspire", {
+  inter: `
+Everything serves a purpose. | 萬事皆有其目的，一切都有存在的意義。
+Sometimes, even a difficult experience serves a purpose. | 有時候，即使是艱難的經歷，也有它存在的意義。
+Everything comes at a cost. | 凡事都有代價。
+Success comes at a cost. | 成功是需要付出代價的。
+Everything has its reason for being. | 萬物都有其存在的理由。
+Nothing stays the same. Everything is constantly changing. | 沒有什麼會永遠不變，一切都在持續改變。
+Not everything goes as we hope, but we can always learn something. | 並非所有事情都能如我們所願，但我們總能從中學到東西。
+Everything matters. | 每件事都很重要。
+Even the smallest details matter. | 即使是最小的細節也很重要。
+There is balance in everything. | 萬物皆有平衡。
+There should be balance in everything we do. | 我們做任何事情都應該保持平衡。
+`
+});

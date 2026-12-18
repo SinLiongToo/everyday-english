@@ -821,3 +821,26 @@ Give it time, let it pass. | Laisse faire le temps, laisse passer.
 Wander where the WiFi is weak. | Va te promener là où le wifi capte mal.
 `,
 });
+
+// Life lessons: serve a purpose, come at a cost, reason for being, every coin has two sides
+addFrench("inspire", {
+  words: `
+serve a purpose | avoir une raison d'être | Même une expérience difficile peut avoir une raison d'être.
+come at a cost | avoir un prix | Toute grande réussite a un prix.
+reason for being | raison d'être | Chacun mérite de sentir que sa vie a une raison d'être.
+every coin has two sides | toute médaille a son revers | Toute médaille a son revers, alors essaie de voir la situation dans son ensemble.
+`,
+  phrases: `
+Everything serves a purpose. | Tout a une raison d'être.
+Sometimes, even a difficult experience serves a purpose. | Parfois, même une expérience difficile a une raison d'être.
+Everything comes at a cost. | Tout a un prix.
+Success comes at a cost. | Le succès a un prix.
+Everything has its reason for being. | Chaque chose a sa raison d'être.
+Nothing stays the same. Everything is constantly changing. | Rien ne reste pareil. Tout change constamment.
+Not everything goes as we hope, but we can always learn something. | Tout ne se passe pas comme on l'espère, mais on peut toujours apprendre quelque chose.
+Everything matters. | Tout compte.
+Even the smallest details matter. | Même les plus petits détails comptent.
+There is balance in everything. | Il y a un équilibre en toute chose.
+There should be balance in everything we do. | Il devrait y avoir de l'équilibre dans tout ce que nous faisons.
+`,
+});

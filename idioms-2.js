@@ -666,3 +666,13 @@ catch up on | 補上、補回（落下的進度或事情） | I have a lot of wo
 make the most of | 充分利用、好好把握 | I want to make the most of my vacation. | 🌟
 `
 });
+
+// Life lessons: serve a purpose, come at a cost, reason for being, every coin has two sides
+addVocab("inspire", {
+  inter: `
+serve a purpose | 有其目的、有存在的意義 | Even a difficult experience can serve a purpose. | 🎯
+come at a cost | 要付出代價 | Every big success will come at a cost. | 💰
+reason for being | 存在的理由、存在的意義 | Everyone deserves to feel that their life has a reason for being. | 🌱
+every coin has two sides | 凡事都有兩面性 | Every coin has two sides, so try to see the bigger picture. | 🪙
+`
+});
