@@ -1009,3 +1009,15 @@ The video was demonetized because of copyrighted music. | La vidéo a été dém
 Ads are only one way to monetize a blog. | La publicité n'est qu'un moyen parmi d'autres de monétiser un blog.
 `,
 });
+
+// belabor the point
+addFrench("work", {
+  words: `
+belabor the point | insister lourdement | Je ne veux pas insister lourdement, mais nous avons déjà deux semaines de retard.
+`,
+  phrases: `
+Let's not belabor this. We all agree, so let's move on. | N'insistons pas davantage. Nous sommes tous d'accord, passons à la suite.
+Sorry to belabor the point, but the deadline really matters. | Désolé d'insister, mais l'échéance compte vraiment.
+He kept belaboring the same issue for half an hour. | Il a ressassé le même problème pendant une demi-heure.
+`,
+});

@@ -748,3 +748,10 @@ out-the-door price | 落地價（含稅和所有費用） | Ask for the out-the-
 full coverage | 全險 | The bank requires full coverage if you finance the car. | 🛡️
 `
 });
+
+// belabor the point
+addVocab("work", {
+  inter: `
+belabor the point | 一直重複講同一點、說個沒完 | I don't want to belabor the point, but we're already two weeks behind. | 🔁
+`
+});

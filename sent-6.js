@@ -952,3 +952,12 @@ I need car insurance before I can drive it off the lot. | 把車開走之前我�
 Car insurance is expensive because I have no US driving record. | 因為沒有美國的駕駛紀錄，車險很貴。
 `
 });
+
+// belabor the point
+addPhrases("work", {
+  inter: `
+Let's not belabor this. We all agree, so let's move on. | 這點就別再多說了，大家都同意，我們繼續吧。
+Sorry to belabor the point, but the deadline really matters. | 抱歉一直講這點，但截止日真的很重要。
+He kept belaboring the same issue for half an hour. | 他同一個問題講了半小時還在講。
+`
+});
