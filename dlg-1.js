@@ -478,3 +478,51 @@ B | My landlord wants the first month's rent by cashier's check. Can you do that
 A | Sure. Once your account is funded, we can issue one for you today. | 可以。帳戶存入款項後，今天就能幫你開。
 B | Thank you so much. You've been very helpful. | 非常感謝，你幫了大忙。
 `);
+
+addDialog("overseas", "inter", { zh: "在美國打電話預約家庭醫師", en: "Booking a Primary Care Doctor in the US" }, `
+A | Good morning, Westlake Family Clinic. How can I help you? | 早安，西湖家庭診所，有什麼可以幫您？
+B | Hi. I'd like to make an appointment with a primary care physician. Are you accepting new patients? | 嗨，我想預約家庭醫師。你們還有接新病人嗎？
+A | Yes, we are. What insurance do you have? | 有的。您的保險是哪一家？
+B | I have a PPO through my employer. Is this clinic in-network for my insurance? | 我有公司提供的 PPO。你們診所是我保險的網內嗎？
+A | Let me check. Could you read me the member ID on your insurance card? | 我查一下。可以唸一下您保險卡上的會員編號嗎？
+B | Sure. It's W-8-4-2-7-1-9-0-5. | 好的，是 W84271905。
+A | Thank you. Yes, we're in-network. | 謝謝。是的，我們是網內。
+B | Great. What's the earliest appointment you have? | 太好了。最早可以約什麼時候？
+A | The earliest appointment is in three weeks, on January 12th at 9:30. | 最早是三週後，1 月 12 日 9 點半。
+B | That's a long wait. I have a sore throat and a fever now. | 等好久。我現在喉嚨痛又發燒。
+A | In that case, you could try a telehealth visit today, or go to urgent care. | 這樣的話，您可以今天試試遠距看診，或去急症診所。
+B | Should I go to urgent care or the emergency room? | 我該去急症診所還是急診室？
+A | For a sore throat and fever, urgent care is fine. Go to the ER only if you have trouble breathing. | 喉嚨痛和發燒去急症診所就可以。呼吸困難才去急診室。
+B | OK. I'll still book the January appointment for a general checkup. | 好。我還是約一月那個時段做一般健康檢查。
+A | Sure. As a new patient, please arrive fifteen minutes early to fill out some forms. | 好的。您是新病人，請提早十五分鐘到填表。
+B | How much will I have to pay for this visit? | 這次看診我要付多少？
+A | An annual checkup is usually covered at no cost, but check with your insurance to be sure. | 年度健康檢查通常免費，但最好跟您的保險確認。
+B | Thank you. What should I bring? | 謝謝。要帶什麼？
+A | Your insurance card, a photo ID and a list of any medicines you take. | 保險卡、有照片的證件和您正在吃的藥物清單。
+B | Got it. Thanks for your help. | 了解，謝謝你的幫忙。
+`);
+
+addDialog("overseas", "inter", { zh: "在美國急症診所看病", en: "A Visit to Urgent Care in the US" }, `
+A | Hi, welcome to urgent care. Is this your first visit? | 嗨，歡迎來到急症診所。這是您第一次來嗎？
+B | Yes. I'm a new patient. Here's my insurance card and my driver's license. | 對，我是新病人。這是我的保險卡和駕照。
+A | Thank you. Your copay today is 50 dollars. Please fill out these forms. | 謝謝。今天的定額部分負擔是 50 美元，請填這些表格。
+B | Here you go. How long is the wait? | 好了。要等多久？
+A | About twenty minutes. | 大約二十分鐘。
+A | Hi, I'm Dr. Patel. What brings you in today? | 嗨，我是派特爾醫師。今天哪裡不舒服？
+B | I've had a sore throat and a fever since yesterday. | 我從昨天開始喉嚨痛又發燒。
+A | How high has your fever been? | 燒到幾度？
+B | About 101 degrees. Sorry, I'm used to Celsius. That's around 38.5. | 大約 101 度。抱歉，我習慣攝氏，大概是 38.5 度。
+A | No problem. Any cough or trouble breathing? | 沒關係。有咳嗽或呼吸困難嗎？
+B | A little cough, but I can breathe fine. | 有一點咳嗽，但呼吸正常。
+A | Let me take a look. Open wide and say "ah." | 我看一下。嘴巴張大，說「啊」。
+A | I'll do a quick strep test. We'll have the result in ten minutes. | 我做個鏈球菌快篩，十分鐘就有結果。
+A | The test is positive for strep throat. I'll prescribe an antibiotic. | 鏈球菌咽喉炎陽性，我開抗生素給你。
+B | Can you send the prescription to the pharmacy near my home? | 可以把處方送到我家附近的藥局嗎？
+A | Sure. Which pharmacy do you use? | 好。你用哪一家藥局？
+B | The one on Oak Street. Is there a cheaper generic version of this medicine? | 橡樹街那家。這個藥有比較便宜的學名藥嗎？
+A | Yes, I've prescribed the generic. Take it for the full ten days, even if you feel better. | 有，我開的就是學名藥。即使覺得好多了，也要吃滿十天。
+B | Do I need a doctor's note for work? | 我需要給公司的診斷證明嗎？
+A | I'll print one for you. Stay home for at least a day after you start the antibiotic. | 我印一張給你。開始吃抗生素後至少在家休息一天。
+B | Thank you. Will I get another bill later? | 謝謝。之後還會收到其他帳單嗎？
+A | Possibly, for the test. Check your explanation of benefits before you pay anything. | 檢驗費可能會另外寄。付錢前先核對保險給付說明書。
+`);
