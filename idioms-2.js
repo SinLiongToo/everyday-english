@@ -676,3 +676,11 @@ reason for being | 存在的理由、存在的意義 | Everyone deserves to feel
 every coin has two sides | 凡事都有兩面性 | Every coin has two sides, so try to see the bigger picture. | 🪙
 `
 });
+
+// karma is real (善有善報、惡有惡報) and what goes around comes around (因果循環)
+addVocab("friends", {
+  inter: `
+karma is real | 因果報應是真的；善有善報、惡有惡報 | He cut in line and then missed his bus. Karma is real. | ☯️
+what goes around comes around | 種什麼因得什麼果；出來混遲早要還 | He lied to everyone, and now no one trusts him. What goes around comes around. | 🔄
+`
+});

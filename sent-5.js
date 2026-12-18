@@ -1125,3 +1125,15 @@ I'm going to make the most of my time here. | 我打算好好利用待在這裡�
 You have to make the most of what you have. | 你必須好好善用自己擁有的一切。
 `
 });
+
+// karma is real (善有善報、惡有惡報) and what goes around comes around (因果循環)
+addPhrases("friends", {
+  inter: `
+I helped a stranger yesterday, and today I found twenty dollars. Karma is real! | 我昨天幫了一個陌生人，今天就撿到二十塊錢，好心真的有好報！
+He was rude to the waiter, and then he spilled coffee on his shirt. Karma is real. | 他對服務生很沒禮貌，結果咖啡就灑到自己衣服上，真是現世報。
+Be nice to people. Karma is real. | 對人好一點，善有善報、惡有惡報。
+She took credit for my work, and now her boss found out. What goes around comes around. | 她搶了我的功勞，現在被老闆發現了，真是因果循環。
+Don't worry about him. What goes around comes around. | 別理他，他遲早會有報應的。
+You were always there for your friends, and now they're there for you. What goes around comes around. | 你一直都在朋友身邊支持他們，現在換他們挺你，這就是善的循環。
+`
+});

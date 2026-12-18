@@ -1349,3 +1349,19 @@ I'm going to make the most of my time here. | Je vais profiter au maximum de mon
 You have to make the most of what you have. | Il faut tirer le meilleur parti de ce qu'on a.
 `,
 });
+
+// karma is real (善有善報、惡有惡報) and what goes around comes around (因果循環)
+addFrench("friends", {
+  words: `
+karma is real | le karma existe vraiment | Il a doublé tout le monde dans la file, puis il a raté son bus. Le karma existe vraiment.
+what goes around comes around | on récolte ce que l'on sème | Il a menti à tout le monde, et maintenant personne ne lui fait confiance. On récolte ce que l'on sème.
+`,
+  phrases: `
+I helped a stranger yesterday, and today I found twenty dollars. Karma is real! | J'ai aidé un inconnu hier, et aujourd'hui j'ai trouvé vingt dollars. Le karma existe vraiment !
+He was rude to the waiter, and then he spilled coffee on his shirt. Karma is real. | Il a été impoli avec le serveur, puis il a renversé du café sur sa chemise. Le karma existe vraiment.
+Be nice to people. Karma is real. | Sois gentil avec les gens. Le karma existe vraiment.
+She took credit for my work, and now her boss found out. What goes around comes around. | Elle s'est attribué mon travail, et maintenant son patron l'a découvert. On récolte ce que l'on sème.
+Don't worry about him. What goes around comes around. | Ne t'en fais pas pour lui. Tôt ou tard, on récolte ce que l'on sème.
+You were always there for your friends, and now they're there for you. What goes around comes around. | Tu as toujours été là pour tes amis, et maintenant ils sont là pour toi. On récolte ce que l'on sème.
+`,
+});
