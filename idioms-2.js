@@ -658,3 +658,11 @@ kill two birds with one stone | 一舉兩得 | I walk my dog and exercise at the
 let sleeping dogs lie | 別再惹事、別翻舊帳 | They finally stopped arguing. Just let sleeping dogs lie. | 🐕
 `
 });
+
+// catch up on (補進度) and make the most of (把握機會)
+addVocab("friends", {
+  inter: `
+catch up on | 補上、補回（落下的進度或事情） | I have a lot of work to catch up on. | ⏩
+make the most of | 充分利用、好好把握 | I want to make the most of my vacation. | 🌟
+`
+});

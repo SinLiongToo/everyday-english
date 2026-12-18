@@ -1331,3 +1331,21 @@ We haven't decided where to eat. Let's play it by ear. | On n'a pas décidé où
 That restaurant's name rings a bell. Have we been there before? | Le nom de ce restaurant me dit quelque chose. On y est déjà allés ?
 `,
 });
+
+// catch up on (補進度) and make the most of (把握機會)
+addFrench("friends", {
+  words: `
+catch up on | rattraper | J'ai beaucoup de travail à rattraper.
+make the most of | profiter au maximum de | Je veux profiter au maximum de mes vacances.
+`,
+  phrases: `
+I stayed up too late last night. I need to catch up on sleep. | Je me suis couché trop tard hier soir. Je dois rattraper mon sommeil.
+I spent the weekend catching up on my homework. | J'ai passé le week-end à rattraper mes devoirs.
+I've been so busy lately. I need to catch up on my missed workouts. | J'ai été très occupé ces derniers temps. Je dois rattraper mes séances manquées.
+I need to catch up on my tuition payments. | Je dois régulariser mes frais de scolarité en retard.
+Let's make the most of today and get everything done. | Profitons au maximum d'aujourd'hui pour tout terminer.
+You should make the most of this opportunity. | Tu devrais saisir pleinement cette opportunité.
+I'm going to make the most of my time here. | Je vais profiter au maximum de mon temps ici.
+You have to make the most of what you have. | Il faut tirer le meilleur parti de ce qu'on a.
+`,
+});

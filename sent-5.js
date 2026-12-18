@@ -1111,3 +1111,17 @@ We haven't decided where to eat. Let's play it by ear. | 我們還沒決定去�
 That restaurant's name rings a bell. Have we been there before? | 那家餐廳的名字聽起來有點耳熟，我們以前去過嗎？
 `
 });
+
+// catch up on (補進度) and make the most of (把握機會)
+addPhrases("friends", {
+  inter: `
+I stayed up too late last night. I need to catch up on sleep. | 我昨晚太晚睡了，今天得補個眠。
+I spent the weekend catching up on my homework. | 我整個週末都在補作業。
+I've been so busy lately. I need to catch up on my missed workouts. | 我最近太忙了，得把落下的運動補回來。
+I need to catch up on my tuition payments. | 我需要補繳之前欠的學費。
+Let's make the most of today and get everything done. | 我們好好利用今天，把事情都做完吧！
+You should make the most of this opportunity. | 你應該好好把握這個機會。
+I'm going to make the most of my time here. | 我打算好好利用待在這裡的時間。
+You have to make the most of what you have. | 你必須好好善用自己擁有的一切。
+`
+});
