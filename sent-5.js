@@ -1137,3 +1137,13 @@ Don't worry about him. What goes around comes around. | 別理他，他遲早會
 You were always there for your friends, and now they're there for you. What goes around comes around. | 你一直都在朋友身邊支持他們，現在換他們挺你，這就是善的循環。
 `
 });
+
+// money is no object (錢不是問題)
+addPhrases("friends", {
+  inter: `
+If money were no object, I'd travel around the world. | 如果錢不是問題，我會去環遊世界。
+For his daughter's wedding, money is no object. | 女兒的婚禮，他花多少錢都不在乎。
+Money is no object when it comes to her health. | 只要跟她的健康有關，錢不是問題。
+They live as if money is no object. | 他們過日子好像錢從來不是問題。
+`
+});

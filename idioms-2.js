@@ -684,3 +684,10 @@ karma is real | 因果報應是真的；善有善報、惡有惡報 | He cut in 
 what goes around comes around | 種什麼因得什麼果；出來混遲早要還 | He lied to everyone, and now no one trusts him. What goes around comes around. | 🔄
 `
 });
+
+// money is no object (錢不是問題)
+addVocab("friends", {
+  inter: `
+money is no object | 錢不是問題；不計成本 | Pick any restaurant you like. Money is no object tonight. | 💰
+`
+});

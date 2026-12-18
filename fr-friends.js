@@ -1365,3 +1365,16 @@ Don't worry about him. What goes around comes around. | Ne t'en fais pas pour lu
 You were always there for your friends, and now they're there for you. What goes around comes around. | Tu as toujours été là pour tes amis, et maintenant ils sont là pour toi. On récolte ce que l'on sème.
 `,
 });
+
+// money is no object (錢不是問題)
+addFrench("friends", {
+  words: `
+money is no object | l'argent n'est pas un problème | Choisis le restaurant que tu veux. Ce soir, l'argent n'est pas un problème.
+`,
+  phrases: `
+If money were no object, I'd travel around the world. | Si l'argent n'était pas un problème, je ferais le tour du monde.
+For his daughter's wedding, money is no object. | Pour le mariage de sa fille, il ne regarde pas à la dépense.
+Money is no object when it comes to her health. | Quand il s'agit de sa santé, l'argent n'est pas un problème.
+They live as if money is no object. | Ils vivent comme si l'argent n'était pas un problème.
+`,
+});
