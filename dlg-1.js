@@ -428,3 +428,53 @@ B | Thanks. One last thing: when are US taxes due? | 謝謝。最後一個問題
 A | April 15. You'll get your W-2 from us by the end of January. | 4 月 15 日。我們會在一月底前把 W-2 給你。
 B | Got it. Thanks for making this so easy. | 了解。謝謝你讓這一切變得這麼簡單。
 `);
+
+addDialog("overseas", "inter", { zh: "在美國看房租公寓", en: "Renting an Apartment in the US" }, `
+A | Hi, I'm Kevin. I called yesterday about the one-bedroom apartment. Is it still available? | 嗨，我是凱文。我昨天打電話問過那間一房公寓，還在出租嗎？
+B | Yes, it is. Come on in. The rent is 1,600 dollars a month. | 還在，請進。房租是每月 1,600 美元。
+A | It's nice and bright. Are utilities included, or do I pay them separately? | 很明亮。水電包含在內，還是另外付？
+B | Water and trash are included. You'll set up electricity and internet yourself. | 包含水費和垃圾費。電和網路要你自己申請。
+A | I see. How long is the lease? | 了解。租約多長？
+B | Twelve months. You'd also pay a security deposit of one month's rent. | 十二個月。另外要付一個月房租的押金。
+A | Is there a penalty for breaking the lease early? | 提前解約有違約金嗎？
+B | Yes, two months' rent, unless you find someone to take over the lease. | 有，兩個月房租，除非你找到人接手租約。
+A | OK. How do I apply? | 好。我要怎麼申請？
+B | Fill out the rental application online. There's a 50-dollar application fee for the credit check. | 上網填租屋申請表，有 50 美元的申請費，用來查信用。
+A | I just moved here, so I don't have a US credit history yet. | 我剛搬來，還沒有美國的信用紀錄。
+B | That's common. Can you show proof of income? | 這很常見。你能提供收入證明嗎？
+A | Yes. I can show my offer letter and recent pay slips, and my company can act as a guarantor. | 可以。我可以提供錄取通知和最近的薪資單，公司也可以當保證人。
+B | That should work. We may ask for a larger deposit, though. | 這樣應該可以，不過我們可能會要求多一點押金。
+A | That's fine. When could I move in? | 沒問題。我什麼時候可以入住？
+B | On the 20th. You'd pay prorated rent for the rest of that month. | 20 號。那個月剩下的天數按日計算房租。
+A | Do I need renters insurance? | 我需要租屋保險嗎？
+B | Yes, the lease requires it. It's usually about 15 dollars a month. | 需要，租約有規定，通常每月大約 15 美元。
+A | And who do I call if something needs to be repaired? | 東西壞了要打給誰？
+B | Submit a request in the resident app, or call the office for emergencies. | 在住戶 app 上報修，緊急情況就打給管理室。
+A | Great. Can we do a walk-through together on move-in day? | 好的。入住那天可以一起做現場檢查嗎？
+B | Of course. Take photos of anything damaged so it's not taken out of your deposit. | 當然。有損壞的地方拍照留存，以免從押金裡扣。
+`);
+
+addDialog("overseas", "inter", { zh: "在美國銀行開戶", en: "Opening a Bank Account in the US" }, `
+A | Good morning. How can I help you today? | 早安，今天有什麼需要幫忙的嗎？
+B | Hi. I'd like to open a checking account. I just moved here from Taiwan for work. | 嗨，我想開一個支票帳戶。我剛從台灣搬來工作。
+A | Welcome! Could I see your passport and visa? | 歡迎！可以看一下你的護照和簽證嗎？
+B | Here you go. I don't have a Social Security number yet. Is that a problem? | 給你。我還沒有社會安全號碼，這樣會有問題嗎？
+A | Not at all. You can add it later. Do you have proof of address? | 完全不會，之後再補就好。你有地址證明嗎？
+B | Yes, I have a copy of my lease. | 有，我有租約影本。
+A | Perfect. Would you like a savings account as well? | 很好。你也想開一個儲蓄帳戶嗎？
+B | Yes, please. Is there a monthly fee, and how can I avoid it? | 好的，麻煩了。有帳戶月費嗎？要怎麼免除？
+A | The monthly maintenance fee is 12 dollars, but it's waived if you set up direct deposit. | 帳戶月費是 12 美元，但設定薪資直接入帳就免收。
+B | Great. I'd like to set up direct deposit for my paycheck. What does payroll need? | 太好了。我想設定薪資直接入帳，薪資部門需要什麼資料？
+A | Just your account number and our routing number. I'll print them for you. | 只要你的帳號和我們的銀行代碼，我印給你。
+B | Thank you. Can I get a debit card today? | 謝謝。今天可以拿到金融卡嗎？
+A | We'll give you a temporary card now, and the regular one will arrive by mail. | 我們現在先給你臨時卡，正式卡會郵寄給你。
+B | How much does it cost to send money to Taiwan? | 匯款到台灣要多少手續費？
+A | An international wire transfer is 45 dollars, plus the exchange rate margin. | 國際電匯是 45 美元，另外還有匯率差價。
+B | That's a bit expensive. And how can I start building my credit score? | 有點貴。那我要怎麼開始建立信用分數？
+A | A secured credit card is a good start. You put down a deposit, and it becomes your credit limit. | 擔保信用卡是個好的開始。你先存一筆押金，那就是你的信用額度。
+B | Sounds good. Can I pay my roommate or friends easily? | 聽起來不錯。付錢給室友或朋友方便嗎？
+A | Yes, you can use Zelle in our app. The money arrives in minutes. | 方便，可以在我們的 app 裡用 Zelle，幾分鐘就到帳。
+B | My landlord wants the first month's rent by cashier's check. Can you do that? | 我房東要我用銀行本票付第一個月房租，你們可以開嗎？
+A | Sure. Once your account is funded, we can issue one for you today. | 可以。帳戶存入款項後，今天就能幫你開。
+B | Thank you so much. You've been very helpful. | 非常感謝，你幫了大忙。
+`);
