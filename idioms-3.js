@@ -729,3 +729,22 @@ explanation of benefits | 保險給付說明書（EOB，不是帳單） | The ex
 telehealth | 遠距看診 | I had a telehealth visit for my sore throat and got a prescription the same day. | 💻
 `
 });
+
+// US: buying a car and getting a driver's license
+addVocab("overseas", {
+  inter: `
+DMV | 監理所（Department of Motor Vehicles） | I spent two hours at the DMV getting my license. | 🏛️
+knowledge test | 駕照筆試 | You can take the knowledge test on a computer at the DMV. | 📝
+road test | 路考 | I failed my first road test because I forgot to stop fully at a stop sign. | 🚦
+learner's permit | 學習駕照 | With a learner's permit, you must drive with a licensed adult. | 🔰
+four-way stop | 四向停車路口（先停先走） | At a four-way stop, the car that stops first goes first. | 🛑
+right on red | 紅燈可右轉 | Right on red is allowed in most states unless a sign says otherwise. | ↪️
+dealership | 汽車經銷商 | The dealership offered me a good price on last year's model. | 🚗
+sticker price | 標價（車窗上的建議售價） | Nobody pays the sticker price; you can always negotiate. | 🏷️
+certified pre-owned | 原廠認證中古車（CPO） | A certified pre-owned car comes with an extra warranty. | ✔️
+vehicle history report | 車輛歷史報告（查事故、里程） | Always get a vehicle history report before you buy a used car. | 📜
+APR | 年利率（貸款） | Without a US credit history, the APR on my car loan was high. | 📈
+out-the-door price | 落地價（含稅和所有費用） | Ask for the out-the-door price, not just the monthly payment. | 🚪
+full coverage | 全險 | The bank requires full coverage if you finance the car. | 🛡️
+`
+});

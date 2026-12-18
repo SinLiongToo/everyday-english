@@ -824,3 +824,44 @@ Can I set up a payment plan for this bill? | Puis-je mettre en place un échéan
 Medical care in the US is much more expensive than in Taiwan. | Les soins médicaux aux États-Unis sont bien plus chers qu'à Taïwan.
 `,
 });
+
+// US: buying a car and getting a driver's license
+addFrench("overseas", {
+  words: `
+DMV | service des permis (DMV) | J'ai passé deux heures au DMV pour obtenir mon permis.
+knowledge test | examen du code | On peut passer l'examen du code sur ordinateur au DMV.
+road test | examen de conduite | J'ai raté mon premier examen de conduite car je n'ai pas marqué l'arrêt au stop.
+learner's permit | permis d'apprenti | Avec un permis d'apprenti, il faut conduire avec un adulte titulaire du permis.
+four-way stop | stop à quatre voies | À un stop à quatre voies, la première voiture arrêtée passe en premier.
+right on red | tourner à droite au feu rouge | Tourner à droite au feu rouge est permis dans la plupart des États, sauf panneau contraire.
+dealership | concessionnaire | Le concessionnaire m'a proposé un bon prix sur le modèle de l'an dernier.
+sticker price | prix affiché | Personne ne paie le prix affiché ; on peut toujours négocier.
+certified pre-owned | véhicule d'occasion certifié | Un véhicule d'occasion certifié est livré avec une garantie supplémentaire.
+vehicle history report | historique du véhicule | Demandez toujours l'historique du véhicule avant d'acheter une voiture d'occasion.
+APR | TAEG | Sans historique de crédit américain, le TAEG de mon prêt auto était élevé.
+out-the-door price | prix tout compris | Demandez le prix tout compris, pas seulement la mensualité.
+full coverage | assurance tous risques | La banque exige une assurance tous risques si vous financez la voiture.
+`,
+  phrases: `
+Can I drive in the US with my Taiwanese license? | Puis-je conduire aux États-Unis avec mon permis taïwanais ?
+How long is my international driving permit valid here? | Combien de temps mon permis international est-il valable ici ?
+Once you become a resident, you usually need a local license. | Une fois résident, il faut généralement un permis local.
+I need to make an appointment at the DMV. | Je dois prendre rendez-vous au DMV.
+What documents do I need to bring for a driver's license? | Quels documents dois-je apporter pour le permis de conduire ?
+You'll need your passport, I-94, Social Security number and two proofs of address. | Il vous faudra votre passeport, votre I-94, votre numéro de sécurité sociale et deux justificatifs de domicile.
+Can I take the knowledge test in Chinese? | Puis-je passer l'examen du code en chinois ?
+Can I use my own car for the road test? | Puis-je utiliser ma propre voiture pour l'examen de conduite ?
+I passed the road test on my first try! | J'ai réussi l'examen de conduite du premier coup !
+Always stop for a school bus with its red lights flashing. | Arrêtez-vous toujours pour un bus scolaire dont les feux rouges clignotent.
+Should I buy a new car or a used one? | Dois-je acheter une voiture neuve ou d'occasion ?
+Can I take it for a test drive? | Puis-je faire un essai ?
+How many miles are on it? | Combien de miles a-t-elle au compteur ?
+Has this car ever been in an accident? | Cette voiture a-t-elle déjà eu un accident ?
+Can I have a mechanic inspect it before I buy it? | Puis-je la faire inspecter par un mécanicien avant l'achat ?
+What's the out-the-door price, including tax and fees? | Quel est le prix tout compris, taxes et frais inclus ?
+I don't need the extended warranty, thanks. | Je n'ai pas besoin de l'extension de garantie, merci.
+I'm going to pay cash, so I don't need financing. | Je vais payer comptant, je n'ai donc pas besoin de financement.
+I need car insurance before I can drive it off the lot. | Il me faut une assurance avant de pouvoir partir avec la voiture.
+Car insurance is expensive because I have no US driving record. | L'assurance auto est chère car je n'ai pas d'historique de conduite américain.
+`,
+});

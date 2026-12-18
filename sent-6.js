@@ -926,3 +926,29 @@ Can I set up a payment plan for this bill? | 這張帳單可以分期付款嗎�
 Medical care in the US is much more expensive than in Taiwan. | 美國的醫療費比台灣貴很多。
 `
 });
+
+// US: buying a car and getting a driver's license
+addPhrases("overseas", {
+  inter: `
+Can I drive in the US with my Taiwanese license? | 我可以用台灣駕照在美國開車嗎？
+How long is my international driving permit valid here? | 我的國際駕照在這裡有效多久？
+Once you become a resident, you usually need a local license. | 成為居民後，通常就需要當地的駕照。
+I need to make an appointment at the DMV. | 我需要預約監理所。
+What documents do I need to bring for a driver's license? | 考駕照要帶哪些文件？
+You'll need your passport, I-94, Social Security number and two proofs of address. | 你需要護照、I-94、社會安全號碼和兩份地址證明。
+Can I take the knowledge test in Chinese? | 筆試可以考中文嗎？
+Can I use my own car for the road test? | 路考可以用自己的車嗎？
+I passed the road test on my first try! | 我路考一次就過了！
+Always stop for a school bus with its red lights flashing. | 校車閃紅燈時一定要停車。
+Should I buy a new car or a used one? | 我該買新車還是二手車？
+Can I take it for a test drive? | 可以試駕嗎？
+How many miles are on it? | 這台車跑了幾英里？
+Has this car ever been in an accident? | 這台車出過事故嗎？
+Can I have a mechanic inspect it before I buy it? | 買之前可以請技師檢查嗎？
+What's the out-the-door price, including tax and fees? | 含稅和所有費用的落地價是多少？
+I don't need the extended warranty, thanks. | 我不需要延長保固，謝謝。
+I'm going to pay cash, so I don't need financing. | 我要付現金，不需要貸款。
+I need car insurance before I can drive it off the lot. | 把車開走之前我需要先保車險。
+Car insurance is expensive because I have no US driving record. | 因為沒有美國的駕駛紀錄，車險很貴。
+`
+});

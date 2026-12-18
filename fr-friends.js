@@ -1349,3 +1349,13 @@ I'm going to make the most of my time here. | Je vais profiter au maximum de mon
 You have to make the most of what you have. | Il faut tirer le meilleur parti de ce qu'on a.
 `,
 });
+
+// Slang: brain rot
+addFrench("friends", {
+  words: `
+brain rot | cerveau en compote | Après trois heures de réunion budgétaire, j'ai le cerveau en compote.
+`,
+  phrases: `
+I've been scrolling short videos all night. Total brain rot. | J'ai fait défiler des vidéos courtes toute la nuit. Cerveau en compote.
+`,
+});

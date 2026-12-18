@@ -676,3 +676,10 @@ reason for being | 存在的理由、存在的意義 | Everyone deserves to feel
 every coin has two sides | 凡事都有兩面性 | Every coin has two sides, so try to see the bigger picture. | 🪙
 `
 });
+
+// Slang: brain rot
+addVocab("friends", {
+  inter: `
+brain rot | （俚語）腦袋爛掉、腦袋停機（滑太多廢片或開太久無效會議） | After a three-hour budget meeting, I have major brain rot. | 🧟
+`
+});

@@ -1125,3 +1125,10 @@ I'm going to make the most of my time here. | 我打算好好利用待在這裡�
 You have to make the most of what you have. | 你必須好好善用自己擁有的一切。
 `
 });
+
+// Slang: brain rot
+addPhrases("friends", {
+  inter: `
+I've been scrolling short videos all night. Total brain rot. | 我整晚都在滑短影片，腦袋完全爛掉了。
+`
+});
