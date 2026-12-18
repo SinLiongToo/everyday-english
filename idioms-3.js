@@ -709,3 +709,23 @@ Zelle | Zelle（美國銀行間即時轉帳） | I paid my roommate back with Ze
 cashier's check | 銀行本票 | The landlord wants the first month's rent by cashier's check. | 🏦
 `
 });
+
+// US health care: seeing a doctor and choosing health insurance
+addVocab("overseas", {
+  adv: `
+health plan | 健康保險方案 | The company offers three health plans to choose from. | 🩺
+open enrollment | 開放投保期（每年可選或換方案的期間） | You can only change your health plan during open enrollment. | 🗓️
+copay | 定額部分負擔（每次看診固定付的錢） | My copay for a doctor's visit is 25 dollars. | 💵
+coinsurance | 比例部分負擔（自付百分比） | After the deductible, my coinsurance is 20 percent. | ➗
+out-of-pocket maximum | 年度自付上限 | Once you reach the out-of-pocket maximum, the plan pays 100 percent. | 🛑
+in-network | 網內的（保險合作醫療院所） | Make sure the doctor is in-network, or it will cost a lot more. | ✅
+out-of-network | 網外的（非合作醫療院所） | Out-of-network care is often not covered at all. | ❌
+HMO | HMO（須先看家庭醫師、轉診才能看專科的保險） | With an HMO, you need a referral to see a specialist. | 🏥
+PPO | PPO（可直接看專科、選擇較多的保險） | A PPO costs more, but you can see specialists without a referral. | 🧭
+primary care physician | 家庭醫師、基層主治醫師（PCP） | Your first step is to choose a primary care physician. | 👩‍⚕️
+urgent care | 急症診所（非重症但需當天處理） | For a sprained ankle, go to urgent care instead of the ER. | 🩹
+HSA | 健康儲蓄帳戶（可用稅前收入支付醫療費） | I put money into my HSA before tax to pay for medical bills. | 🐷
+explanation of benefits | 保險給付說明書（EOB，不是帳單） | The explanation of benefits shows what the insurance paid. | 📃
+telehealth | 遠距看診 | I had a telehealth visit for my sore throat and got a prescription the same day. | 💻
+`
+});

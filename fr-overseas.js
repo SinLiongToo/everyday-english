@@ -783,3 +783,44 @@ How much does it cost to send money to Taiwan? | Combien coûte un envoi d'argen
 How can I start building my credit score? | Comment puis-je commencer à construire mon score de crédit ?
 `,
 });
+
+// US health care: seeing a doctor and choosing health insurance
+addFrench("overseas", {
+  words: `
+health plan | régime d'assurance santé | L'entreprise propose trois régimes d'assurance santé au choix.
+open enrollment | période d'inscription | On ne peut changer de régime que pendant la période d'inscription.
+copay | ticket modérateur fixe | Mon ticket modérateur pour une consultation est de 25 dollars.
+coinsurance | coassurance | Après la franchise, ma coassurance est de 20 %.
+out-of-pocket maximum | plafond de dépenses | Une fois le plafond de dépenses atteint, le régime paie 100 %.
+in-network | dans le réseau | Vérifiez que le médecin est dans le réseau, sinon cela coûtera beaucoup plus.
+out-of-network | hors réseau | Les soins hors réseau ne sont souvent pas couverts du tout.
+HMO | HMO | Avec une HMO, il faut une recommandation pour voir un spécialiste.
+PPO | PPO | Une PPO coûte plus cher, mais on peut voir des spécialistes sans recommandation.
+primary care physician | médecin traitant | La première étape est de choisir un médecin traitant.
+urgent care | centre de soins urgents | Pour une entorse, allez dans un centre de soins urgents plutôt qu'aux urgences.
+HSA | compte épargne santé | Je verse de l'argent avant impôt sur mon compte épargne santé pour les frais médicaux.
+explanation of benefits | relevé de prestations | Le relevé de prestations indique ce que l'assurance a payé.
+telehealth | téléconsultation | J'ai fait une téléconsultation pour mon mal de gorge et j'ai eu une ordonnance le jour même.
+`,
+  phrases: `
+Which health plan should I choose, the HMO or the PPO? | Quel régime choisir, la HMO ou la PPO ?
+How much is the monthly premium, and how much does the company pay? | Combien coûte la prime mensuelle, et combien l'entreprise paie-t-elle ?
+What's the deductible on this plan? | Quelle est la franchise de ce régime ?
+Can I add my wife and son to my health plan? | Puis-je ajouter ma femme et mon fils à mon régime ?
+When does my coverage start? | Quand ma couverture commence-t-elle ?
+Does this plan cover dental and vision? | Ce régime couvre-t-il les soins dentaires et la vue ?
+I'd like to make an appointment with a primary care physician. | J'aimerais prendre rendez-vous avec un médecin traitant.
+Are you accepting new patients? | Acceptez-vous de nouveaux patients ?
+Is this clinic in-network for my insurance? | Cette clinique est-elle dans le réseau de mon assurance ?
+The earliest appointment is in three weeks. | Le premier rendez-vous disponible est dans trois semaines.
+I'm a new patient, so I need to fill out some forms first. | Je suis un nouveau patient, je dois donc d'abord remplir des formulaires.
+How much will I have to pay for this visit? | Combien vais-je payer pour cette consultation ?
+Should I go to urgent care or the emergency room? | Dois-je aller dans un centre de soins urgents ou aux urgences ?
+Can you send the prescription to the pharmacy near my home? | Pouvez-vous envoyer l'ordonnance à la pharmacie près de chez moi ?
+Is there a cheaper generic version of this medicine? | Existe-t-il une version générique moins chère de ce médicament ?
+I got a bill, but I think the insurance should have covered it. | J'ai reçu une facture, mais je pense que l'assurance aurait dû la couvrir.
+Don't pay a medical bill until you've checked the explanation of benefits. | Ne payez pas une facture médicale avant d'avoir vérifié le relevé de prestations.
+Can I set up a payment plan for this bill? | Puis-je mettre en place un échéancier pour cette facture ?
+Medical care in the US is much more expensive than in Taiwan. | Les soins médicaux aux États-Unis sont bien plus chers qu'à Taïwan.
+`,
+});

@@ -901,3 +901,28 @@ How much does it cost to send money to Taiwan? | 匯款到台灣要多少手續�
 How can I start building my credit score? | 我要怎麼開始建立信用分數？
 `
 });
+
+// US health care: seeing a doctor and choosing health insurance
+addPhrases("overseas", {
+  adv: `
+Which health plan should I choose, the HMO or the PPO? | 我該選哪個方案，HMO 還是 PPO？
+How much is the monthly premium, and how much does the company pay? | 每月保費多少？公司負擔多少？
+What's the deductible on this plan? | 這個方案的自負額是多少？
+Can I add my wife and son to my health plan? | 我可以把太太和兒子加進我的保險方案嗎？
+When does my coverage start? | 我的保險什麼時候開始生效？
+Does this plan cover dental and vision? | 這個方案有包含牙科和眼科嗎？
+I'd like to make an appointment with a primary care physician. | 我想預約家庭醫師。
+Are you accepting new patients? | 你們還有接新病人嗎？
+Is this clinic in-network for my insurance? | 這間診所是我保險的網內嗎？
+The earliest appointment is in three weeks. | 最早的門診要三週後。
+I'm a new patient, so I need to fill out some forms first. | 我是新病人，所以要先填一些表格。
+How much will I have to pay for this visit? | 這次看診我要付多少？
+Should I go to urgent care or the emergency room? | 我該去急症診所還是急診室？
+Can you send the prescription to the pharmacy near my home? | 可以把處方送到我家附近的藥局嗎？
+Is there a cheaper generic version of this medicine? | 這個藥有比較便宜的學名藥嗎？
+I got a bill, but I think the insurance should have covered it. | 我收到帳單，但我覺得應該由保險給付。
+Don't pay a medical bill until you've checked the explanation of benefits. | 先核對保險給付說明書，再付醫療帳單。
+Can I set up a payment plan for this bill? | 這張帳單可以分期付款嗎？
+Medical care in the US is much more expensive than in Taiwan. | 美國的醫療費比台灣貴很多。
+`
+});
