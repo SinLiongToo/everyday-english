@@ -627,3 +627,53 @@ A | It looks like a refund of about 1,200 dollars. It should arrive in your bank
 B | Great. And under tax equalization, the company covers any extra tax, right? | 太好了。依照稅務平衡，多出來的稅由公司負擔，對吧？
 A | Exactly. We'll send the company a calculation once your Taiwan return is done too. | 沒錯。等你台灣的報稅也完成後，我們會把計算結果寄給公司。
 `);
+
+addDialog("overseas", "inter", { zh: "在美國急症診所說明運動扭傷", en: "Explaining a Sports Injury at Urgent Care" }, `
+A | Hi, I'm Dr. Lopez. What happened? | 嗨，我是羅培茲醫師。發生什麼事了？
+B | I was playing basketball last night, and I landed on someone's foot. I think I sprained my ankle. | 我昨晚打籃球，落地時踩到別人的腳。我想我扭傷了腳踝。
+A | Which ankle? | 哪一隻腳踝？
+B | The right one. It's swollen, and it's turning purple. | 右腳，腫起來了，而且開始變紫。
+A | Can you put any weight on it? | 可以踩地嗎？
+B | A little, but it hurts a lot when I walk. | 可以一點點，但走路時很痛。
+A | Did you hear a pop when it happened? | 受傷時有聽到「啪」一聲嗎？
+B | No, I don't think so. | 沒有，應該沒有。
+A | On a scale of one to ten, how bad is the pain? | 從一到十，痛的程度是多少？
+B | About a six when I'm resting, and an eight when I walk. | 休息時大約六，走路時八。
+A | Let me press around the bone. Tell me if it hurts here. | 我按一下骨頭周圍，這裡痛的話跟我說。
+B | Ow! Yes, right there, on the outside. | 噢！對，就是那裡，外側。
+A | I'd like to get an X-ray to rule out a fracture. | 我想照個 X 光，排除骨折的可能。
+B | Is that covered by my insurance? | 我的保險有給付嗎？
+A | Usually, yes, after your copay. The front desk can check for you. | 通常有，付完定額部分負擔後就給付。櫃台可以幫你查。
+A | Good news. The X-ray shows no fracture. It's a moderate sprain. | 好消息，X 光顯示沒有骨折，是中度扭傷。
+B | That's a relief. What should I do? | 那就放心了。我該怎麼做？
+A | Rest it, ice it for twenty minutes a few times a day, wrap it, and keep it raised. | 休息、每天冰敷幾次，每次二十分鐘，用彈性繃帶包紮，並把腳抬高。
+B | Can I take something for the pain? | 可以吃止痛藥嗎？
+A | Ibuprofen is fine. You can buy it over the counter. | 可以吃布洛芬，藥局就買得到。
+B | When can I play basketball again? | 我什麼時候可以再打籃球？
+A | Probably in three to four weeks. If it's not better in a week, see your primary care doctor. | 大概三到四週。如果一週後沒有好轉，就去看你的家庭醫師。
+`);
+
+addDialog("overseas", "inter", { zh: "在美國急診室說明居家受傷", en: "Explaining a Home Injury in the ER" }, `
+A | Hi, what brings you to the ER tonight? | 嗨，今晚怎麼會來急診？
+B | My son fell off the bunk bed. He bumped his head and cut his forehead. | 我兒子從上下舖摔下來，撞到頭，還割傷了額頭。
+A | When did this happen? | 什麼時候發生的？
+B | About an hour ago. It was bleeding a lot, so I pressed a towel on it. | 大約一小時前。血流很多，所以我用毛巾壓著。
+A | You did the right thing. Did he lose consciousness at all? | 你做得對。他有失去意識嗎？
+B | No, he cried right away. | 沒有，他馬上就哭了。
+A | Has he thrown up or seemed confused or very sleepy? | 他有嘔吐、意識不清或一直想睡嗎？
+B | He threw up once in the car. Could it be a concussion? | 他在車上吐了一次。會是腦震盪嗎？
+A | It's possible. I'll do a full exam. Does anything else hurt, buddy? | 有可能，我會做完整的檢查。小朋友，還有哪裡痛嗎？
+B | He says his wrist hurts too. He put his hand out when he fell. | 他說手腕也痛，摔下來時他用手撐地。
+A | Can you wiggle your fingers for me? Good. We'll X-ray the wrist to check for a fracture. | 可以動動手指給我看嗎？很好。我們會照手腕 X 光，看有沒有骨折。
+B | And the cut on his forehead? Does he need stitches? | 那額頭的傷口呢？需要縫嗎？
+A | Yes, it's deep. We'll numb it first, so he won't feel much. | 要，傷口很深。我們會先打麻藥，所以他不會太痛。
+A | The X-ray shows a small fracture in his wrist. He'll need a cast for about four weeks. | X 光顯示他的手腕有輕微骨折，大約要打四週石膏。
+B | Oh no. And what about his head? | 喔不。那他的頭呢？
+A | It looks like a mild concussion. No screens, no sports, and plenty of rest for a few days. | 看起來是輕微腦震盪。這幾天不要看螢幕、不要運動，多休息。
+B | What signs should I watch for at home? | 在家要注意哪些症狀？
+A | Come back right away if he keeps throwing up, gets a bad headache, or is hard to wake up. | 如果他一直吐、頭很痛，或很難叫醒，就馬上回來。
+B | When do the stitches come out? | 縫線什麼時候拆？
+A | In about a week. Your primary care doctor can take them out. | 大約一週，你的家庭醫師就可以幫他拆。
+B | Can I get a note for his school? | 可以開一張給學校的證明嗎？
+A | Of course. The nurse will give you the discharge papers and a school note. | 當然，護理師會給你出院文件和學校證明。
+`);
