@@ -572,7 +572,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   };
   const L2_CODES = Object.keys(L2);
   // Topics that have a Dutch file. Add the topic id here when you add nl-<topic>.js.
-  const NL_TOPICS = ["overseas", "food", "clothing", "housing", "household", "repairs", "transport", "accident", "fire", "prepare", "airport", "education", "fun", "camping", "survival", "family", "friends", "respect", "movie", "inspire", "work", "interview", "tax", "stocks", "bank", "tech", "stats", "health", "sports", "running", "basketball", "baseball"];
+  const NL_TOPICS = ["overseas", "food", "clothing", "housing", "household", "repairs", "transport", "accident", "fire", "prepare", "airport", "education", "fun", "camping", "survival", "family", "friends", "respect", "movie", "inspire", "work", "interview", "tax", "stocks", "bank", "tech", "stats", "health", "sports", "running", "basketball", "baseball", "badminton"];
   const l2Of = (tp) => L2_CODES.filter((c) => c === "nl" ? NL_TOPICS.includes(tp.id) : !!L2[c].W[tp.id]);
   let nlLoading = null;
   function loadDutch() {
