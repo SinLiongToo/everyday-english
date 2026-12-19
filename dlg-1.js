@@ -526,3 +526,53 @@ A | I'll print one for you. Stay home for at least a day after you start the ant
 B | Thank you. Will I get another bill later? | 謝謝。之後還會收到其他帳單嗎？
 A | Possibly, for the test. Check your explanation of benefits before you pay anything. | 檢驗費可能會另外寄。付錢前先核對保險給付說明書。
 `);
+
+addDialog("overseas", "inter", { zh: "在美國監理所考駕照", en: "Getting a Driver's License at the DMV" }, `
+A | Good morning. Do you have an appointment? | 早安。您有預約嗎？
+B | Yes, at 10:15. I'm here to apply for a driver's license. I just moved from Taiwan. | 有，10 點 15 分。我來申請駕照，我剛從台灣搬來。
+A | Welcome. Do you have a current license from Taiwan? | 歡迎。您有有效的台灣駕照嗎？
+B | Yes, and an international driving permit. Can I just exchange my Taiwanese license? | 有，還有國際駕照。我可以直接換照嗎？
+A | Not in this state, I'm afraid. You'll need to take the knowledge test and the road test. | 恐怕這州不行。您需要考筆試和路考。
+B | OK. What documents do I need? | 好。需要哪些文件？
+A | Your passport, I-94, Social Security number and two proofs of address. | 護照、I-94、社會安全號碼和兩份地址證明。
+B | Here's my passport and I-94. For proof of address, I have my lease and a bank statement. | 這是護照和 I-94。地址證明我有租約和銀行對帳單。
+A | Perfect. First, we'll do a quick vision test. Please read the third line. | 很好。先做簡單的視力檢查，請唸第三行。
+B | E, F, P, T, O, Z. | E、F、P、T、O、Z。
+A | Good. Now the knowledge test. You can take it on that computer. | 很好。接著是筆試，用那台電腦考。
+B | Can I take the knowledge test in Chinese? | 筆試可以考中文嗎？
+A | Yes, we have Chinese. You need to get at least 80 percent to pass. | 可以，有中文。至少要答對 80% 才能過。
+A | Congratulations, you passed. Would you like to book your road test? | 恭喜，您通過了。要預約路考嗎？
+B | Yes, please. Can I use my own car for the road test? | 好，麻煩了。路考可以用自己的車嗎？
+A | Yes, as long as it's registered and insured, and the lights and signals work. | 可以，只要車有登記、有保險，車燈和方向燈正常就行。
+B | Any tips for the road test? | 路考有什麼建議嗎？
+A | Come to a full stop at every stop sign, and know who goes first at a four-way stop. | 每個停車標誌都要完全停下，並且要知道四向停車路口誰先走。
+B | What about turning right on red? | 紅燈右轉呢？
+A | It's allowed here after a full stop, unless a sign says "No Turn on Red." | 這裡完全停下後可以右轉，除非有「紅燈禁止右轉」的標誌。
+B | Thanks. And always stop for a school bus with its red lights flashing, right? | 謝謝。還有校車閃紅燈時一定要停車，對吧？
+A | Exactly. You'll do fine. See you on the 14th. | 沒錯，你會考得很好的。14 號見。
+`);
+
+addDialog("overseas", "inter", { zh: "在美國車商買二手車", en: "Buying a Used Car at a Dealership" }, `
+A | Hi there! Looking for anything in particular? | 嗨！有特別想找什麼車嗎？
+B | Yes, a reliable used sedan for commuting. My budget is around 20,000 dollars. | 有，一台通勤用、可靠的二手轎車，預算大約兩萬美元。
+A | This certified pre-owned Camry is a great choice. It's a 2022 with a one-year warranty. | 這台原廠認證的 Camry 很不錯，2022 年的，有一年保固。
+B | How many miles are on it? | 跑了幾英里？
+A | About 31,000. The sticker price is 22,500. | 大約三萬一千英里。標價是兩萬兩千五。
+B | Has this car ever been in an accident? | 這台車出過事故嗎？
+A | No. Here's the vehicle history report: one owner, no accidents. | 沒有。這是車輛歷史報告：一手車，沒有事故。
+B | Great. Can I take it for a test drive? | 很好。可以試駕嗎？
+A | Of course. I just need a copy of your driver's license. | 當然，我只需要影印您的駕照。
+B | It drives well. Can I have a mechanic inspect it before I buy it? | 開起來很順。買之前可以請技師檢查嗎？
+A | Sure, but it's already passed our 150-point inspection. | 可以，不過它已經通過我們的 150 項檢查了。
+B | I'd still like an independent check, just to be safe. | 為了保險起見，我還是想請第三方檢查。
+A | No problem. So, are you thinking of financing? | 沒問題。那您考慮貸款嗎？
+B | I'm going to pay cash, so I don't need financing. What's the out-the-door price, including tax and fees? | 我要付現金，不需要貸款。含稅和所有費用的落地價是多少？
+A | With tax, title and registration, it comes to about 24,300. | 加上稅、過戶和登記費，大約兩萬四千三。
+B | That's above my budget. Could you do 22,000 out the door? | 超過我的預算了。落地價兩萬兩千可以嗎？
+A | Let me talk to my manager. | 我問一下經理。
+A | The best we can do is 23,000 out the door. We'll add an extended warranty for free. | 我們最多只能做到落地價兩萬三，再免費送您延長保固。
+B | I don't need the extended warranty, thanks. Could you take another 500 off instead? | 我不需要延長保固，謝謝。可以改成再降 500 嗎？
+A | All right, 22,500. You have a deal. | 好吧，兩萬兩千五，成交。
+B | Great. I need car insurance before I can drive it off the lot. Can I call my insurer now? | 太好了。把車開走之前我要先保車險，我可以現在打給保險公司嗎？
+A | Of course. Take your time, and we'll get the paperwork ready. | 當然，慢慢來，我們先把文件準備好。
+`);
