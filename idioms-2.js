@@ -683,3 +683,19 @@ addVocab("friends", {
 brain rot | （俚語）腦袋爛掉、腦袋停機（滑太多廢片或開太久無效會議） | After a three-hour budget meeting, I have major brain rot. | 🧟
 `
 });
+
+// Sassy slang comebacks: nobody asked, extra, cringe, mid, take the L...
+addVocab("friends", {
+  inter: `
+nobody asked | 又沒人問你 | Nobody asked, but thanks for sharing. | 🙄
+cool story, bro | 喔，故事真精彩呢（嘲諷對方講太久） | He talked about his car for an hour, and I just said, "Cool story, bro." | 😎
+extra | 太誇張、太超過 | You wore a tuxedo to a barbecue? You're so extra. | 🎭
+sounds like a you problem | 那是你自己的問題 | You forgot your homework? Sounds like a you problem. | 🤷
+cringe | 尷尬到讓人不舒服 | His dance at the wedding was so cringe. | 😬
+mid | 普普通通、沒多厲害 | Everyone loved that movie, but I thought it was mid. | 😐
+weird flex but ok | 這種炫耀方式真奇怪，不過隨便你 | "I haven't slept in two days." "Weird flex but ok." | 💪
+basic | 太普通、毫無特色（常帶嘲諷） | Pumpkin spice latte again? You're so basic. | 👕
+cry me a river | 喔，好可憐喔，繼續哭啊（不同情） | You have to work one Saturday? Cry me a river. | 😭
+take the L | 認輸、接受失敗（L = loss） | You lost the bet, so just take the L. | 🏆
+`
+});

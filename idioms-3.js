@@ -755,3 +755,21 @@ addVocab("work", {
 belabor the point | 一直重複講同一點、說個沒完 | I don't want to belabor the point, but we're already two weeks behind. | 🔁
 `
 });
+
+// US: buying a home and applying for a mortgage
+addVocab("overseas", {
+  adv: `
+pre-approval | 房貸預先核准 | Get a mortgage pre-approval before you start looking at houses. | 📨
+loan officer | 貸款專員 | Our loan officer said we could close in 45 days. | 👔
+fixed-rate mortgage | 固定利率房貸 | A 30-year fixed-rate mortgage keeps your payment the same every month. | 📌
+adjustable-rate mortgage | 機動利率房貸（ARM） | An adjustable-rate mortgage starts lower but can go up later. | 🎢
+PMI | 私人房貸保險（頭期款不到兩成時要付） | If you put down less than 20 percent, you'll usually pay PMI. | ☂️
+jumbo loan | 超額房貸（超過一般貸款上限） | Houses in this area are so expensive that most buyers need a jumbo loan. | 🐘
+earnest money | 斡旋金、誠意金 | We put down 5,000 dollars in earnest money with our offer. | 🤝
+home inspection | 驗屋 | The home inspection found a leak in the roof. | 🔍
+inspection contingency | 驗屋條件（驗屋不過可退出交易） | Our offer had an inspection contingency, so we could walk away. | 🚪
+title insurance | 產權保險 | Title insurance protects you if someone else claims the property. | 📜
+homeowners insurance | 房屋保險（屋主險） | The lender won't close the loan without homeowners insurance. | 🏡
+HOA fee | 社區管理費 | The HOA fee is 300 dollars a month and covers the pool. | 🏊
+`
+});

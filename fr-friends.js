@@ -1359,3 +1359,27 @@ brain rot | cerveau en compote | Après trois heures de réunion budgétaire, j'
 I've been scrolling short videos all night. Total brain rot. | J'ai fait défiler des vidéos courtes toute la nuit. Cerveau en compote.
 `,
 });
+
+// Sassy slang comebacks: nobody asked, extra, cringe, mid, take the L...
+addFrench("friends", {
+  words: `
+nobody asked | personne n'a demandé | Personne n'a demandé, mais merci du partage.
+cool story, bro | passionnant, mec | Il a parlé de sa voiture pendant une heure, et j'ai juste dit : « Passionnant, mec. »
+extra | too much | Tu portes un smoking pour un barbecue ? Tu es vraiment too much.
+sounds like a you problem | c'est ton problème | Tu as oublié tes devoirs ? C'est ton problème.
+cringe | gênant | Sa danse au mariage était tellement gênante.
+mid | moyen | Tout le monde a adoré ce film, mais je l'ai trouvé moyen.
+weird flex but ok | drôle de façon de frimer | « Je n'ai pas dormi depuis deux jours. » « Drôle de façon de frimer, mais OK. »
+basic | banal | Encore un latte à la citrouille ? Tu es tellement banal.
+cry me a river | pleure un bon coup | Tu dois travailler un samedi ? Pleure un bon coup.
+take the L | accepter la défaite | Tu as perdu le pari, alors accepte la défaite.
+`,
+  phrases: `
+Why are you so salty? | Pourquoi tu es si vexé ?
+You're capping. | Tu racontes des bobards.
+You're delulu. | Tu délires complètement.
+Drama much? | Un peu dramatique, non ?
+It's mid. | C'est moyen.
+That's cringe. | C'est gênant.
+`,
+});

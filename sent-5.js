@@ -1132,3 +1132,15 @@ addPhrases("friends", {
 I've been scrolling short videos all night. Total brain rot. | 我整晚都在滑短影片，腦袋完全爛掉了。
 `
 });
+
+// Sassy slang comebacks: nobody asked, extra, cringe, mid, take the L...
+addPhrases("friends", {
+  inter: `
+Why are you so salty? | 你是在不爽什麼？
+You're capping. | 你在唬爛吧！
+You're delulu. | 你根本是在幻想吧！
+Drama much? | 有必要這麼戲劇化嗎？
+It's mid. | 普普通通，也沒多厲害。
+That's cringe. | 這也太尷尬了吧！
+`
+});

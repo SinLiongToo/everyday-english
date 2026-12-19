@@ -961,3 +961,27 @@ Sorry to belabor the point, but the deadline really matters. | 抱歉一直講�
 He kept belaboring the same issue for half an hour. | 他同一個問題講了半小時還在講。
 `
 });
+
+// US: buying a home and applying for a mortgage
+addPhrases("overseas", {
+  adv: `
+We're thinking about buying a house instead of renting. | 我們在考慮買房，不再租房。
+Can I get a mortgage on an L-1 visa? | 持 L-1 簽證可以申請房貸嗎？
+I don't have much US credit history. Will that be a problem? | 我在美國的信用紀錄不多，這會有問題嗎？
+How much of a down payment do I need? | 頭期款需要多少？
+What's your current rate on a 30-year fixed? | 30 年固定利率目前是多少？
+How much house can I afford with my income? | 以我的收入，我買得起多少錢的房子？
+Our real estate agent sent us five new listings. | 我們的房仲寄來五個新物件。
+How long has the house been on the market? | 這間房子賣多久了？
+How much are the property taxes each year? | 每年房屋稅多少？
+Is the neighborhood in a good school district? | 這個社區是好學區嗎？
+We'd like to make an offer below the asking price. | 我們想出低於開價的價格。
+The sellers accepted our offer! | 賣方接受我們的出價了！
+Can we ask the sellers to fix the roof before closing? | 可以請賣方在交屋前修好屋頂嗎？
+The appraisal came in lower than the price. | 估價比成交價低。
+How much should I budget for closing costs? | 交屋費用要準備多少？
+When is the closing date? | 交屋日是什麼時候？
+Can I lock in the interest rate now? | 現在可以鎖定利率嗎？
+Should we sell the house when my assignment ends, or rent it out? | 外派結束時，我們該把房子賣掉還是租出去？
+`
+});

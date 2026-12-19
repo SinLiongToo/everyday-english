@@ -865,3 +865,41 @@ I need car insurance before I can drive it off the lot. | Il me faut une assuran
 Car insurance is expensive because I have no US driving record. | L'assurance auto est chère car je n'ai pas d'historique de conduite américain.
 `,
 });
+
+// US: buying a home and applying for a mortgage
+addFrench("overseas", {
+  words: `
+pre-approval | accord de principe | Obtenez un accord de principe de prêt avant de visiter des maisons.
+loan officer | conseiller en prêts | Le conseiller en prêts a demandé deux ans de déclarations d'impôts.
+fixed-rate mortgage | prêt à taux fixe | Un prêt à taux fixe sur 30 ans garde la même mensualité.
+adjustable-rate mortgage | prêt à taux variable | Un prêt à taux variable commence plus bas mais peut augmenter ensuite.
+PMI | assurance prêt hypothécaire (PMI) | Avec un apport de moins de 20 %, on paie généralement une PMI.
+jumbo loan | prêt jumbo | Les maisons du quartier sont si chères que la plupart des acheteurs ont besoin d'un prêt jumbo.
+earnest money | dépôt de garantie d'achat | Nous avons versé 5 000 dollars de dépôt de garantie avec notre offre.
+home inspection | inspection de la maison | L'inspection de la maison a révélé une fuite dans le toit.
+inspection contingency | clause d'inspection | Notre offre comprenait une clause d'inspection, nous pouvions donc nous retirer.
+title insurance | assurance titre | L'assurance titre vous protège si quelqu'un d'autre revendique le bien.
+homeowners insurance | assurance habitation propriétaire | Le prêteur ne finalisera pas le prêt sans assurance habitation.
+HOA fee | charges de copropriété | Les charges de copropriété sont de 300 dollars par mois et couvrent la piscine.
+`,
+  phrases: `
+We're thinking about buying a house instead of renting. | Nous pensons acheter une maison au lieu de louer.
+Can I get a mortgage on an L-1 visa? | Puis-je obtenir un prêt immobilier avec un visa L-1 ?
+I don't have much US credit history. Will that be a problem? | Je n'ai pas beaucoup d'historique de crédit américain. Est-ce un problème ?
+How much of a down payment do I need? | De quel apport ai-je besoin ?
+What's your current rate on a 30-year fixed? | Quel est votre taux actuel sur un prêt fixe de 30 ans ?
+How much house can I afford with my income? | Quel prix de maison puis-je me permettre avec mes revenus ?
+Our real estate agent sent us five new listings. | Notre agent immobilier nous a envoyé cinq nouvelles annonces.
+How long has the house been on the market? | Depuis combien de temps la maison est-elle en vente ?
+How much are the property taxes each year? | À combien s'élèvent les taxes foncières chaque année ?
+Is the neighborhood in a good school district? | Le quartier est-il dans un bon district scolaire ?
+We'd like to make an offer below the asking price. | Nous aimerions faire une offre inférieure au prix demandé.
+The sellers accepted our offer! | Les vendeurs ont accepté notre offre !
+Can we ask the sellers to fix the roof before closing? | Pouvons-nous demander aux vendeurs de réparer le toit avant la signature ?
+The appraisal came in lower than the price. | L'évaluation est inférieure au prix.
+How much should I budget for closing costs? | Quel budget prévoir pour les frais de clôture ?
+When is the closing date? | Quelle est la date de signature ?
+Can I lock in the interest rate now? | Puis-je bloquer le taux d'intérêt maintenant ?
+Should we sell the house when my assignment ends, or rent it out? | Faut-il vendre la maison à la fin de ma mission, ou la louer ?
+`,
+});
