@@ -773,3 +773,20 @@ homeowners insurance | 房屋保險（屋主險） | The lender won't close the 
 HOA fee | 社區管理費 | The HOA fee is 300 dollars a month and covers the pool. | 🏊
 `
 });
+
+// Injuries from head to toe (I bumped my head, I stubbed my toe...)
+addVocab("health", {
+  basic: `
+black eye | 眼眶瘀青 | He walked into a door and got a black eye. | 🤕
+nosebleed | 流鼻血 | Lean forward and pinch your nose to stop a nosebleed. | 🩸
+split lip | 嘴唇裂傷 | She fell off her bike and got a split lip. | 👄
+chipped tooth | 缺角的牙齒 | The dentist can fix a chipped tooth in one visit. | 🦷
+funny bone | 手肘麻筋（撞到會發麻） | I hit my funny bone on the table, and my whole arm tingled. | 💫
+splinter | 木刺 | Use tweezers to pull out the splinter. | 🪵
+jammed finger | 手指頂傷（吃蘿蔔乾） | I got a jammed finger playing basketball. | ☝️
+paper cut | 被紙割傷 | A paper cut is tiny, but it really hurts. | 📄
+hamstring | 大腿後肌 | He pulled his hamstring while sprinting. | 🦵
+calf muscle | 小腿肌肉 | Stretch your calf muscle before you run. | 🏃
+stub | （腳趾）踢到、撞到 | I stubbed my toe on the bed in the dark. | 🦶
+`
+});

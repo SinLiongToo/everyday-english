@@ -322,3 +322,52 @@ I've had a headache on and off all day. | 我今天一整天都斷斷續續地�
 On a scale of one to ten, it's about a seven. | 如果痛的程度是一到十，大概七分。
 `
 });
+
+// Injuries from head to toe (I bumped my head, I stubbed my toe...)
+addPhrases("health", {
+  basic: `
+I cut my forehead. | 我割傷了額頭。
+I got a concussion. | 我腦震盪了。
+I got a black eye. | 我眼眶瘀青了。
+I got a nosebleed. | 我流鼻血了。
+I broke my nose. | 我鼻骨骨折了。
+I scraped my chin. | 我擦傷了下巴。
+I bit my lip. | 我咬到嘴唇了。
+I split my lip. | 我撞破嘴唇了。
+I bit my tongue. | 我咬到舌頭了。
+I burned my tongue. | 我燙到舌頭了。
+I chipped a tooth. | 我的牙齒崩了一角。
+I knocked out a tooth. | 我撞掉了一顆牙。
+I strained my neck. | 我拉傷了頸部。
+I dislocated my shoulder. | 我肩膀脫臼了。
+I broke my collarbone. | 我鎖骨骨折了。
+I broke a rib. | 我肋骨骨折了。
+I strained my back. | 我拉傷了背部。
+I threw my back out. | 我閃到腰了。
+I scratched my arm. | 我刮傷了手臂。
+I broke my arm. | 我手臂骨折了。
+I banged my elbow. | 我撞到手肘了。
+I scraped my elbow. | 我擦傷了手肘。
+I hit my funny bone. | 我撞到手肘的麻筋了。
+I burned my hand. | 我燙傷了手。
+I scraped my palm. | 我擦傷了手掌。
+I got a splinter. | 我被木刺扎到了。
+I pinched my finger. | 我夾傷了手指。
+I jammed my finger. | 我手指被頂傷了。
+I pricked my finger. | 我刺傷了手指。
+I got a paper cut. | 我被紙割傷了。
+I broke a nail. | 我弄斷了指甲。
+I bruised my thigh. | 我大腿瘀青了。
+I pulled a hamstring. | 我拉傷了大腿後肌。
+I banged my shin. | 我撞到小腿前側了。
+I pulled a calf muscle. | 我拉傷了小腿肌肉。
+I broke my leg. | 我腿骨折了。
+I twisted my knee. | 我扭傷了膝蓋。
+I got a blister. | 我磨出水泡了。
+I stepped on glass. | 我踩到碎玻璃了。
+I stubbed my toe. | 我撞到腳趾了。
+I broke a toe. | 我腳趾骨折了。
+I sprained my wrist. | 我扭傷了手腕。
+I broke my wrist. | 我手腕骨折了。
+`
+});

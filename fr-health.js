@@ -1285,3 +1285,65 @@ I've had a headache on and off all day. | J'ai eu mal à la tête par intermitte
 On a scale of one to ten, it's about a seven. | Sur une échelle de un à dix, c'est à peu près sept.
 `,
 });
+
+// Injuries from head to toe (I bumped my head, I stubbed my toe...)
+addFrench("health", {
+  words: `
+black eye | œil au beurre noir | Il s'est cogné contre une porte et a un œil au beurre noir.
+nosebleed | saignement de nez | Penchez-vous en avant et pincez le nez pour arrêter un saignement de nez.
+split lip | lèvre fendue | Elle est tombée de vélo et s'est fendu la lèvre.
+chipped tooth | dent ébréchée | Le dentiste peut réparer une dent ébréchée en une séance.
+funny bone | petit juif (nerf du coude) | Je me suis cogné le petit juif contre la table, tout mon bras picotait.
+splinter | écharde | Utilisez une pince à épiler pour retirer l'écharde.
+jammed finger | doigt foulé | Je me suis foulé le doigt en jouant au basket.
+paper cut | coupure de papier | Une coupure de papier est minuscule, mais ça fait vraiment mal.
+hamstring | ischio-jambier | Il s'est claqué un ischio-jambier en sprintant.
+calf muscle | mollet | Étirez votre mollet avant de courir.
+stub | se cogner (l'orteil) | Je me suis cogné l'orteil contre le lit dans le noir.
+`,
+  phrases: `
+I cut my forehead. | Je me suis coupé le front.
+I got a concussion. | J'ai eu une commotion cérébrale.
+I got a black eye. | J'ai un œil au beurre noir.
+I got a nosebleed. | J'ai saigné du nez.
+I broke my nose. | Je me suis cassé le nez.
+I scraped my chin. | Je me suis écorché le menton.
+I bit my lip. | Je me suis mordu la lèvre.
+I split my lip. | Je me suis fendu la lèvre.
+I bit my tongue. | Je me suis mordu la langue.
+I burned my tongue. | Je me suis brûlé la langue.
+I chipped a tooth. | Je me suis ébréché une dent.
+I knocked out a tooth. | Je me suis cassé une dent.
+I strained my neck. | Je me suis froissé un muscle du cou.
+I dislocated my shoulder. | Je me suis déboîté l'épaule.
+I broke my collarbone. | Je me suis cassé la clavicule.
+I broke a rib. | Je me suis cassé une côte.
+I strained my back. | Je me suis fait mal au dos.
+I threw my back out. | Je me suis bloqué le dos.
+I scratched my arm. | Je me suis égratigné le bras.
+I broke my arm. | Je me suis cassé le bras.
+I banged my elbow. | Je me suis cogné le coude.
+I scraped my elbow. | Je me suis écorché le coude.
+I hit my funny bone. | Je me suis cogné le petit juif.
+I burned my hand. | Je me suis brûlé la main.
+I scraped my palm. | Je me suis écorché la paume.
+I got a splinter. | J'ai une écharde.
+I pinched my finger. | Je me suis pincé le doigt.
+I jammed my finger. | Je me suis foulé le doigt.
+I pricked my finger. | Je me suis piqué le doigt.
+I got a paper cut. | Je me suis coupé avec une feuille de papier.
+I broke a nail. | Je me suis cassé un ongle.
+I bruised my thigh. | J'ai un bleu à la cuisse.
+I pulled a hamstring. | Je me suis claqué un ischio-jambier.
+I banged my shin. | Je me suis cogné le tibia.
+I pulled a calf muscle. | Je me suis claqué un mollet.
+I broke my leg. | Je me suis cassé la jambe.
+I twisted my knee. | Je me suis tordu le genou.
+I got a blister. | J'ai une ampoule.
+I stepped on glass. | J'ai marché sur du verre.
+I stubbed my toe. | Je me suis cogné l'orteil.
+I broke a toe. | Je me suis cassé un orteil.
+I sprained my wrist. | Je me suis foulé le poignet.
+I broke my wrist. | Je me suis cassé le poignet.
+`,
+});
