@@ -436,7 +436,6 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
 <script src="fr-politics.js"></script>
 <script src="fr-military.js"></script>
 <script src="fr-news.js"></script>
-<script src="nl-overseas.js"></script>
 <script>
 (function () {
   "use strict";
@@ -568,10 +567,22 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   // French covers every topic (fr-*.js); Dutch is a trial on some topics (nl-*.js).
   const L2 = {
     fr: { W: window.FRW || {}, P: window.FRP || {}, flag: "🇫🇷", tts: "fr-FR", name: "Français" },
-    nl: { W: window.NLW || {}, P: window.NLP || {}, flag: "🇳🇱", tts: "nl-NL", name: "Nederlands" }
+    // Dutch files (nl-<topic>.js) are only downloaded when Dutch is chosen; see loadDutch().
+    nl: { get W() { return window.NLW || {}; }, get P() { return window.NLP || {}; }, flag: "🇳🇱", tts: "nl-NL", name: "Nederlands" }
   };
   const L2_CODES = Object.keys(L2);
-  const l2Of = (tp) => L2_CODES.filter((c) => L2[c].W[tp.id]);
+  // Topics that have a Dutch file. Add the topic id here when you add nl-<topic>.js.
+  const NL_TOPICS = ["overseas"];
+  const l2Of = (tp) => L2_CODES.filter((c) => c === "nl" ? NL_TOPICS.includes(tp.id) : !!L2[c].W[tp.id]);
+  let nlLoading = null;
+  function loadDutch() {
+    if (!nlLoading) nlLoading = Promise.all(NL_TOPICS.map((id) => new Promise((res) => {
+      const el = document.createElement("script");
+      el.src = `nl-${id}.js`; el.onload = el.onerror = res;
+      document.head.appendChild(el);
+    })));
+    return nlLoading;
+  }
   // The chosen second language if this topic has it, otherwise French.
   const langFor = (tid) => (L2[state.l2] && L2[state.l2].W[tid]) ? state.l2 : "fr";
   const hasFr = (tp) => l2Of(tp).length > 0;
@@ -1007,7 +1018,8 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       if (v === "off") { state.fr = false; store.set("fr", false); applyChrome(); return; }
       state.fr = true; store.set("fr", true);
       if (v === lc) { applyChrome(); return; }
-      state.l2 = v; store.set("l2", v); applyChrome(); render();
+      state.l2 = v; store.set("l2", v); applyChrome();
+      if (v === "nl") loadDutch().then(render); else render();
     };
 
     const phrBtn = document.getElementById("playPhr");
@@ -1227,6 +1239,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyChrome);
   applyChrome();
   render();
+  if (state.l2 === "nl") loadDutch().then(render);
 })();
 </script>
 <script>
