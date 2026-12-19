@@ -576,3 +576,54 @@ A | All right, 22,500. You have a deal. | 好吧，兩萬兩千五，成交。
 B | Great. I need car insurance before I can drive it off the lot. Can I call my insurer now? | 太好了。把車開走之前我要先保車險，我可以現在打給保險公司嗎？
 A | Of course. Take your time, and we'll get the paperwork ready. | 當然，慢慢來，我們先把文件準備好。
 `);
+
+addDialog("overseas", "inter", { zh: "在美國打電話買車險", en: "Buying Car Insurance in the US" }, `
+A | Thanks for calling Lone Star Insurance. How can I help you? | 感謝致電孤星保險，有什麼可以幫您？
+B | Hi. I'm buying a used car today, and I need car insurance before I can drive it off the lot. | 嗨，我今天要買一台二手車，開走之前需要先保車險。
+A | No problem. What's the year, make and model? | 沒問題。車的年份、廠牌和型號是？
+B | A 2022 Toyota Camry. I can read you the VIN. | 2022 年的豐田 Camry。我可以唸車身號碼給你。
+A | Great, go ahead. And how long have you been driving in the US? | 好，請說。您在美國開車多久了？
+B | I just got my Texas license last week, but I've been driving in Taiwan for ten years. | 我上週才拿到德州駕照，但我在台灣開了十年車。
+A | Unfortunately, we can't count foreign driving experience, so your rate will be a bit higher. | 很可惜，國外的駕駛經歷我們無法計入，所以保費會高一點。
+B | I see. Car insurance is expensive because I have no US driving record, right? | 了解。因為沒有美國的駕駛紀錄，所以車險比較貴，對吧？
+A | That's right. It usually comes down after a year or two with no claims. | 對。通常一兩年沒有理賠紀錄，保費就會降下來。
+B | What's the difference between liability only and full coverage? | 只保責任險和全險有什麼差別？
+A | Liability covers damage you cause to others. Full coverage also pays for your own car. | 責任險賠償你對別人造成的損害，全險還會賠你自己的車。
+B | I'm paying cash, so I don't have to get full coverage, right? | 我是付現金買的，所以不一定要保全險，對吧？
+A | Correct, but for a newer car, we'd recommend it. | 對，但車子比較新，我們會建議保全險。
+B | OK. How much is full coverage with a 500-dollar deductible? | 好。全險、自負額 500 美元的話，要多少錢？
+A | It's 1,080 dollars for six months, or 180 a month. | 半年 1,080 美元，或每月 180 美元。
+B | That's a lot. Are there any discounts? | 好貴。有什麼折扣嗎？
+A | You can save 10 percent by bundling it with renters insurance, and more if you pay in full. | 跟租屋保險一起保可以省 10%，一次付清還有更多折扣。
+B | Let's bundle them and pay in full. | 那就一起保，一次付清。
+A | Done. The new total is 930 dollars for six months. I'll email your insurance card now. | 好了，新的總額是半年 930 美元。我現在把保險卡寄到您的信箱。
+B | Thanks. Should I keep the card in the car? | 謝謝。保險卡要放在車上嗎？
+A | Yes. Police will ask for it if you're pulled over. A digital copy on your phone also works in Texas. | 要。被警察攔下時會要求出示。在德州，手機上的電子版也可以。
+B | Perfect. Thanks for your help. | 太好了，謝謝你的幫忙。
+`);
+
+addDialog("overseas", "adv", { zh: "第一次在美國報稅", en: "Filing US Taxes for the First Time" }, `
+A | Hi Kevin, I'm Linda from the tax firm. Your company asked us to prepare your returns this year. | 嗨凱文，我是稅務事務所的琳達。你們公司請我們今年幫你準備報稅。
+B | Thanks, Linda. This is my first time filing in the US, so I'm a bit nervous. | 謝謝你，琳達。這是我第一次在美國報稅，有點緊張。
+A | Don't worry. Did you bring your W-2? | 別擔心。你有帶 W-2 嗎？
+B | Yes, here it is. I also brought my bank interest statements and my lease. | 有，在這裡。我也帶了銀行利息證明和租約。
+A | Good. You arrived in March last year, right? | 好。你是去年三月到的，對嗎？
+B | Yes, March 10th. Will I be a US tax resident for the whole year? | 對，3 月 10 日。我整年都算美國稅務居民嗎？
+A | You pass the substantial presence test, but since you arrived mid-year, it's a dual-status year. | 你符合實質居留測試，但因為你年中才來，所以這一年是雙重身分。
+B | What does that mean for me? | 那對我有什麼影響？
+A | Before March, you were a nonresident, and after that, a resident. We can also choose to treat you as a resident for the whole year if you file jointly with your wife. | 三月前你是非居民，之後是居民。如果你和太太合併申報，也可以選擇整年都以居民身分報稅。
+B | Which is better? | 哪一個比較好？
+A | Filing jointly usually saves money, but then your income in Taiwan from January and February is taxed here too. | 合併申報通常比較省，但這樣你一、二月在台灣的收入也要在這裡課稅。
+B | I paid tax on that income in Taiwan. Will I pay twice? | 那筆收入我在台灣已經繳過稅了，會被課兩次嗎？
+A | No. You can claim a foreign tax credit for the tax you paid in Taiwan. | 不會。你在台灣繳的稅可以申請國外稅額扣抵。
+B | That's a relief. My wife doesn't have a Social Security number. | 那就放心了。我太太沒有社會安全號碼。
+A | We'll apply for an ITIN for her with the return. | 我們會在報稅時一起幫她申請 ITIN。
+B | Do I need to report my bank accounts in Taiwan? | 我需要申報在台灣的銀行帳戶嗎？
+A | Yes. Your Taiwan accounts add up to more than 10,000 dollars, so you'll file an FBAR. It's separate from your tax return. | 要。你在台灣的帳戶加起來超過一萬美元，所以要申報 FBAR，這跟報稅表是分開的。
+B | What about state tax? | 那州稅呢？
+A | Texas has no state income tax, so it's just the federal return. | 德州沒有州所得稅，所以只要報聯邦稅。
+B | Will I get a refund or owe money? | 我會退稅還是要補稅？
+A | It looks like a refund of about 1,200 dollars. It should arrive in your bank account within three weeks of e-filing. | 看起來可以退大約 1,200 美元。電子申報後三週內應該會匯入你的帳戶。
+B | Great. And under tax equalization, the company covers any extra tax, right? | 太好了。依照稅務平衡，多出來的稅由公司負擔，對吧？
+A | Exactly. We'll send the company a calculation once your Taiwan return is done too. | 沒錯。等你台灣的報稅也完成後，我們會把計算結果寄給公司。
+`);
