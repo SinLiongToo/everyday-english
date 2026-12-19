@@ -1293,7 +1293,7 @@ black eye | œil au beurre noir | Il s'est cogné contre une porte et a un œil 
 nosebleed | saignement de nez | Penchez-vous en avant et pincez le nez pour arrêter un saignement de nez.
 split lip | lèvre fendue | Elle est tombée de vélo et s'est fendu la lèvre.
 chipped tooth | dent ébréchée | Le dentiste peut réparer une dent ébréchée en une séance.
-funny bone | petit juif (nerf du coude) | Je me suis cogné le petit juif contre la table, tout mon bras picotait.
+funny bone | nerf du coude | Je me suis cogné le coude contre la table, et tout mon bras picotait.
 splinter | écharde | Utilisez une pince à épiler pour retirer l'écharde.
 jammed finger | doigt foulé | Je me suis foulé le doigt en jouant au basket.
 paper cut | coupure de papier | Une coupure de papier est minuscule, mais ça fait vraiment mal.
@@ -1324,7 +1324,7 @@ I scratched my arm. | Je me suis égratigné le bras.
 I broke my arm. | Je me suis cassé le bras.
 I banged my elbow. | Je me suis cogné le coude.
 I scraped my elbow. | Je me suis écorché le coude.
-I hit my funny bone. | Je me suis cogné le petit juif.
+I hit my funny bone. | Je me suis cogné le nerf du coude.
 I burned my hand. | Je me suis brûlé la main.
 I scraped my palm. | Je me suis écorché la paume.
 I got a splinter. | J'ai une écharde.
