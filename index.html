@@ -436,6 +436,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
 <script src="fr-politics.js"></script>
 <script src="fr-military.js"></script>
 <script src="fr-news.js"></script>
+<script src="nl-overseas.js"></script>
 <script>
 (function () {
   "use strict";
@@ -447,7 +448,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       brand: "生活英語 <span class=\"wide-only\">Everyday English</span>",
       heroTitle: "從日常到深度對話，一步一步說好英語",
       updated: "最後更新：",
-      heroDesc: "涵蓋食衣住行育樂、居家用品、居家水電故障、交通事故、消防安全、緊急防災、機場、露營、野外求生、家庭、朋友、電影口語、勵志激勵、工作、面試、海外工作、報稅、股市投資、銀行、科技、統計與工程估算、身體健康、運動、跑步馬拉松、籃球、棒球、羽球、游泳、自行車、爬山登山、政治、軍事國防與新聞。每個主題 300 個以上的單字、600 個以上的句子（每字一句例句＋300 句實用句），分為基礎、中級、高級，並有情境對話與小測驗，可點 🔊 聽發音。每個主題都另有法文對照、法文發音與法文小測驗（主題卡上標有 🇫🇷）。",
+      heroDesc: "涵蓋食衣住行育樂、居家用品、居家水電故障、交通事故、消防安全、緊急防災、機場、露營、野外求生、家庭、朋友、電影口語、勵志激勵、工作、面試、海外工作、報稅、股市投資、銀行、科技、統計與工程估算、身體健康、運動、跑步馬拉松、籃球、棒球、羽球、游泳、自行車、爬山登山、政治、軍事國防與新聞。每個主題 300 個以上的單字、600 個以上的句子（每字一句例句＋300 句實用句），分為基礎、中級、高級，並有情境對話與小測驗，可點 🔊 聽發音。每個主題都另有法文對照、法文發音與法文小測驗（主題卡上標有 🇫🇷）；「海外工作」另試做荷蘭文（🇳🇱），可在主題頁切換第二外語。",
       basic: "基礎", inter: "中級", adv: "高級",
       basicS: "基礎", interS: "中級", advS: "高級",
       basicCefr: "A1–A2", interCefr: "B1–B2", advCefr: "C1",
@@ -480,9 +481,11 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       gsearch: "🔍 搜尋全部單字（英文或中文）",
       gFound: (n, shown) => n > shown ? `找到 ${n} 個單字，顯示前 ${shown} 個` : `找到 ${n} 個單字`,
       gNone: "找不到符合的單字，試試其他拼法或中文。",
-      frBtn: "🇫🇷 法文", frOn: "顯示法文", modeWF: "單字＋例句＋法文", modePF: "實用句＋法文",
-      frQuiz: "🇫🇷 法文小測驗",
-      frQA: (i, n) => `第 ${i} / ${n} 題・選出對應的法文`, frQB: (i, n) => `第 ${i} / ${n} 題・聽法文，選出英文意思`,
+      l2Sel: "第二外語", l2Off: "關閉外語", l2Name: { fr: "法文", nl: "荷蘭文" },
+      modeWF: (L) => `單字＋例句＋${L}`, modePF: (L) => `實用句＋${L}`,
+      frQuiz: (L) => `${L}小測驗`,
+      frQA: (i, n, L) => `第 ${i} / ${n} 題・選出對應的${L}`, frQB: (i, n, L) => `第 ${i} / ${n} 題・聽${L}，選出英文意思`,
+      hintNl: "沒有荷蘭文語音：iPhone 到「設定 → 輔助使用 → 朗讀內容 → 聲音」下載荷蘭文（Nederlands）；Android 到「設定 → 文字轉語音」安裝荷蘭文語音資料。",
       hintFr: "沒有法文語音：iPhone 到「設定 → 輔助使用 → 朗讀內容 → 聲音」下載法文；Android 到「設定 → 文字轉語音」安裝法文語音資料。",
       foot: "練習進度只儲存在你的瀏覽器中。"
     },
@@ -490,7 +493,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       brand: "Everyday <span>English</span>",
       heroTitle: "From daily chats to deep discussions, one step at a time",
       updated: "Last updated: ",
-      heroDesc: "Food, clothing, housing, household items, home repairs, transport, traffic accidents, fire safety, emergency preparedness, airports, education, leisure, camping, wilderness survival, family, friends, saying no and cultural respect, movie and TV talk, inspiration and motivation, work, job interviews, working abroad, taxes, the stock market, banking, technology, statistics and engineering, body and health, sports, running and marathons, basketball, baseball, badminton, swimming, cycling, hiking and mountaineering, politics, military and defense, and news. Every topic has 300+ words and 600+ sentences (an example for each word plus 300 useful phrases) across Basic, Intermediate and Advanced levels, plus dialogues and a quiz. Tap 🔊 to hear any line. Every topic also has French translations, French audio and a French quiz (marked 🇫🇷).",
+      heroDesc: "Food, clothing, housing, household items, home repairs, transport, traffic accidents, fire safety, emergency preparedness, airports, education, leisure, camping, wilderness survival, family, friends, saying no and cultural respect, movie and TV talk, inspiration and motivation, work, job interviews, working abroad, taxes, the stock market, banking, technology, statistics and engineering, body and health, sports, running and marathons, basketball, baseball, badminton, swimming, cycling, hiking and mountaineering, politics, military and defense, and news. Every topic has 300+ words and 600+ sentences (an example for each word plus 300 useful phrases) across Basic, Intermediate and Advanced levels, plus dialogues and a quiz. Tap 🔊 to hear any line. Every topic also has French translations, French audio and a French quiz (marked 🇫🇷). Working Abroad also has a trial Dutch version (🇳🇱); switch the second language on the topic page.",
       basic: "Basic", inter: "Intermediate", adv: "Advanced",
       basicS: "Basic", interS: "Inter.", advS: "Adv.",
       basicCefr: "A1–A2", interCefr: "B1–B2", advCefr: "C1",
@@ -523,9 +526,11 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       gsearch: "🔍 Search all words",
       gFound: (n, shown) => n > shown ? `${n} words found, showing the first ${shown}` : `${n} words found`,
       gNone: "No matching words. Try another spelling.",
-      frBtn: "🇫🇷 French", frOn: "Show French", modeWF: "Words + examples + French", modePF: "Phrases + French",
-      frQuiz: "🇫🇷 French quiz",
-      frQA: (i, n) => `Question ${i} of ${n} · Choose the French word`, frQB: (i, n) => `Question ${i} of ${n} · Listen and choose the English meaning`,
+      l2Sel: "Second language", l2Off: "Off", l2Name: { fr: "French", nl: "Dutch" },
+      modeWF: (L) => `Words + examples + ${L}`, modePF: (L) => `Phrases + ${L}`,
+      frQuiz: (L) => `${L} quiz`,
+      frQA: (i, n, L) => `Question ${i} of ${n} · Choose the ${L} word`, frQB: (i, n, L) => `Question ${i} of ${n} · Listen to the ${L} and choose the English meaning`,
+      hintNl: "No Dutch voice: on iPhone, go to Settings → Accessibility → Spoken Content → Voices and download Dutch (Nederlands); on Android, install Dutch voice data in Settings → Text-to-speech.",
       hintFr: "No French voice: on iPhone, go to Settings → Accessibility → Spoken Content → Voices and download French; on Android, install French voice data in Settings → Text-to-speech.",
       foot: "Your progress is saved only in this browser."
     }
@@ -547,7 +552,8 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
     level: store.get("level", "basic"),
     apMode: store.get("apMode", "we"),
     apRep: store.get("apRep", 1),
-    fr: store.get("fr", true)
+    fr: store.get("fr", true),
+    l2: store.get("l2", "fr")
   };
   const t = (k) => UI[state.lang][k];
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -558,12 +564,20 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
     PICS[tid] = {};
     s.split("|").forEach((pair) => { const i = pair.lastIndexOf(":"); PICS[tid][pair.slice(0, i).toLowerCase()] = pair.slice(i + 1); });
   });
-  // French: FRW[topic][word] = [French word, French example]; FRP[topic][phrase] = French phrase.
-  const FRW = window.FRW || {}, FRP = window.FRP || {};
-  const hasFr = (tp) => !!FRW[tp.id];
-  const frW = (tid, w) => (FRW[tid] || {})[w] || null;
-  const frP = (tid, s) => (FRP[tid] || {})[s] || "";
-  const frLine = (text, cls = "") => text ? `<div class="fr ${cls}" lang="fr"><span aria-hidden="true">🇫🇷</span><span>${esc(text)}</span><button class="ibtn" data-say="${esc(text)}" data-lang="fr" aria-label="${t("speak")}: ${esc(text)}">🔊</button></div>` : "";
+  // Second languages: W[topic][word] = [word, example]; P[topic][phrase] = phrase.
+  // French covers every topic (fr-*.js); Dutch is a trial on some topics (nl-*.js).
+  const L2 = {
+    fr: { W: window.FRW || {}, P: window.FRP || {}, flag: "🇫🇷", tts: "fr-FR", name: "Français" },
+    nl: { W: window.NLW || {}, P: window.NLP || {}, flag: "🇳🇱", tts: "nl-NL", name: "Nederlands" }
+  };
+  const L2_CODES = Object.keys(L2);
+  const l2Of = (tp) => L2_CODES.filter((c) => L2[c].W[tp.id]);
+  // The chosen second language if this topic has it, otherwise French.
+  const langFor = (tid) => (L2[state.l2] && L2[state.l2].W[tid]) ? state.l2 : "fr";
+  const hasFr = (tp) => l2Of(tp).length > 0;
+  const frW = (tid, w) => (L2[langFor(tid)].W[tid] || {})[w] || null;
+  const frP = (tid, s) => (L2[langFor(tid)].P[tid] || {})[s] || "";
+  const frLine = (text, cls = "", c = "fr") => text ? `<div class="fr ${cls}" lang="${c}"><span aria-hidden="true">${L2[c].flag}</span><span>${esc(text)}</span><button class="ibtn" data-say="${esc(text)}" data-lang="${c}" aria-label="${t("speak")}: ${esc(text)}">🔊</button></div>` : "";
   const picFor = (tid, w) => (PICS[tid] || {})[w.toLowerCase()] || "";
   const totalWords = TOPICS.reduce((n, tp) => n + LEVELS.reduce((m, lv) => m + tp[lv].v.length, 0), 0);
   // Every word's example sentence plus every useful phrase.
@@ -573,21 +587,24 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   const synth = window.speechSynthesis;
   // iPhones list joke voices (Bells, Bubbles…) under en-US; never pick those.
   const NOVELTY = /^(albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|junior|ralph|fred|kathy|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley)\b/i;
-  let voices = [], frVoices = [], allVoiceCount = 0;
+  let voices = [], l2Voices = {}, allVoiceCount = 0;
   function loadVoices() {
     if (!synth) return;
     const all = synth.getVoices();
     allVoiceCount = all.length;
     voices = all.filter((v) => /^en[-_]/i.test(v.lang) && !NOVELTY.test(v.name));
-    frVoices = all.filter((v) => /^fr[-_]/i.test(v.lang) && !NOVELTY.test(v.name));
+    l2Voices = {};
+    L2_CODES.forEach((c) => { l2Voices[c] = all.filter((v) => new RegExp("^" + c + "[-_]", "i").test(v.lang) && !NOVELTY.test(v.name)); });
   }
-  // True once the phone has listed its voices and none of them speaks French.
-  const frMissing = () => !!synth && allVoiceCount > 0 && !frVoices.length;
-  function pickFrVoice() {
-    const local = frVoices.filter((v) => v.localService !== false);
-    const pool = local.length ? local : frVoices;
-    const ff = pool.filter((v) => /fr[-_]FR/i.test(v.lang));
-    return ff.find((v) => v.default) || ff[0] || pool[0] || null;
+  // True once the phone has listed its voices and none of them speaks this language.
+  const l2Missing = (c) => !!synth && allVoiceCount > 0 && !(l2Voices[c] || []).length;
+  function pickL2Voice(c) {
+    const vs = l2Voices[c] || [];
+    const local = vs.filter((v) => v.localService !== false);
+    const pool = local.length ? local : vs;
+    // Prefer the main variety (fr-FR, nl-NL) over fr-CA, nl-BE and so on.
+    const main = pool.filter((v) => v.lang.replace("_", "-").toLowerCase() === L2[c].tts.toLowerCase());
+    return main.find((v) => v.default) || main[0] || pool[0] || null;
   }
   if (synth) { loadVoices(); synth.onvoiceschanged = loadVoices; }
   function pickVoice(alt) {
@@ -600,19 +617,19 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
     return alt && pool.length > 1 ? pool.find((v) => v !== first) : first;
   }
   let speechOk = false, hintShown = false;
-  let frHinted = false;
+  const l2Hinted = {};
   function speak(text, alt, lang) {
     return new Promise((resolve) => {
       if (!synth) { showHint(); return resolve(); }
       const u = new SpeechSynthesisUtterance(text);
-      const isFr = lang === "fr";
-      // No French voice on this phone: explain how to install one (once).
-      if (isFr && frMissing() && !frHinted) { frHinted = true; hintShown = false; showHint(); }
-      u.lang = isFr ? "fr-FR" : "en-US";
-      const v = isFr ? pickFrVoice() : pickVoice(alt);
+      const l2 = L2[lang] ? lang : null;
+      // No voice for this language on the phone: explain how to install one (once per language).
+      if (l2 && l2Missing(l2) && !l2Hinted[l2]) { l2Hinted[l2] = true; hintShown = false; showHint(); }
+      u.lang = l2 ? L2[l2].tts : "en-US";
+      const v = l2 ? pickL2Voice(l2) : pickVoice(alt);
       if (v) u.voice = v;
       u.rate = state.slow ? 0.7 : 0.95;
-      u.pitch = isFr ? 1 : alt ? 0.85 : 1.05;
+      u.pitch = l2 ? 1 : alt ? 0.85 : 1.05;
       let started = false;
       u.onstart = () => { started = speechOk = true; };
       u.onend = u.onerror = () => resolve();
@@ -685,7 +702,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   // Also called when the language changes, so an open hint follows the new language.
   function fillHint() {
     const el = document.getElementById("toast");
-    el.innerHTML = `<b>${t("hintTitle")}</b><ul>${(IN_APP ? [t("hintInApp")] : []).concat(IOS ? [t("hintSilent")] : [], [t("hintVolume"), t("hintBrowser")], frHinted ? [t("hintFr")] : []).map((s) => `<li>${s}</li>`).join("")}</ul><button type="button" class="tbtn">${t("ok")}</button>`;
+    el.innerHTML = `<b>${t("hintTitle")}</b><ul>${(IN_APP ? [t("hintInApp")] : []).concat(IOS ? [t("hintSilent")] : [], [t("hintVolume"), t("hintBrowser")], l2Hinted.fr ? [t("hintFr")] : [], l2Hinted.nl ? [t("hintNl")] : []).map((s) => `<li>${s}</li>`).join("")}</ul><button type="button" class="tbtn">${t("ok")}</button>`;
     el.querySelector("button").onclick = () => { el.hidden = true; };
   }
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -765,7 +782,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
 
   // One word card. `meta` adds a line under it (used by the all-topics search to show where the word lives).
   function vcardHTML(tp, lv, [w, m, ex], meta = "") {
-    const k = key(tp.id, lv, w), done = state.learned.has(k), pic = picFor(tp.id, w), f = frW(tp.id, w);
+    const k = key(tp.id, lv, w), done = state.learned.has(k), pic = picFor(tp.id, w), f = frW(tp.id, w), lc = langFor(tp.id);
     return `<div class="vcard${done ? " done" : ""}${pic ? " haspic" : ""}" data-q="${esc((w + " " + m + (f ? " " + f[0] : "")).toLowerCase())}">
         ${pic ? `<div class="vpic" aria-hidden="true">${pic}</div>` : ""}
         <div class="vword${w.length > 11 && !w.includes(" ") ? " long" : ""}">${esc(w)}</div>
@@ -774,9 +791,9 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
           <button class="ibtn${done ? " on" : ""}" data-learn="${esc(k)}" title="${t("markDone")}" aria-label="${t("markDone")}" aria-pressed="${done}">✓</button>
         </div>
         ${zh() ? `<div class="vzh tr">${esc(m)}</div>` : "<div></div>"}
-        ${f ? frLine(f[0], "vfr") : ""}
+        ${f ? frLine(f[0], "vfr", lc) : ""}
         <div class="vex">${esc(ex)} <button class="ibtn" style="height:28px;min-width:28px;font-size:.8rem" data-say="${esc(ex)}" aria-label="${t("speak")}">🔊</button></div>
-        ${f ? frLine(f[1], "vfx") : ""}
+        ${f ? frLine(f[1], "vfx", lc) : ""}
         ${meta}
       </div>`;
   }
@@ -813,7 +830,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       const [d, n] = topicProgress(tp);
       return `<a class="tcard" href="#/${tp.id}">
         <div class="ic" aria-hidden="true">${tp.icon}</div>
-        <h3>${esc(zh() ? tp.zh : tp.en)}${hasFr(tp) ? `<span class="frb" title="Français">🇫🇷</span>` : ""}</h3>
+        <h3>${esc(zh() ? tp.zh : tp.en)}${l2Of(tp).map((c) => `<span class="frb" title="${L2[c].name}">${L2[c].flag}</span>`).join("")}</h3>
         ${zh() ? `<div class="sub">${esc(tp.en)}</div>` : ""}
         <div class="bar"><i style="width:${(d / n * 100).toFixed(0)}%"></i></div>
         <div class="pct">${t("learnedOf")(d, n)}</div>
@@ -851,7 +868,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
     const next = TOPICS[(idx + 1) % TOPICS.length];
     document.title = `${zh() ? tp.zh : tp.en} · Everyday English`;
 
-    const fr = hasFr(tp);
+    const fr = hasFr(tp), codes = l2Of(tp), lc = langFor(tp.id), lname = t("l2Name")[lc];
     // A French auto-play mode picked on another topic falls back to its English version here.
     if (!fr && (state.apMode === "wf" || state.apMode === "pf")) state.apMode = state.apMode === "wf" ? "we" : "p";
     const tabs = LEVELS.map((l) =>
@@ -861,7 +878,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
 
     const phrases = L.p.map(([en, z], i) => `<li class="row" data-q="${esc((en + " " + z + " " + frP(tp.id, en)).toLowerCase())}">
         <span class="pn">${i + 1}</span>
-        <div class="txt"><div class="en">${esc(en)}</div>${trLine(z)}${frLine(frP(tp.id, en))}</div>
+        <div class="txt"><div class="en">${esc(en)}</div>${trLine(z)}${frLine(frP(tp.id, en), "", lc)}</div>
         <button class="ibtn" data-say="${esc(en)}" aria-label="${t("speak")}">🔊</button>
       </li>`).join("");
 
@@ -887,12 +904,15 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
           <button class="tbtn primary" id="apBtn" type="button">${t("autoPlay")}</button>
           <select class="tbtn" id="apMode" aria-label="${t("apMode")}">
             ${[["w", "modeW"], ["we", "modeWE"], ["e", "modeE"], ["p", "modeP"], ["all", "modeAll"]].concat(fr ? [["wf", "modeWF"], ["pf", "modePF"]] : []).map(([v, k]) =>
-              `<option value="${v}"${state.apMode === v ? " selected" : ""}>${t(k)}</option>`).join("")}
+              `<option value="${v}"${state.apMode === v ? " selected" : ""}>${typeof t(k) === "function" ? t(k)(lname) : t(k)}</option>`).join("")}
           </select>
           <select class="tbtn" id="apRep" aria-label="${t("apRep")}">
             ${[1, 2, 3].map((n) => `<option value="${n}"${state.apRep === n ? " selected" : ""}>×${n}</option>`).join("")}
           </select>
-          ${fr ? `<button class="tbtn" id="frBtn" type="button" aria-pressed="${state.fr}" title="${t("frOn")}" aria-label="${t("frOn")}">🇫🇷<span class="wide-only"> ${t("frBtn").replace("🇫🇷 ", "")}</span></button>` : ""}
+          ${fr ? `<select class="tbtn" id="frSel" aria-label="${t("l2Sel")}" title="${t("l2Sel")}">
+            <option value="off"${state.fr ? "" : " selected"}>${t("l2Off")}</option>
+            ${codes.map((c) => `<option value="${c}"${state.fr && c === lc ? " selected" : ""}>${L2[c].flag} ${t("l2Name")[c]}</option>`).join("")}
+          </select>` : ""}
           <label class="tun"><input type="checkbox" id="vun"> <span class="wide-only">${t("unlearned")}</span><span class="narrow-only">${t("unlearnedS")}</span></label>
           <span class="note" id="vcount"></span>
         </div>
@@ -929,7 +949,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
         <div class="quiz" id="quiz"></div>
       </section>
       ${fr ? `<section class="blk fr-only">
-        <h2><span class="num">5</span>${t("frQuiz")}</h2>
+        <h2><span class="num">5</span>${L2[lc].flag} ${t("frQuiz")(lname)}</h2>
         <div class="quiz" id="frquiz"></div>
       </section>` : ""}
       <nav class="pager">
@@ -966,7 +986,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
     };
     // Modes: w / we / e play the word cards, p plays the useful phrases, all plays words + examples, then phrases.
     // wf / pf read the French line after each English one.
-    const frOf = (el, sel) => { const b = el.querySelector(sel + " [data-say]"); return b ? [{ text: b.dataset.say, lang: "fr" }] : []; };
+    const frOf = (el, sel) => { const b = el.querySelector(sel + " [data-say]"); return b ? [{ text: b.dataset.say, lang: b.dataset.lang }] : []; };
     apBtn.onclick = () => playSeq(apBtn, t("autoPlay"), () => {
       const m = state.apMode;
       const words = m === "p" || m === "pf" ? [] : [...app.querySelectorAll(".vcard:not([hidden])")].map((el) => {
@@ -980,10 +1000,14 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
         : [];
       return words.concat(phr);
     }, state.apRep);
-    const frBtn = document.getElementById("frBtn");
-    if (frBtn) frBtn.onclick = () => {
-      state.fr = !state.fr; store.set("fr", state.fr); applyChrome();
-      frBtn.setAttribute("aria-pressed", String(state.fr));
+    // Second language: off, or one of the languages this topic has. Switching language redraws the page.
+    const frSel = document.getElementById("frSel");
+    if (frSel) frSel.onchange = () => {
+      const v = frSel.value;
+      if (v === "off") { state.fr = false; store.set("fr", false); applyChrome(); return; }
+      state.fr = true; store.set("fr", true);
+      if (v === lc) { applyChrome(); return; }
+      state.l2 = v; store.set("l2", v); applyChrome(); render();
     };
 
     const phrBtn = document.getElementById("playPhr");
@@ -1090,6 +1114,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
   // ---------- French quiz ----------
   // Odd questions: see the English word, pick its French. Even questions: hear the French, pick the English.
   function startFrQuiz(tp, lv) {
+    const lc = langFor(tp.id), lname = t("l2Name")[lc];
     const pool = tp[lv].v.filter(([w]) => frW(tp.id, w));
     const others = (e, key) => {
       const seen = new Set([key(e)]), out = [];
@@ -1111,16 +1136,16 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
     function show() {
       if (i >= qs.length) return result();
       const q = qs[i];
-      const sayBtn = `<button class="ibtn" data-say="${esc(q.f)}" data-lang="fr" aria-label="${t("speak")}">🔊</button>`;
+      const sayBtn = `<button class="ibtn" data-say="${esc(q.f)}" data-lang="${lc}" aria-label="${t("speak")}">🔊</button>`;
       box.innerHTML = `
-        <div class="qmeta">${(q.listen ? t("frQB") : t("frQA"))(i + 1, qs.length)}</div>
+        <div class="qmeta">${(q.listen ? t("frQB") : t("frQA"))(i + 1, qs.length, lname)}</div>
         ${q.pic && !q.listen ? `<div class="qpic" aria-hidden="true">${q.pic}</div>` : ""}
         <p class="qtext">${q.listen ? `${sayBtn} <span class="blank" id="frShow">____</span>` : `<b>${esc(q.w)}</b>${zh() ? ` <span class="tr">（${esc(q.m)}）</span>` : ""}`}</p>
-        <div class="opts"${q.listen ? "" : ' lang="fr"'}>${q.opts.map((o) => `<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>
+        <div class="opts"${q.listen ? "" : ` lang="${lc}"`}>${q.opts.map((o) => `<button class="opt" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>
         <div class="qfoot"><span class="fb" id="frfb" aria-live="polite"></span></div>`;
       box.querySelectorAll(".opt").forEach((b) => b.onclick = () => answer(b, q));
       // Listening questions read the French aloud as soon as they appear (not on first page load).
-      if (q.listen && i > 0) { stopSpeech(); speak(q.f, false, "fr"); }
+      if (q.listen && i > 0) { stopSpeech(); speak(q.f, false, lc); }
     }
     function answer(btn, q) {
       const ok = btn.dataset.o === q.ans;
@@ -1128,7 +1153,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       box.querySelectorAll(".opt").forEach((b) => { b.disabled = true; if (b.dataset.o === q.ans) b.classList.add("right"); });
       if (!ok) btn.classList.add("wrong");
       const shown = document.getElementById("frShow");
-      if (shown) { shown.textContent = q.f; shown.lang = "fr"; shown.classList.add("qfr"); }
+      if (shown) { shown.textContent = q.f; shown.lang = lc; shown.classList.add("qfr"); }
       const fb = document.getElementById("frfb");
       fb.className = "fb " + (ok ? "ok" : "no");
       fb.textContent = (ok ? t("right") : t("wrong")(q.ans)) + ` ${q.w} = ${q.f}` + (zh() ? `（${q.m}）` : "");
@@ -1137,7 +1162,7 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
       nb.onclick = () => { i++; show(); };
       box.querySelector(".qfoot").appendChild(nb);
       nb.focus();
-      stopSpeech(); speak(q.f, false, "fr");
+      stopSpeech(); speak(q.f, false, lc);
     }
     function result() {
       const r = score / qs.length;
