@@ -677,3 +677,51 @@ A | In about a week. Your primary care doctor can take them out. | 大約一週�
 B | Can I get a note for his school? | 可以開一張給學校的證明嗎？
 A | Of course. The nurse will give you the discharge papers and a school note. | 當然，護理師會給你出院文件和學校證明。
 `);
+
+addDialog("clothing", "basic", { zh: "在美髮院修頭髮、剪瀏海", en: "Getting a Trim and Bangs at the Hair Salon" }, `
+A | Hi, welcome! Do you have an appointment? | 嗨，歡迎！請問有預約嗎？
+B | No, I don't. Do you have time for a haircut now? | 沒有。現在有空剪頭髮嗎？
+A | Sure, I can take you in ten minutes. Please have a seat. | 可以，十分鐘後幫你剪，請先坐一下。
+A | OK, what are we doing today? | 好，今天想怎麼剪？
+B | Just a trim, please. I'd like to keep the length. | 修一下就好，我想保留長度。
+A | How much should I take off? | 要剪掉多少？
+B | About two centimeters. My ends are a little dry. | 大約兩公分，我的髮尾有點乾。
+A | Yes, you have some split ends. A trim will help. | 對，你有一些髮尾分岔，修一下會好很多。
+B | Can you cut my bangs too? They're getting into my eyes. | 也可以幫我剪瀏海嗎？它們快戳到眼睛了。
+A | Sure. Do you want them straight across or a little to the side? | 好。要剪齊瀏海還是稍微斜一點？
+B | Can you make it look like this picture? | 可以剪成像這張照片這樣嗎？
+A | No problem. I'll wash your hair first. Is the water OK? | 沒問題，我先幫你洗頭。水溫可以嗎？
+B | It's a little too hot. | 有點太燙了。
+A | Sorry about that. Is this better? | 不好意思，這樣好一點嗎？
+B | Yes, that's perfect. | 嗯，剛好。
+A | All done. How does it look? | 好了，看起來怎麼樣？
+B | The bangs are a bit long. A little shorter, please. Not too short, though! | 瀏海有點長，再短一點，但不要太短喔！
+A | How about now? | 現在呢？
+B | That's perfect, thank you! How much is it? | 這樣剛好，謝謝！多少錢？
+A | It's 600 dollars for the cut and wash. | 剪加洗一共 600 元。
+`);
+
+addDialog("clothing", "inter", { zh: "在理髮店跟理髮師說明想要的髮型", en: "Explaining the Haircut You Want at the Barber" }, `
+A | Hey, what can I do for you today? | 嘿，今天要怎麼剪？
+B | I'd like something short and low-maintenance. Short on the sides and a little longer on top, please. | 我想要短一點、好整理的髮型。兩側短一點，上面留長一點。
+A | Do you want a fade on the sides, or just scissors? | 兩側要推漸層，還是只用剪刀剪？
+B | Can I get a low fade? | 可以幫我推低漸層嗎？
+A | Sure. What number do you want on the sides? | 好。兩側要用幾號推刀？
+B | Use a number two on the sides. | 兩側用二號。
+A | And how much off the top? | 上面要剪掉多少？
+B | Just an inch or so. I still want to be able to style it. | 大概一英吋左右就好，我還想要能抓造型。
+A | Your hair's pretty thick. Do you want me to thin it out a little? | 你的頭髮滿厚的，要幫你打薄一點嗎？
+B | Yes, please. It gets really puffy in the summer. | 好，麻煩你。夏天它會變得很蓬。
+A | Where do you part your hair? | 你頭髮平常怎麼分？
+B | I part my hair on the left. | 我是左旁分。
+A | Got it. Let me know if anything feels off while I'm cutting. | 了解，剪的時候有哪裡不對再跟我說。
+A | OK, take a look in the mirror. What do you think? | 好，看一下鏡子，覺得怎麼樣？
+B | It looks great, but could you take a little more off the back? | 很好看，但後面可以再剪短一點嗎？
+A | Sure thing. | 沒問題。
+B | Also, it looks a bit uneven on this side. | 還有，這一邊看起來好像不太齊。
+A | You're right. Let me even that out. How's that? | 你說得對，我修齊一下。這樣呢？
+A | Do you want any hair product in it? | 要幫你上點造型品嗎？
+B | No product, please. I'm going straight to the gym. | 不用上造型品，謝謝，我等一下直接去健身房。
+A | No problem. You're all set. | 沒問題，這樣就好了。
+B | Thanks, that looks great. Can I book the same cut in four weeks? | 謝謝，很好看。可以預約四週後再剪一樣的嗎？
+`);
