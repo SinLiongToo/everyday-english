@@ -978,3 +978,17 @@ If you're dumping work on people, at least explain why. | Als je werk op mensen 
 Saying yes in the meeting and doing nothing afterward is just paying lip service. | Ja zeggen in de vergadering en daarna niets doen is gewoon lippendienst bewijzen.
 `,
 });
+
+// Filling in for someone / filling someone in
+addDutch("work", {
+  words: `
+fill in for | invallen voor | Kun jij vrijdag voor mij invallen?
+`,
+  phrases: `
+Can you fill in for me on Friday? | Kun jij vrijdag voor mij invallen?
+Thanks for filling in for me. | Bedankt dat je voor me bent ingevallen.
+Who's filling in for Amy while she's on leave? | Wie valt in voor Amy terwijl ze met verlof is?
+I'm filling in for Tom today. | Ik val vandaag in voor Tom.
+I missed the meeting. Can someone fill me in? | Ik heb de vergadering gemist. Kan iemand me bijpraten?
+`,
+});

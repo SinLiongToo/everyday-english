@@ -700,3 +700,54 @@ My sweater got snagged on the zipper. | Mon pull s'est accroché à la fermeture
 My tights have a run in them. | Mon collant est filé.
 `,
 });
+
+// Talking to your hairstylist
+addFrench("clothing", {
+  words: `
+haircut | coupe de cheveux | J'ai besoin d'une coupe de cheveux. Mes cheveux sont trop longs.
+barber | barbier | Mon père va chez le même barbier tous les mois.
+hairstylist | coiffeur, coiffeuse | Ma coiffeuse sait exactement ce que j'aime.
+hair salon | salon de coiffure | Le salon de coiffure est à côté de la boulangerie.
+trim | rafraîchir (couper les pointes) | Juste les pointes, s'il vous plaît. Je veux les garder longs.
+bangs | frange | Ma frange me tombe dans les yeux.
+perm | permanente | Elle s'est fait faire une permanente, et maintenant elle a les cheveux bouclés.
+buzz cut | coupe à ras | Il s'est fait une coupe à ras pour l'été.
+layers | dégradé | Un dégradé allège les cheveux épais.
+low fade | dégradé bas | Je peux avoir un dégradé bas avec un peu de longueur sur le dessus ?
+side part | raie sur le côté | Je porte d'habitude la raie sur le côté gauche.
+highlights | mèches | Elle s'est fait faire des mèches blondes pour l'été.
+blow-dry | brushing | Vous voulez que je vous fasse un brushing lisse ?
+thin out | désépaissir | Vous pourriez désépaissir l'arrière ? C'est trop épais.
+split ends | fourches | Une coupe des pointes élimine les fourches.
+hair product | produit coiffant | Vous voulez du produit coiffant ?
+`,
+  phrases: `
+I'd like a haircut, please. | Je voudrais une coupe, s'il vous plaît.
+Do I need an appointment? | Faut-il prendre rendez-vous ?
+How much is a haircut? | Combien coûte une coupe ?
+Just a trim, please. | Juste les pointes, s'il vous plaît.
+Not too short, please. | Pas trop court, s'il vous plaît.
+Can you take about two centimeters off? | Vous pouvez couper environ deux centimètres ?
+I'd like to keep the length. | Je voudrais garder la longueur.
+Can you cut my bangs? | Vous pouvez me couper la frange ?
+Can you make it look like this picture? | Vous pouvez faire comme sur cette photo ?
+A little shorter, please. | Un peu plus court, s'il vous plaît.
+The water is too hot. | L'eau est trop chaude.
+That's perfect, thank you! | C'est parfait, merci !
+Short on the sides and a little longer on top, please. | Court sur les côtés et un peu plus long sur le dessus, s'il vous plaît.
+Can I get a low fade? | Je peux avoir un dégradé bas ?
+Use a number two on the sides. | Sabot numéro deux sur les côtés.
+Could you thin it out a little? | Vous pourriez désépaissir un peu ?
+I'd like some layers to add volume. | Je voudrais un dégradé pour donner du volume.
+I part my hair on the left. | Je fais ma raie à gauche.
+Could you take a little more off the back? | Vous pourriez couper un peu plus à l'arrière ?
+It looks a bit uneven on this side. | Ça a l'air un peu inégal de ce côté.
+I'd like to dye my hair dark brown. | Je voudrais me teindre les cheveux en châtain foncé.
+Can you cover my gray hair? | Vous pouvez couvrir mes cheveux blancs ?
+How long does a perm take? | Combien de temps prend une permanente ?
+No product, please. | Pas de produit, s'il vous plaît.
+Could you blow-dry it straight? | Vous pourriez faire un brushing lisse ?
+I want something low-maintenance. | Je veux une coupe facile à entretenir.
+What would suit my face shape? | Qu'est-ce qui irait à la forme de mon visage ?
+`,
+});

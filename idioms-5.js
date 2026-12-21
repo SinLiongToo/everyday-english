@@ -91,3 +91,34 @@ beat yourself up | 自責；責怪自己 | Don't beat yourself up over one mista
 figure it out | 想出辦法 | Give me a minute. I'll figure it out. | 💡
 `
 });
+
+// 衣・穿著：跟髮型師溝通想要的髮型
+addVocab("clothing", {
+  basic: `
+haircut | 剪頭髮；髮型 | I need a haircut. My hair is too long. | 💇
+barber | （男士）理髮師 | My dad goes to the same barber every month. | 💈
+hairstylist | 髮型設計師 | My hairstylist knows exactly what I like. | 💇‍♀️
+hair salon | 美髮院 | The hair salon is next to the bakery. | 💇
+trim | 修剪（稍微修短） | Just a trim, please. I want to keep it long. | ✂️
+bangs | 瀏海 | My bangs are getting into my eyes. | 💇‍♀️
+perm | 燙髮 | She got a perm, and now her hair is curly. | 🌀
+buzz cut | 平頭；短短的推頭 | He got a buzz cut for the summer. | 💈
+`,
+  inter: `
+layers | （剪出）層次 | Layers make thick hair look lighter. | 💇‍♀️
+low fade | 低漸層推剪（兩側由短漸長） | Can I get a low fade with a little length on top? | 💈
+side part | 旁分 | I usually wear a side part on the left. | 💇
+highlights | 挑染 | She got blond highlights for the summer. | ✨
+blow-dry | 吹整 | Would you like me to blow-dry it straight? | 💨
+thin out | 打薄 | Could you thin out the back? It's too thick. | ✂️
+split ends | 髮尾分岔 | A trim gets rid of split ends. | 💇‍♀️
+hair product | 造型品（髮蠟、髮膠等） | Do you want any hair product in it? | 🧴
+`
+});
+
+// 工作職場：代班
+addVocab("work", {
+  inter: `
+fill in for | 代（某人）的班；暫時代理 | Can you fill in for me on Friday? | 🔄
+`
+});

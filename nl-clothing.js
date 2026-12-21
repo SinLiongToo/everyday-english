@@ -683,3 +683,54 @@ Clothing tells you a lot about a period in history. | Kleding vertelt je veel ov
 There's no right or wrong in fashion, only what works for you. | In de mode bestaat geen goed of fout, alleen wat bij jou past.
 `,
 });
+
+// Talking to your hairstylist
+addDutch("clothing", {
+  words: `
+haircut | de knipbeurt; het kapsel | Ik moet naar de kapper. Mijn haar is te lang.
+barber | de herenkapper; de barbier | Mijn vader gaat elke maand naar dezelfde barbier.
+hairstylist | de kapper; de kapster | Mijn kapster weet precies wat ik mooi vind.
+hair salon | de kapsalon | De kapsalon zit naast de bakker.
+trim | bijknippen | Alleen even bijknippen, alstublieft. Ik wil het lang houden.
+bangs | de pony | Mijn pony hangt in mijn ogen.
+perm | de permanent | Ze heeft een permanent laten zetten en nu heeft ze krullen.
+buzz cut | het millimeterkapsel | Hij heeft voor de zomer een millimeterkapsel genomen.
+layers | de laagjes | Laagjes maken dik haar lichter.
+low fade | de low fade | Mag ik een low fade met wat lengte bovenop?
+side part | de zijscheiding | Ik draag meestal een zijscheiding links.
+highlights | de highlights; de lichte plukjes | Ze heeft voor de zomer blonde highlights genomen.
+blow-dry | föhnen | Zal ik het steil föhnen?
+thin out | uitdunnen | Kunt u de achterkant uitdunnen? Het is te dik.
+split ends | de gespleten haarpunten | Met bijknippen kom je van gespleten haarpunten af.
+hair product | het stylingproduct | Wilt u er een stylingproduct in?
+`,
+  phrases: `
+I'd like a haircut, please. | Ik wil graag mijn haar laten knippen.
+Do I need an appointment? | Moet ik een afspraak maken?
+How much is a haircut? | Hoeveel kost knippen?
+Just a trim, please. | Alleen even bijknippen, alstublieft.
+Not too short, please. | Niet te kort, alstublieft.
+Can you take about two centimeters off? | Kunt u er ongeveer twee centimeter af halen?
+I'd like to keep the length. | Ik wil de lengte graag houden.
+Can you cut my bangs? | Kunt u mijn pony knippen?
+Can you make it look like this picture? | Kunt u het zo knippen als op deze foto?
+A little shorter, please. | Iets korter, alstublieft.
+The water is too hot. | Het water is te heet.
+That's perfect, thank you! | Zo is het perfect, dank u wel!
+Short on the sides and a little longer on top, please. | Kort aan de zijkanten en bovenop iets langer, alstublieft.
+Can I get a low fade? | Mag ik een low fade?
+Use a number two on the sides. | Opzetstuk twee aan de zijkanten.
+Could you thin it out a little? | Kunt u het een beetje uitdunnen?
+I'd like some layers to add volume. | Ik wil graag wat laagjes voor meer volume.
+I part my hair on the left. | Ik draag mijn scheiding links.
+Could you take a little more off the back? | Kunt u achter nog iets meer weghalen?
+It looks a bit uneven on this side. | Aan deze kant ziet het er een beetje ongelijk uit.
+I'd like to dye my hair dark brown. | Ik wil mijn haar donkerbruin laten verven.
+Can you cover my gray hair? | Kunt u mijn grijze haren wegwerken?
+How long does a perm take? | Hoe lang duurt een permanent?
+No product, please. | Geen stylingproduct, alstublieft.
+Could you blow-dry it straight? | Kunt u het steil föhnen?
+I want something low-maintenance. | Ik wil iets wat makkelijk te onderhouden is.
+What would suit my face shape? | Wat past bij mijn gezichtsvorm?
+`,
+});

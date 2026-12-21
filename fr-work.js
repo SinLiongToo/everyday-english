@@ -1021,3 +1021,17 @@ Sorry to belabor the point, but the deadline really matters. | Désolé d'insist
 He kept belaboring the same issue for half an hour. | Il a ressassé le même problème pendant une demi-heure.
 `,
 });
+
+// Filling in for someone / filling someone in
+addFrench("work", {
+  words: `
+fill in for | remplacer (quelqu'un) | Tu peux me remplacer vendredi ?
+`,
+  phrases: `
+Can you fill in for me on Friday? | Tu peux me remplacer vendredi ?
+Thanks for filling in for me. | Merci de m'avoir remplacé.
+Who's filling in for Amy while she's on leave? | Qui remplace Amy pendant son congé ?
+I'm filling in for Tom today. | Je remplace Tom aujourd'hui.
+I missed the meeting. Can someone fill me in? | J'ai raté la réunion. Quelqu'un peut me mettre au courant ?
+`,
+});

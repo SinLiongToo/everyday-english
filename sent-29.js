@@ -326,3 +326,49 @@ The bank flagged the transfer and asked me to come in person. | 銀行把這筆�
 Interest income above a certain amount is taxable. | 利息所得超過一定金額要課稅。
 `
 });
+
+// 衣・穿著：跟髮型師溝通想要的髮型
+addPhrases("clothing", {
+  basic: `
+I'd like a haircut, please. | 我想剪頭髮。
+Do I need an appointment? | 需要預約嗎？
+How much is a haircut? | 剪頭髮多少錢？
+Just a trim, please. | 修一下就好。
+Not too short, please. | 請不要剪太短。
+Can you take about two centimeters off? | 可以剪掉大約兩公分嗎？
+I'd like to keep the length. | 我想保留長度。
+Can you cut my bangs? | 可以幫我剪瀏海嗎？
+Can you make it look like this picture? | 可以剪成像這張照片這樣嗎？
+A little shorter, please. | 再短一點。
+The water is too hot. | 水太燙了。
+That's perfect, thank you! | 這樣剛好，謝謝！
+`,
+  inter: `
+Short on the sides and a little longer on top, please. | 兩側短一點，上面留長一點。
+Can I get a low fade? | 可以幫我推低漸層嗎？
+Use a number two on the sides. | 兩側用二號推刀（約 6 公釐）。
+Could you thin it out a little? | 可以幫我打薄一點嗎？
+I'd like some layers to add volume. | 我想剪點層次，讓頭髮蓬一點。
+I part my hair on the left. | 我的頭髮是左旁分。
+Could you take a little more off the back? | 後面可以再剪短一點嗎？
+It looks a bit uneven on this side. | 這一邊看起來好像不太齊。
+I'd like to dye my hair dark brown. | 我想把頭髮染成深咖啡色。
+Can you cover my gray hair? | 可以幫我蓋白頭髮嗎？
+How long does a perm take? | 燙髮要多久？
+No product, please. | 不用上造型品，謝謝。
+Could you blow-dry it straight? | 可以幫我吹直嗎？
+I want something low-maintenance. | 我想要好整理的髮型。
+What would suit my face shape? | 我的臉型適合什麼髮型？
+`
+});
+
+// 工作職場：代班（fill in for）與了解狀況（fill someone in）
+addPhrases("work", {
+  inter: `
+Can you fill in for me on Friday? | 你週五可以幫我代班嗎？
+Thanks for filling in for me. | 謝謝你幫我代班。
+Who's filling in for Amy while she's on leave? | Amy 休假期間誰代她的班？
+I'm filling in for Tom today. | 我今天代 Tom 的班。
+I missed the meeting. Can someone fill me in? | 我沒參加到會議，誰可以跟我說一下狀況？
+`
+});
