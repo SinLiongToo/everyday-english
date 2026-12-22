@@ -1378,3 +1378,42 @@ Money is no object when it comes to her health. | Quand il s'agit de sa santé, 
 They live as if money is no object. | Ils vivent comme si l'argent n'était pas un problème.
 `,
 });
+
+// 自然結束對話、優雅離場 (ending a conversation politely)
+addFrench("friends", {
+  words: `
+I'll get out of your hair | je ne vais pas te déranger plus longtemps | Je sais que tu es occupé, alors je ne vais pas te déranger plus longtemps.
+I'll let you go | je te laisse | Je ne vais pas te retenir plus longtemps. Je te laisse.
+I'll leave you to it | je te laisse travailler | On dirait que tu as beaucoup à faire. Je te laisse travailler.
+don't be a stranger | ne te fais pas rare | C'était super de te revoir. Ne te fais pas rare !
+I've gotta bounce | faut que je file | Il se fait tard. Faut que je file.
+let's call it a night | arrêtons-nous là pour ce soir | On a eu une longue journée. Arrêtons-nous là pour ce soir.
+we'll pick this up later | on reprendra ça plus tard | On manque de temps. On reprendra ça plus tard.
+don't get up | ne te lève pas | Merci de m'avoir reçu. Ne te lève pas, je connais le chemin.
+keep me posted | tiens-moi au courant | Dis-moi ce qui se passe. Tiens-moi au courant !
+duty calls | le devoir m'appelle | J'aimerais bien rester, mais le devoir m'appelle.
+give me a shout | fais-moi signe | Si tu as besoin de quoi que ce soit, fais-moi signe.
+that's a wrap | c'est dans la boîte | On a tout terminé. C'est dans la boîte !
+I'd better get going | je ferais mieux d'y aller | C'était super de prendre des nouvelles, mais je ferais mieux d'y aller.
+take it easy | prends soin de toi | À la semaine prochaine. Prends soin de toi !
+catch you on the flip side | à la prochaine | Faut que j'y aille. À la prochaine !
+`,
+  phrases: `
+I know you're busy, so I'll get out of your hair. | Je sais que tu es occupé, alors je ne vais pas te déranger plus longtemps.
+I won't keep you any longer. I'll let you go. | Je ne vais pas te retenir plus longtemps. Je te laisse.
+Looks like you have a lot to do. I'll leave you to it. | On dirait que tu as beaucoup à faire. Je te laisse travailler.
+It was great seeing you again. Don't be a stranger! | C'était super de te revoir. Ne te fais pas rare !
+It's getting late. I've gotta bounce. | Il se fait tard. Faut que je file.
+We've had a long day. Let's call it a night. | On a eu une longue journée. Arrêtons-nous là pour ce soir.
+We're running out of time. We'll pick this up later. | On manque de temps. On reprendra ça plus tard.
+We can talk about this another time. | On pourra en parler une autre fois.
+Thanks for having me. Don't get up. I can see myself out. | Merci de m'avoir reçu. Ne te lève pas, je connais le chemin.
+Let me know what happens. Keep me posted! | Dis-moi ce qui se passe. Tiens-moi au courant !
+I'd love to stay, but duty calls. | J'aimerais bien rester, mais le devoir m'appelle.
+If you need anything, give me a shout. | Si tu as besoin de quoi que ce soit, fais-moi signe.
+We've finished everything. That's a wrap! | On a tout terminé. C'est dans la boîte !
+It's been great catching up, but I'd better get going. | C'était super de prendre des nouvelles, mais je ferais mieux d'y aller.
+See you next week. Take it easy! | À la semaine prochaine. Prends soin de toi !
+I've gotta go now. Catch you on the flip side! | Faut que j'y aille. À la prochaine !
+`,
+});

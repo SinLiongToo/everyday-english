@@ -691,3 +691,24 @@ addVocab("friends", {
 money is no object | 錢不是問題；不計成本 | Pick any restaurant you like. Money is no object tonight. | 💰
 `
 });
+
+// 自然結束對話、優雅離場 (ending a conversation politely)
+addVocab("friends", {
+  inter: `
+I'll get out of your hair | 我不打擾你了 | I know you're busy, so I'll get out of your hair. | 💇
+I'll let you go | 我不耽誤你了（常用於講電話） | I won't keep you any longer. I'll let you go. | 📞
+I'll leave you to it | 那你先忙吧 | Looks like you have a lot to do. I'll leave you to it. | 🛠️
+don't be a stranger | 別忘了保持聯絡 | It was great seeing you again. Don't be a stranger! | 👋
+I've gotta bounce | 我得先閃人了（很口語） | It's getting late. I've gotta bounce. | 🏀
+let's call it a night | 今晚就先到這裡吧 | We've had a long day. Let's call it a night. | 🌙
+we'll pick this up later | 我們晚點再繼續談 | We're running out of time. We'll pick this up later. | ⏸️
+don't get up | 不用起身送我 | Thanks for having me. Don't get up. I can see myself out. | 🪑
+keep me posted | 有最新消息隨時告訴我 | Let me know what happens. Keep me posted! | 📲
+duty calls | 我得去忙正事了（幽默） | I'd love to stay, but duty calls. | 📋
+give me a shout | 有事隨時找我 | If you need anything, give me a shout. | 📣
+that's a wrap | 今天就到此為止了（宣布事情完成） | We've finished everything. That's a wrap! | 🎬
+I'd better get going | 我差不多該走了 | It's been great catching up, but I'd better get going. | 🚶
+take it easy | 保重啦；放輕鬆（朋友間的告別） | See you next week. Take it easy! | 😌
+catch you on the flip side | 下次再見（隨性的俚語） | I've gotta go now. Catch you on the flip side! | 💿
+`
+});

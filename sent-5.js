@@ -1147,3 +1147,25 @@ Money is no object when it comes to her health. | 只要跟她的健康有關，
 They live as if money is no object. | 他們過日子好像錢從來不是問題。
 `
 });
+
+// 自然結束對話、優雅離場 (ending a conversation politely)
+addPhrases("friends", {
+  inter: `
+I know you're busy, so I'll get out of your hair. | 我知道你很忙，那我就不打擾你了。
+I won't keep you any longer. I'll let you go. | 我就不繼續占用你的時間了，先不聊了。
+Looks like you have a lot to do. I'll leave you to it. | 看起來你有很多事情要處理，那你先忙吧。
+It was great seeing you again. Don't be a stranger! | 很高興再次見到你，記得常聯絡喔！
+It's getting late. I've gotta bounce. | 時間不早了，我得先走了。
+We've had a long day. Let's call it a night. | 我們今天都累了一整天，今晚就先到這裡吧。
+We're running out of time. We'll pick this up later. | 我們時間快不夠了，晚點再繼續討論。
+We can talk about this another time. | 我們改天再聊這件事吧。
+Thanks for having me. Don't get up. I can see myself out. | 謝謝你的招待，不用起身送我，我自己出去就好。
+Let me know what happens. Keep me posted! | 有什麼進展再跟我說，隨時更新消息喔！
+I'd love to stay, but duty calls. | 我也很想繼續待著，但我得去忙正事了。
+If you need anything, give me a shout. | 如果你有任何需要，隨時找我。
+We've finished everything. That's a wrap! | 所有事情都完成了，今天就到此為止！
+It's been great catching up, but I'd better get going. | 很高興能跟你聊聊，不過我差不多該走了。
+See you next week. Take it easy! | 下週見，保重啦！
+I've gotta go now. Catch you on the flip side! | 我現在得走了，下次再見！
+`
+});
