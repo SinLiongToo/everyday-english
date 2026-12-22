@@ -138,3 +138,14 @@ throw on | 隨手套上（衣服） | I just threw on a hoodie and ran out. | �
 slip into | 迅速換上（舒服的衣服） | Let me slip into something more comfortable. | 👗
 `
 });
+
+addVocab("airport", {
+  basic: `
+room rate | 房價 | Is Wi-Fi included in the room rate? | 🏨
+included | 包含在內的 | Is breakfast included in the price? | 🍳
+`,
+  inter: `
+check a bag | 托運行李 | Can I check this bag? | 🧳
+store luggage | 寄放行李 | Could I store my luggage here for a few hours? | 🛄
+`
+});

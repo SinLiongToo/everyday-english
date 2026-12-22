@@ -709,3 +709,26 @@ There's still something magical about watching a plane take off. | Er is nog ste
 Every departure lounge is full of stories. | Elke vertrekhal zit vol verhalen.
 `,
 });
+
+addDutch("airport", {
+  words: `
+room rate | de kamerprijs | Zit wifi bij de kamerprijs inbegrepen?
+included | inbegrepen | Is het ontbijt bij de prijs inbegrepen?
+check a bag | een tas inchecken | Kan ik deze tas inchecken?
+store luggage | bagage laten bewaren | Kan ik mijn bagage hier een paar uur laten bewaren?
+`,
+  phrases: `
+I have a reservation under the name Lin. | Ik heb een reservering op naam van Lin.
+Is breakfast included in the price? | Is het ontbijt bij de prijs inbegrepen?
+Is Wi-Fi included in the room rate? | Zit wifi bij de kamerprijs inbegrepen?
+Where can I pick up my checked baggage? | Waar kan ik mijn ingecheckte bagage ophalen?
+Can I check this bag? | Kan ik deze tas inchecken?
+What time does the flight leave? | Hoe laat vertrekt de vlucht?
+Could I store my luggage here for a few hours? | Kan ik mijn bagage hier een paar uur laten bewaren?
+Could I leave my luggage here until 5 p.m.? | Kan ik mijn bagage hier tot vijf uur laten staan?
+Could you hold my bags after I check out? | Kunt u mijn tassen bewaren nadat ik heb uitgecheckt?
+I'd like to check two bags. | Ik wil graag twee tassen inchecken.
+How many bags can I check for free? | Hoeveel tassen kan ik gratis inchecken?
+What time does our flight take off tomorrow? | Hoe laat stijgt ons vliegtuig morgen op?
+`,
+});

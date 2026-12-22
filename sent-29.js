@@ -393,3 +393,22 @@ Can we switch coats? Yours is warmer. | 我們可以交換外套嗎？你的比�
 I'll just throw on a jacket. | 我隨便套件外套就好。
 `
 });
+
+addPhrases("airport", {
+  basic: `
+I have a reservation under the name Lin. | 我有訂房，名字是 Lin。
+Is breakfast included in the price? | 價錢有包含早餐嗎？
+Is Wi-Fi included in the room rate? | 房價有包含 Wi-Fi 嗎？
+Where can I pick up my checked baggage? | 我可以在哪裡領取托運行李？
+Can I check this bag? | 這件行李可以托運嗎？
+What time does the flight leave? | 班機幾點出發？
+`,
+  inter: `
+Could I store my luggage here for a few hours? | 我可以把行李在這裡寄放幾個小時嗎？
+Could I leave my luggage here until 5 p.m.? | 我可以把行李寄放在這裡到下午五點嗎？
+Could you hold my bags after I check out? | 退房後可以幫我保管行李嗎？
+I'd like to check two bags. | 我要托運兩件行李。
+How many bags can I check for free? | 我可以免費托運幾件行李？
+What time does our flight take off tomorrow? | 我們明天的班機幾點起飛？
+`
+});

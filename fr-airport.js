@@ -737,3 +737,26 @@ The toilet in my room is clogged. | Les toilettes de ma chambre sont bouchées.
 The toilet in my room won't flush. Could you send someone up? | La chasse d'eau de ma chambre ne fonctionne pas. Pourriez-vous envoyer quelqu'un ?
 `,
 });
+
+addFrench("airport", {
+  words: `
+room rate | le prix de la chambre | Le wifi est-il compris dans le prix de la chambre ?
+included | compris | Le petit-déjeuner est-il compris dans le prix ?
+check a bag | enregistrer un bagage | Est-ce que je peux enregistrer ce sac ?
+store luggage | laisser ses bagages en consigne | Est-ce que je peux laisser mes bagages ici pendant quelques heures ?
+`,
+  phrases: `
+I have a reservation under the name Lin. | J'ai une réservation au nom de Lin.
+Is breakfast included in the price? | Le petit-déjeuner est-il compris dans le prix ?
+Is Wi-Fi included in the room rate? | Le wifi est-il compris dans le prix de la chambre ?
+Where can I pick up my checked baggage? | Où est-ce que je peux récupérer mes bagages enregistrés ?
+Can I check this bag? | Est-ce que je peux enregistrer ce sac ?
+What time does the flight leave? | À quelle heure part le vol ?
+Could I store my luggage here for a few hours? | Est-ce que je peux laisser mes bagages ici pendant quelques heures ?
+Could I leave my luggage here until 5 p.m.? | Est-ce que je peux laisser mes bagages ici jusqu'à 17 heures ?
+Could you hold my bags after I check out? | Pourriez-vous garder mes bagages après mon départ ?
+I'd like to check two bags. | Je voudrais enregistrer deux bagages.
+How many bags can I check for free? | Combien de bagages est-ce que je peux enregistrer gratuitement ?
+What time does our flight take off tomorrow? | À quelle heure notre vol décolle-t-il demain ?
+`,
+});
