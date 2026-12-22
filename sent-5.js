@@ -1144,3 +1144,58 @@ It's mid. | 普普通通，也沒多厲害。
 That's cringe. | 這也太尷尬了吧！
 `
 });
+
+// karma is real (善有善報、惡有惡報) and what goes around comes around (因果循環)
+addPhrases("friends", {
+  inter: `
+I helped a stranger yesterday, and today I found twenty dollars. Karma is real! | 我昨天幫了一個陌生人，今天就撿到二十塊錢，好心真的有好報！
+He was rude to the waiter, and then he spilled coffee on his shirt. Karma is real. | 他對服務生很沒禮貌，結果咖啡就灑到自己衣服上，真是現世報。
+Be nice to people. Karma is real. | 對人好一點，善有善報、惡有惡報。
+She took credit for my work, and now her boss found out. What goes around comes around. | 她搶了我的功勞，現在被老闆發現了，真是因果循環。
+Don't worry about him. What goes around comes around. | 別理他，他遲早會有報應的。
+You were always there for your friends, and now they're there for you. What goes around comes around. | 你一直都在朋友身邊支持他們，現在換他們挺你，這就是善的循環。
+`
+});
+
+// money is no object (錢不是問題)
+addPhrases("friends", {
+  inter: `
+If money were no object, I'd travel around the world. | 如果錢不是問題，我會去環遊世界。
+For his daughter's wedding, money is no object. | 女兒的婚禮，他花多少錢都不在乎。
+Money is no object when it comes to her health. | 只要跟她的健康有關，錢不是問題。
+They live as if money is no object. | 他們過日子好像錢從來不是問題。
+`
+});
+
+// 自然結束對話、優雅離場 (ending a conversation politely)
+addPhrases("friends", {
+  inter: `
+I know you're busy, so I'll get out of your hair. | 我知道你很忙，那我就不打擾你了。
+I won't keep you any longer. I'll let you go. | 我就不繼續占用你的時間了，先不聊了。
+Looks like you have a lot to do. I'll leave you to it. | 看起來你有很多事情要處理，那你先忙吧。
+It was great seeing you again. Don't be a stranger! | 很高興再次見到你，記得常聯絡喔！
+It's getting late. I've gotta bounce. | 時間不早了，我得先走了。
+We've had a long day. Let's call it a night. | 我們今天都累了一整天，今晚就先到這裡吧。
+We're running out of time. We'll pick this up later. | 我們時間快不夠了，晚點再繼續討論。
+We can talk about this another time. | 我們改天再聊這件事吧。
+Thanks for having me. Don't get up. I can see myself out. | 謝謝你的招待，不用起身送我，我自己出去就好。
+Let me know what happens. Keep me posted! | 有什麼進展再跟我說，隨時更新消息喔！
+I'd love to stay, but duty calls. | 我也很想繼續待著，但我得去忙正事了。
+If you need anything, give me a shout. | 如果你有任何需要，隨時找我。
+We've finished everything. That's a wrap! | 所有事情都完成了，今天就到此為止！
+It's been great catching up, but I'd better get going. | 很高興能跟你聊聊，不過我差不多該走了。
+See you next week. Take it easy! | 下週見，保重啦！
+I've gotta go now. Catch you on the flip side! | 我現在得走了，下次再見！
+`
+});
+
+// 回應稱讚，讓聊天有來有往 (responding to compliments)
+addPhrases("friends", {
+  inter: `
+Stop it, you're making me blush! | 別說了，你說得我都不好意思了！
+Thanks! You're not so bad yourself. | 謝謝！你也不賴嘛！
+I know, right? Just kidding! | 我知道吧？開玩笑的啦！
+"You're so thoughtful." "Right back at you!" | 「你真的很貼心。」「你也一樣啊！」
+Flattery will get you everywhere! | 嘴真甜！這招對我很有用！
+`
+});

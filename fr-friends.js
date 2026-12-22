@@ -1383,3 +1383,89 @@ It's mid. | C'est moyen.
 That's cringe. | C'est gênant.
 `,
 });
+
+// karma is real (善有善報、惡有惡報) and what goes around comes around (因果循環)
+addFrench("friends", {
+  words: `
+karma is real | le karma existe vraiment | Il a doublé tout le monde dans la file, puis il a raté son bus. Le karma existe vraiment.
+what goes around comes around | on récolte ce que l'on sème | Il a menti à tout le monde, et maintenant personne ne lui fait confiance. On récolte ce que l'on sème.
+`,
+  phrases: `
+I helped a stranger yesterday, and today I found twenty dollars. Karma is real! | J'ai aidé un inconnu hier, et aujourd'hui j'ai trouvé vingt dollars. Le karma existe vraiment !
+He was rude to the waiter, and then he spilled coffee on his shirt. Karma is real. | Il a été impoli avec le serveur, puis il a renversé du café sur sa chemise. Le karma existe vraiment.
+Be nice to people. Karma is real. | Sois gentil avec les gens. Le karma existe vraiment.
+She took credit for my work, and now her boss found out. What goes around comes around. | Elle s'est attribué mon travail, et maintenant son patron l'a découvert. On récolte ce que l'on sème.
+Don't worry about him. What goes around comes around. | Ne t'en fais pas pour lui. Tôt ou tard, on récolte ce que l'on sème.
+You were always there for your friends, and now they're there for you. What goes around comes around. | Tu as toujours été là pour tes amis, et maintenant ils sont là pour toi. On récolte ce que l'on sème.
+`,
+});
+
+// money is no object (錢不是問題)
+addFrench("friends", {
+  words: `
+money is no object | l'argent n'est pas un problème | Choisis le restaurant que tu veux. Ce soir, l'argent n'est pas un problème.
+`,
+  phrases: `
+If money were no object, I'd travel around the world. | Si l'argent n'était pas un problème, je ferais le tour du monde.
+For his daughter's wedding, money is no object. | Pour le mariage de sa fille, il ne regarde pas à la dépense.
+Money is no object when it comes to her health. | Quand il s'agit de sa santé, l'argent n'est pas un problème.
+They live as if money is no object. | Ils vivent comme si l'argent n'était pas un problème.
+`,
+});
+
+// 自然結束對話、優雅離場 (ending a conversation politely)
+addFrench("friends", {
+  words: `
+I'll get out of your hair | je ne vais pas te déranger plus longtemps | Je sais que tu es occupé, alors je ne vais pas te déranger plus longtemps.
+I'll let you go | je te laisse | Je ne vais pas te retenir plus longtemps. Je te laisse.
+I'll leave you to it | je te laisse travailler | On dirait que tu as beaucoup à faire. Je te laisse travailler.
+don't be a stranger | ne te fais pas rare | C'était super de te revoir. Ne te fais pas rare !
+I've gotta bounce | faut que je file | Il se fait tard. Faut que je file.
+let's call it a night | arrêtons-nous là pour ce soir | On a eu une longue journée. Arrêtons-nous là pour ce soir.
+we'll pick this up later | on reprendra ça plus tard | On manque de temps. On reprendra ça plus tard.
+don't get up | ne te lève pas | Merci de m'avoir reçu. Ne te lève pas, je connais le chemin.
+keep me posted | tiens-moi au courant | Dis-moi ce qui se passe. Tiens-moi au courant !
+duty calls | le devoir m'appelle | J'aimerais bien rester, mais le devoir m'appelle.
+give me a shout | fais-moi signe | Si tu as besoin de quoi que ce soit, fais-moi signe.
+that's a wrap | c'est dans la boîte | On a tout terminé. C'est dans la boîte !
+I'd better get going | je ferais mieux d'y aller | C'était super de prendre des nouvelles, mais je ferais mieux d'y aller.
+take it easy | prends soin de toi | À la semaine prochaine. Prends soin de toi !
+catch you on the flip side | à la prochaine | Faut que j'y aille. À la prochaine !
+`,
+  phrases: `
+I know you're busy, so I'll get out of your hair. | Je sais que tu es occupé, alors je ne vais pas te déranger plus longtemps.
+I won't keep you any longer. I'll let you go. | Je ne vais pas te retenir plus longtemps. Je te laisse.
+Looks like you have a lot to do. I'll leave you to it. | On dirait que tu as beaucoup à faire. Je te laisse travailler.
+It was great seeing you again. Don't be a stranger! | C'était super de te revoir. Ne te fais pas rare !
+It's getting late. I've gotta bounce. | Il se fait tard. Faut que je file.
+We've had a long day. Let's call it a night. | On a eu une longue journée. Arrêtons-nous là pour ce soir.
+We're running out of time. We'll pick this up later. | On manque de temps. On reprendra ça plus tard.
+We can talk about this another time. | On pourra en parler une autre fois.
+Thanks for having me. Don't get up. I can see myself out. | Merci de m'avoir reçu. Ne te lève pas, je connais le chemin.
+Let me know what happens. Keep me posted! | Dis-moi ce qui se passe. Tiens-moi au courant !
+I'd love to stay, but duty calls. | J'aimerais bien rester, mais le devoir m'appelle.
+If you need anything, give me a shout. | Si tu as besoin de quoi que ce soit, fais-moi signe.
+We've finished everything. That's a wrap! | On a tout terminé. C'est dans la boîte !
+It's been great catching up, but I'd better get going. | C'était super de prendre des nouvelles, mais je ferais mieux d'y aller.
+See you next week. Take it easy! | À la semaine prochaine. Prends soin de toi !
+I've gotta go now. Catch you on the flip side! | Faut que j'y aille. À la prochaine !
+`,
+});
+
+// 回應稱讚，讓聊天有來有往 (responding to compliments)
+addFrench("friends", {
+  words: `
+you're making me blush | tu me fais rougir | « Tu es trop gentille ! » « Tu me fais rougir ! »
+you're not so bad yourself | tu n'es pas mal non plus | « Tu es vraiment quelqu'un de merveilleux. » « Tu n'es pas mal non plus. »
+I know, right | je sais, hein | « Tu es trop gentil ! » « Je sais, hein ? Je plaisante ! »
+right back at you | toi aussi | « Tu es vraiment attentionné. » « Toi aussi ! »
+flattery will get you everywhere | la flatterie te mènera loin | « Tu es magnifique aujourd'hui ! » « La flatterie te mènera loin ! »
+`,
+  phrases: `
+Stop it, you're making me blush! | Arrête, tu me fais rougir !
+Thanks! You're not so bad yourself. | Merci ! Tu n'es pas mal non plus.
+I know, right? Just kidding! | Je sais, hein ? Je plaisante !
+"You're so thoughtful." "Right back at you!" | « Tu es vraiment attentionné. » « Toi aussi ! »
+Flattery will get you everywhere! | La flatterie te mènera loin !
+`,
+});

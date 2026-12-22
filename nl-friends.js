@@ -1116,3 +1116,64 @@ She has an air of elegance. | Ze heeft iets elegants over zich.
 There's an air of mystery about him. | Er hangt een waas van mysterie om hem heen.
 `,
 });
+
+addDutch("friends", {
+  words: `
+karma is real | karma bestaat echt | Hij drong voor en miste toen zijn bus. Karma bestaat echt.
+what goes around comes around | wie kaatst, moet de bal verwachten | Hij loog tegen iedereen en nu vertrouwt niemand hem meer. Wie kaatst, moet de bal verwachten.
+money is no object | geld speelt geen rol | Kies maar een restaurant. Geld speelt vanavond geen rol.
+I'll get out of your hair | ik laat je met rust | Ik weet dat je het druk hebt, dus ik laat je met rust.
+I'll let you go | ik zal je niet langer ophouden | Ik zal je niet langer ophouden. Ik hang op.
+I'll leave you to it | ik laat je verder je gang gaan | Je hebt nog veel te doen, zie ik. Ik laat je verder je gang gaan.
+don't be a stranger | laat nog eens van je horen | Leuk je weer te zien. Laat nog eens van je horen!
+I've gotta bounce | ik moet ervandoor | Het wordt laat. Ik moet ervandoor.
+let's call it a night | laten we er voor vandaag een punt achter zetten | Het was een lange dag. Laten we er voor vandaag een punt achter zetten.
+we'll pick this up later | we gaan hier later mee verder | We hebben bijna geen tijd meer. We gaan hier later mee verder.
+don't get up | blijf maar zitten | Bedankt voor de gastvrijheid. Blijf maar zitten, ik laat mezelf wel uit.
+keep me posted | hou me op de hoogte | Laat me weten hoe het afloopt. Hou me op de hoogte!
+duty calls | de plicht roept | Ik zou graag blijven, maar de plicht roept.
+give me a shout | laat het me even weten | Als je iets nodig hebt, laat het me even weten.
+that's a wrap | dat zit erop | We zijn helemaal klaar. Dat zit erop!
+I'd better get going | ik moest maar eens gaan | Leuk om bij te praten, maar ik moest maar eens gaan.
+take it easy | doe rustig aan | Tot volgende week. Doe rustig aan!
+catch you on the flip side | tot de volgende keer | Ik moet nu gaan. Tot de volgende keer!
+you're making me blush | je laat me blozen | "Wat ben je lief!" "Je laat me blozen!"
+you're not so bad yourself | jij mag er zelf ook zijn | "Je bent zo'n geweldig mens." "Jij mag er zelf ook zijn."
+I know, right | ja toch | "Wat ben je lief!" "Ja toch? Grapje!"
+right back at you | insgelijks | "Je bent zo attent." "Insgelijks!"
+flattery will get you everywhere | met vleien kom je overal | "Je ziet er geweldig uit vandaag!" "Met vleien kom je overal!"
+`,
+  phrases: `
+I helped a stranger yesterday, and today I found twenty dollars. Karma is real! | Gisteren hielp ik een onbekende en vandaag vond ik twintig dollar. Karma bestaat echt!
+He was rude to the waiter, and then he spilled coffee on his shirt. Karma is real. | Hij was onbeleefd tegen de ober en toen morste hij koffie op zijn shirt. Karma bestaat echt.
+Be nice to people. Karma is real. | Wees aardig voor mensen. Karma bestaat echt.
+She took credit for my work, and now her boss found out. What goes around comes around. | Ze ging met de eer van mijn werk strijken en nu weet haar baas het. Wie kaatst, moet de bal verwachten.
+Don't worry about him. What goes around comes around. | Maak je om hem geen zorgen. Het komt vanzelf bij hem terug.
+You were always there for your friends, and now they're there for you. What goes around comes around. | Jij stond altijd klaar voor je vrienden en nu staan zij voor jou klaar. Goed doen komt bij je terug.
+If money were no object, I'd travel around the world. | Als geld geen rol speelde, zou ik de wereld rondreizen.
+For his daughter's wedding, money is no object. | Voor de bruiloft van zijn dochter speelt geld geen rol.
+Money is no object when it comes to her health. | Als het om haar gezondheid gaat, speelt geld geen rol.
+They live as if money is no object. | Ze leven alsof geld geen rol speelt.
+I know you're busy, so I'll get out of your hair. | Ik weet dat je het druk hebt, dus ik laat je met rust.
+I won't keep you any longer. I'll let you go. | Ik zal je niet langer ophouden. Ik laat je gaan.
+Looks like you have a lot to do. I'll leave you to it. | Je hebt nog veel te doen, zie ik. Ik laat je verder je gang gaan.
+It was great seeing you again. Don't be a stranger! | Leuk je weer te zien. Laat nog eens van je horen!
+It's getting late. I've gotta bounce. | Het wordt laat. Ik moet ervandoor.
+We've had a long day. Let's call it a night. | Het was een lange dag. Laten we er voor vandaag een punt achter zetten.
+We're running out of time. We'll pick this up later. | We hebben bijna geen tijd meer. We gaan hier later mee verder.
+We can talk about this another time. | We kunnen het hier een andere keer over hebben.
+Thanks for having me. Don't get up. I can see myself out. | Bedankt voor de gastvrijheid. Blijf maar zitten, ik laat mezelf wel uit.
+Let me know what happens. Keep me posted! | Laat me weten hoe het afloopt. Hou me op de hoogte!
+I'd love to stay, but duty calls. | Ik zou graag blijven, maar de plicht roept.
+If you need anything, give me a shout. | Als je iets nodig hebt, laat het me even weten.
+We've finished everything. That's a wrap! | We zijn helemaal klaar. Dat zit erop!
+It's been great catching up, but I'd better get going. | Leuk om bij te praten, maar ik moest maar eens gaan.
+See you next week. Take it easy! | Tot volgende week. Doe rustig aan!
+I've gotta go now. Catch you on the flip side! | Ik moet nu gaan. Tot de volgende keer!
+Stop it, you're making me blush! | Hou op, je laat me blozen!
+Thanks! You're not so bad yourself. | Bedankt! Jij mag er zelf ook zijn.
+I know, right? Just kidding! | Ja toch? Grapje!
+"You're so thoughtful." "Right back at you!" | "Je bent zo attent." "Insgelijks!"
+Flattery will get you everywhere! | Met vleien kom je overal!
+`,
+});

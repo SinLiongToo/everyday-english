@@ -699,3 +699,50 @@ cry me a river | 喔，好可憐喔，繼續哭啊（不同情） | You have to 
 take the L | 認輸、接受失敗（L = loss） | You lost the bet, so just take the L. | 🏆
 `
 });
+
+// karma is real (善有善報、惡有惡報) and what goes around comes around (因果循環)
+addVocab("friends", {
+  inter: `
+karma is real | 因果報應是真的；善有善報、惡有惡報 | He cut in line and then missed his bus. Karma is real. | ☯️
+what goes around comes around | 種什麼因得什麼果；出來混遲早要還 | He lied to everyone, and now no one trusts him. What goes around comes around. | 🔄
+`
+});
+
+// money is no object (錢不是問題)
+addVocab("friends", {
+  inter: `
+money is no object | 錢不是問題；不計成本 | Pick any restaurant you like. Money is no object tonight. | 💰
+`
+});
+
+// 自然結束對話、優雅離場 (ending a conversation politely)
+addVocab("friends", {
+  inter: `
+I'll get out of your hair | 我不打擾你了 | I know you're busy, so I'll get out of your hair. | 💇
+I'll let you go | 我不耽誤你了（常用於講電話） | I won't keep you any longer. I'll let you go. | 📞
+I'll leave you to it | 那你先忙吧 | Looks like you have a lot to do. I'll leave you to it. | 🛠️
+don't be a stranger | 別忘了保持聯絡 | It was great seeing you again. Don't be a stranger! | 👋
+I've gotta bounce | 我得先閃人了（很口語） | It's getting late. I've gotta bounce. | 🏀
+let's call it a night | 今晚就先到這裡吧 | We've had a long day. Let's call it a night. | 🌙
+we'll pick this up later | 我們晚點再繼續談 | We're running out of time. We'll pick this up later. | ⏸️
+don't get up | 不用起身送我 | Thanks for having me. Don't get up. I can see myself out. | 🪑
+keep me posted | 有最新消息隨時告訴我 | Let me know what happens. Keep me posted! | 📲
+duty calls | 我得去忙正事了（幽默） | I'd love to stay, but duty calls. | 📋
+give me a shout | 有事隨時找我 | If you need anything, give me a shout. | 📣
+that's a wrap | 今天就到此為止了（宣布事情完成） | We've finished everything. That's a wrap! | 🎬
+I'd better get going | 我差不多該走了 | It's been great catching up, but I'd better get going. | 🚶
+take it easy | 保重啦；放輕鬆（朋友間的告別） | See you next week. Take it easy! | 😌
+catch you on the flip side | 下次再見（隨性的俚語） | I've gotta go now. Catch you on the flip side! | 💿
+`
+});
+
+// 回應稱讚，讓聊天有來有往 (responding to compliments)
+addVocab("friends", {
+  inter: `
+you're making me blush | 你說得我都不好意思了 | "You're so sweet!" "You're making me blush!" | 😊
+you're not so bad yourself | 你也不賴嘛（俏皮回敬稱讚） | "You're such a wonderful person." "You're not so bad yourself." | 😏
+I know, right | 可不是嘛；我也這麼覺得（熟朋友開玩笑） | "You're so sweet!" "I know, right? Just kidding!" | 😎
+right back at you | 你也一樣；這句話送還給你 | "You're so thoughtful." "Right back at you!" | 🔁
+flattery will get you everywhere | 嘴真甜！這招對我很有用（幽默調侃） | "You look amazing today!" "Flattery will get you everywhere!" | 🍯
+`
+});
