@@ -712,3 +712,14 @@ take it easy | 保重啦；放輕鬆（朋友間的告別） | See you next week
 catch you on the flip side | 下次再見（隨性的俚語） | I've gotta go now. Catch you on the flip side! | 💿
 `
 });
+
+// 回應稱讚，讓聊天有來有往 (responding to compliments)
+addVocab("friends", {
+  inter: `
+you're making me blush | 你說得我都不好意思了 | "You're so sweet!" "You're making me blush!" | 😊
+you're not so bad yourself | 你也不賴嘛（俏皮回敬稱讚） | "You're such a wonderful person." "You're not so bad yourself." | 😏
+I know, right | 可不是嘛；我也這麼覺得（熟朋友開玩笑） | "You're so sweet!" "I know, right? Just kidding!" | 😎
+right back at you | 你也一樣；這句話送還給你 | "You're so thoughtful." "Right back at you!" | 🔁
+flattery will get you everywhere | 嘴真甜！這招對我很有用（幽默調侃） | "You look amazing today!" "Flattery will get you everywhere!" | 🍯
+`
+});

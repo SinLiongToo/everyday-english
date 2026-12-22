@@ -1417,3 +1417,21 @@ See you next week. Take it easy! | À la semaine prochaine. Prends soin de toi !
 I've gotta go now. Catch you on the flip side! | Faut que j'y aille. À la prochaine !
 `,
 });
+
+// 回應稱讚，讓聊天有來有往 (responding to compliments)
+addFrench("friends", {
+  words: `
+you're making me blush | tu me fais rougir | « Tu es trop gentille ! » « Tu me fais rougir ! »
+you're not so bad yourself | tu n'es pas mal non plus | « Tu es vraiment quelqu'un de merveilleux. » « Tu n'es pas mal non plus. »
+I know, right | je sais, hein | « Tu es trop gentil ! » « Je sais, hein ? Je plaisante ! »
+right back at you | toi aussi | « Tu es vraiment attentionné. » « Toi aussi ! »
+flattery will get you everywhere | la flatterie te mènera loin | « Tu es magnifique aujourd'hui ! » « La flatterie te mènera loin ! »
+`,
+  phrases: `
+Stop it, you're making me blush! | Arrête, tu me fais rougir !
+Thanks! You're not so bad yourself. | Merci ! Tu n'es pas mal non plus.
+I know, right? Just kidding! | Je sais, hein ? Je plaisante !
+"You're so thoughtful." "Right back at you!" | « Tu es vraiment attentionné. » « Toi aussi ! »
+Flattery will get you everywhere! | La flatterie te mènera loin !
+`,
+});

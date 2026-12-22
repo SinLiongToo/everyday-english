@@ -1169,3 +1169,14 @@ See you next week. Take it easy! | 下週見，保重啦！
 I've gotta go now. Catch you on the flip side! | 我現在得走了，下次再見！
 `
 });
+
+// 回應稱讚，讓聊天有來有往 (responding to compliments)
+addPhrases("friends", {
+  inter: `
+Stop it, you're making me blush! | 別說了，你說得我都不好意思了！
+Thanks! You're not so bad yourself. | 謝謝！你也不賴嘛！
+I know, right? Just kidding! | 我知道吧？開玩笑的啦！
+"You're so thoughtful." "Right back at you!" | 「你真的很貼心。」「你也一樣啊！」
+Flattery will get you everywhere! | 嘴真甜！這招對我很有用！
+`
+});
