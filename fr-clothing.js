@@ -751,3 +751,33 @@ I want something low-maintenance. | Je veux une coupe facile à entretenir.
 What would suit my face shape? | Qu'est-ce qui irait à la forme de mon visage ?
 `,
 });
+
+addFrench("clothing", {
+  words: `
+get changed | se changer | Une minute, je me change.
+change clothes | changer de vêtements | Je dois changer de vêtements après la salle de sport.
+get dressed | s'habiller | Habille-toi, on part dans dix minutes.
+changing room | le vestiaire | Le vestiaire est à côté de la piscine.
+change into | mettre, se changer en | Je dois mettre une tenue habillée avant la réunion.
+change out of | enlever, se changer | J'ai hâte d'enlever ces vêtements mouillés.
+get into | enfiler | Je vais enfiler mon pyjama.
+throw on | enfiler à la hâte | J'ai enfilé un sweat à capuche et je suis parti en courant.
+slip into | se glisser dans | Je vais me glisser dans quelque chose de plus confortable.
+`,
+  phrases: `
+I'm going to get changed. | Je vais me changer.
+Give me a minute. I'm getting changed. | Une minute, je me change.
+Don't come in! I'm getting changed. | N'entre pas ! Je me change.
+Wait till I get changed, then we can go. | Attends que je me change, et on pourra y aller.
+I've changed. I'm ready to go. | Je me suis changé. Je suis prêt à partir.
+Where can I get changed? | Où est-ce que je peux me changer ?
+I need to change clothes after the gym. | Je dois changer de vêtements après la salle de sport.
+I need to change into formal wear before the meeting. | Je dois mettre une tenue habillée avant la réunion.
+I'll change into something warmer. It's getting cold. | Je vais mettre quelque chose de plus chaud. Il commence à faire froid.
+Let me change out of my work clothes first. | Laisse-moi d'abord enlever mes vêtements de travail.
+I'm going to get into my pajamas. | Je vais enfiler mon pyjama.
+I've just got changed. | Je viens de me changer.
+Can we switch coats? Yours is warmer. | On peut échanger nos manteaux ? Le tien est plus chaud.
+I'll just throw on a jacket. | Je vais juste enfiler une veste.
+`,
+});

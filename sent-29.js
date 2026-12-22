@@ -372,3 +372,24 @@ I'm filling in for Tom today. | 我今天代 Tom 的班。
 I missed the meeting. Can someone fill me in? | 我沒參加到會議，誰可以跟我說一下狀況？
 `
 });
+
+addPhrases("clothing", {
+  basic: `
+I'm going to get changed. | 我要去換衣服了。
+Give me a minute. I'm getting changed. | 等我一下，我正在換衣服。
+Don't come in! I'm getting changed. | 別進來！我在換衣服。
+Wait till I get changed, then we can go. | 等我換好衣服，我們就可以出門了。
+I've changed. I'm ready to go. | 我換好衣服了，可以出門了。
+Where can I get changed? | 我可以在哪裡換衣服？
+I need to change clothes after the gym. | 健身後我需要換衣服。
+`,
+  inter: `
+I need to change into formal wear before the meeting. | 開會前，我得換上正式服裝。
+I'll change into something warmer. It's getting cold. | 我去換件暖一點的，天氣變冷了。
+Let me change out of my work clothes first. | 我先把上班的衣服換掉。
+I'm going to get into my pajamas. | 我要去換上睡衣了。
+I've just got changed. | 我剛換好衣服。（英式）
+Can we switch coats? Yours is warmer. | 我們可以交換外套嗎？你的比較暖。
+I'll just throw on a jacket. | 我隨便套件外套就好。
+`
+});

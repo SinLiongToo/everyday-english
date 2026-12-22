@@ -734,3 +734,33 @@ I want something low-maintenance. | Ik wil iets wat makkelijk te onderhouden is.
 What would suit my face shape? | Wat past bij mijn gezichtsvorm?
 `,
 });
+
+addDutch("clothing", {
+  words: `
+get changed | zich omkleden | Even wachten, ik kleed me om.
+change clothes | andere kleren aantrekken | Na de sportschool moet ik andere kleren aantrekken.
+get dressed | zich aankleden | Kleed je aan, we gaan over tien minuten weg.
+changing room | de kleedkamer | De kleedkamer is naast het zwembad.
+change into | aantrekken | Ik moet voor de vergadering nette kleren aantrekken.
+change out of | uittrekken | Ik wil die natte kleren zo snel mogelijk uittrekken.
+get into | aantrekken | Ik ga mijn pyjama aantrekken.
+throw on | snel aanschieten | Ik schoot snel een hoodie aan en rende naar buiten.
+slip into | snel aantrekken | Ik trek even iets comfortabelers aan.
+`,
+  phrases: `
+I'm going to get changed. | Ik ga me omkleden.
+Give me a minute. I'm getting changed. | Even wachten, ik kleed me om.
+Don't come in! I'm getting changed. | Niet binnenkomen! Ik kleed me om.
+Wait till I get changed, then we can go. | Wacht tot ik me heb omgekleed, dan kunnen we gaan.
+I've changed. I'm ready to go. | Ik heb me omgekleed. Ik ben klaar om te gaan.
+Where can I get changed? | Waar kan ik me omkleden?
+I need to change clothes after the gym. | Na de sportschool moet ik andere kleren aantrekken.
+I need to change into formal wear before the meeting. | Ik moet voor de vergadering nette kleren aantrekken.
+I'll change into something warmer. It's getting cold. | Ik trek iets warmers aan. Het wordt koud.
+Let me change out of my work clothes first. | Ik trek eerst mijn werkkleren uit.
+I'm going to get into my pajamas. | Ik ga mijn pyjama aantrekken.
+I've just got changed. | Ik heb me net omgekleed.
+Can we switch coats? Yours is warmer. | Zullen we van jas ruilen? Die van jou is warmer.
+I'll just throw on a jacket. | Ik schiet gewoon even een jas aan.
+`,
+});

@@ -122,3 +122,19 @@ addVocab("work", {
 fill in for | 代（某人）的班；暫時代理 | Can you fill in for me on Friday? | 🔄
 `
 });
+
+addVocab("clothing", {
+  basic: `
+get changed | 換衣服（口語，英式尤其常用） | Give me a minute. I'm getting changed. | 👕
+change clothes | 換衣服 | I need to change clothes after the gym. | 🔄
+get dressed | 穿好衣服 | Get dressed. We're leaving in ten minutes. | 👔
+changing room | 更衣室 | The changing room is next to the pool. | 🚪
+`,
+  inter: `
+change into | 換上（某種服裝） | I need to change into formal wear before the meeting. | 🤵
+change out of | 脫下換掉（某套衣服） | I can't wait to change out of these wet clothes. | 💧
+get into | 穿上、換上（睡衣、制服等） | I'm going to get into my pajamas. | 🛌
+throw on | 隨手套上（衣服） | I just threw on a hoodie and ran out. | 🧥
+slip into | 迅速換上（舒服的衣服） | Let me slip into something more comfortable. | 👗
+`
+});
