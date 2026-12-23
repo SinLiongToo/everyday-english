@@ -773,3 +773,51 @@ B | Will do. Also, how much can I withdraw per day at the ATM? | 我會的。另
 A | Up to one hundred fifty thousand dollars with your debit card. | 用您的金融卡最多可以領十五萬元。
 B | Good to know. Thanks for your help. | 知道了，謝謝你的幫忙。
 `);
+
+addDialog("friends", "basic", { zh: "請朋友幫忙設定新電腦", en: "Asking a Friend to Help Set Up a New Computer" }, `
+A | Hey, are you busy right now? | 嘿，你現在在忙嗎？
+B | Not really. What's up? | 還好，怎麼了？
+A | Could you give me a hand setting up my new computer? | 你可以幫我設定一下新電腦嗎？
+B | Sure. Is it a laptop? | 當然好。是筆電嗎？
+A | Yes. I don't know where to start. | 對，我完全不知道從哪裡開始。
+B | Don't worry. It's easy peasy. | 別擔心，簡單得很。
+A | Really? It looks hard to me. | 真的嗎？我覺得看起來好難。
+B | First, let's connect it to the Wi-Fi. What's the password? | 先連上 Wi-Fi。密碼是什麼？
+A | It's on the back of the router. Hang tight, I'll get it. | 在路由器背面。稍等一下，我去看。
+B | OK, take your time. | 好，慢慢來。
+A | Here it is. | 在這裡。
+B | Great, we're online. Now it's downloading some updates. | 太好了，連上網了。現在在下載一些更新。
+A | How long will that take? | 那要多久？
+B | Maybe ten minutes. Hang tight. | 大概十分鐘，稍等一下。
+A | Wow, the screen is so clear. | 哇，螢幕好清楚。
+B | Yeah, this screen is top-notch. Good choice! | 對啊，這個螢幕是一流的。你很會挑！
+A | Thanks. And thanks for your help. | 謝謝。也謝謝你幫忙。
+B | No problem. It's all done. | 不客氣，全部弄好了。
+A | Let me buy you a coffee sometime. | 改天請你喝咖啡。
+B | Sounds good. I have to go now. Catch you later! | 好啊。我得走了，回頭見！
+`);
+
+addDialog("friends", "inter", { zh: "跟朋友聊面試前後的心情", en: "Chatting with a Friend Before and After a Job Interview" }, `
+A | So, your big interview is tomorrow, right? How are you feeling? | 你明天就要大面試了，對吧？感覺怎麼樣？
+B | Honestly, I'm freaking out. What if I mess it up? | 老實說，我超緊張的。萬一搞砸了怎麼辦？
+A | Chill out. You've been preparing for weeks. | 冷靜一點，你已經準備好幾個禮拜了。
+B | I know, but the last company kept me waiting for a month and then said no. | 我知道，但上一家公司讓我等了一個月，最後還是拒絕我。
+A | That's their loss. With your experience, this job is practically in the bag. | 那是他們的損失。以你的經驗來看，這份工作幾乎是十拿九穩了。
+B | I hope so. Can you give me a hand with some practice questions tonight? | 希望如此。你今晚可以幫我練習一些面試題嗎？
+A | Sure. You practiced so much already. You're going to ace it! | 當然好。你已經練習這麼多次了，一定會表現得非常出色！
+B | Thanks. I just don't want to beat around the bush when they ask about my weaknesses. | 謝謝。他們問到我的缺點時，我不想拐彎抹角。
+A | Then don't. Cut to the chase, give one honest example, and say how you're working on it. | 那就別拐彎抹角。直接講重點，舉一個真實的例子，再說你怎麼改進。
+B | Good tip. OK, I'll text you after it's over. | 好建議。好，結束後我再傳訊息給你。
+A | Deal. Catch you later, and good luck! | 一言為定。回頭見，祝你好運！
+B | (The next day, on the phone) Hey! The interview is over. I think I'm home free now. | （隔天，在電話裡）嘿！面試結束了，我想這下總算可以鬆一口氣了。
+A | That's great! How did it go? | 太好了！結果怎麼樣？
+B | Really well. The manager was friendly, and the office looked top-notch. | 很順利。經理人很好，辦公室看起來也是一流的。
+A | Did they ask about your weaknesses? | 他們有問你的缺點嗎？
+B | No, not once. I practiced that answer ten times. Go figure! | 沒有，一次都沒問。我那個答案練習了十次耶，真搞不懂！
+A | Ha! At least you were ready. So when will you hear back? | 哈！至少你準備好了。那什麼時候會知道結果？
+B | They said by Friday. I just have to hang tight until then. | 他們說星期五前。在那之前我只能耐心等了。
+A | You'll be fine. Let's get dinner tonight to celebrate. | 你一定沒問題的。今晚一起吃晚餐慶祝吧。
+B | Isn't it too early to celebrate? | 現在慶祝會不會太早了？
+A | Not at all. Getting through the interview is worth celebrating. | 一點也不會。撐過面試就值得慶祝了。
+B | You're right. See you at seven! | 你說得對。七點見！
+`);
