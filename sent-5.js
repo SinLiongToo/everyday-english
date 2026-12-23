@@ -1217,3 +1217,13 @@ Stop beating around the bush and tell me what happened. | 別再拐彎抹角了�
 Don't worry about the test. It's easy peasy! | 不用擔心這次考試，簡單得很！
 `
 });
+
+// get cold feet (臨陣退縮)
+addPhrases("friends", {
+  inter: `
+I'm starting to get cold feet about moving abroad. | 要搬去國外了，我開始有點想打退堂鼓。
+Don't get cold feet now. You've wanted this for years! | 現在可別臨陣退縮，這是你想了好幾年的事耶！
+He got cold feet and didn't show up to the audition. | 他臨陣退縮，沒去參加試鏡。
+It's normal to get cold feet before a big change. | 面對重大改變前會想退縮，是很正常的。
+`
+});

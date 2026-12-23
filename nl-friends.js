@@ -1201,3 +1201,15 @@ Stop beating around the bush and tell me what happened. | Draai er niet omheen e
 Don't worry about the test. It's easy peasy! | Maak je geen zorgen over de toets. Het is een eitje!
 `,
 });
+
+addDutch("friends", {
+  words: `
+get cold feet | koudwatervrees krijgen | We hadden kaartjes voor de bungeejump gekocht, maar Tom kreeg koudwatervrees.
+`,
+  phrases: `
+I'm starting to get cold feet about moving abroad. | Ik begin koudwatervrees te krijgen over de verhuizing naar het buitenland.
+Don't get cold feet now. You've wanted this for years! | Krijg nu geen koudwatervrees. Je wilt dit al jaren!
+He got cold feet and didn't show up to the audition. | Hij kreeg koudwatervrees en kwam niet opdagen bij de auditie.
+It's normal to get cold feet before a big change. | Het is normaal om koudwatervrees te krijgen voor een grote verandering.
+`,
+});

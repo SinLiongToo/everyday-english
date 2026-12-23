@@ -1493,3 +1493,15 @@ Stop beating around the bush and tell me what happened. | Arrête de tourner aut
 Don't worry about the test. It's easy peasy! | Ne t'inquiète pas pour l'examen. C'est simple comme bonjour !
 `,
 });
+
+addFrench("friends", {
+  words: `
+get cold feet | se dégonfler | On avait acheté les billets pour le saut à l'élastique, mais Tom s'est dégonflé.
+`,
+  phrases: `
+I'm starting to get cold feet about moving abroad. | Je commence à hésiter à partir vivre à l'étranger.
+Don't get cold feet now. You've wanted this for years! | Ne te dégonfle pas maintenant. Tu en rêves depuis des années !
+He got cold feet and didn't show up to the audition. | Il s'est dégonflé et n'est pas venu à l'audition.
+It's normal to get cold feet before a big change. | C'est normal d'avoir des doutes avant un grand changement.
+`,
+});

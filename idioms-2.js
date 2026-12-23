@@ -757,3 +757,10 @@ chill out | 冷靜點；放輕鬆 | Chill out. It's not a big deal. | 😎
 catch you later | 回頭見；晚點見 | Gotta run. Catch you later! | 👋
 `
 });
+
+// get cold feet (臨陣退縮)
+addVocab("friends", {
+  inter: `
+get cold feet | 臨陣退縮；事到臨頭打退堂鼓 | We bought tickets for the bungee jump, but Tom got cold feet. | 🥶
+`
+});
