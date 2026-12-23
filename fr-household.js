@@ -698,3 +698,33 @@ Do you have a power bank I can borrow? | Tu as une batterie externe à me prête
 I left my wallet in the car. | J'ai laissé mon portefeuille dans la voiture.
 `,
 });
+
+addFrench("household", {
+  words: `
+fill the sink | remplir l'évier | Remplis l'évier d'eau chaude savonneuse.
+inspect | examiner | Examine chaque verre pour voir s'il reste des traces.
+shake off | secouer | Secoue l'eau avant de ranger le verre.
+wipe down | essuyer | Essuie le plan de travail après avoir fait la vaisselle.
+dish towel | le torchon | Essuie les assiettes avec un torchon propre.
+plug the drain | boucher la bonde | Bouche la bonde avant de remplir l'évier.
+submerge | immerger | Immerge la poêle dans l'eau chaude pour décoller la graisse.
+scour | récurer | Il va falloir récurer cette casserole pour enlever le riz brûlé.
+brush out | brosser l'intérieur | Brosse l'intérieur du verre.
+bottle brush | le goupillon | Utilise un goupillon pour nettoyer les grands verres.
+wring out | essorer | Essore la lavette et mets-la à sécher.
+`,
+  phrases: `
+Fill the sink with hot, soapy water. | Remplis l'évier d'eau chaude savonneuse.
+Hold the glass up to the light and check for spots. | Lève le verre vers la lumière et vérifie s'il reste des traces.
+Shake the water off the glass. | Secoue le verre pour enlever l'eau.
+Empty the food scraps into the trash. | Vide les restes de nourriture dans la poubelle.
+Hang the dish towel on the rail to dry. | Accroche le torchon à la barre pour qu'il sèche.
+Wipe down the sink when you're done. | Essuie l'évier quand tu as fini.
+Put the plug in before you fill the sink. | Mets le bouchon avant de remplir l'évier.
+Let the pan soak in hot water for ten minutes. | Laisse tremper la poêle dans l'eau chaude pendant dix minutes.
+Make sure the pan is fully submerged. | Vérifie que la poêle est entièrement immergée.
+The rice is burnt on. You'll have to scour it. | Le riz a attaché. Il va falloir récurer.
+Pull the plug and let the water drain. | Enlève le bouchon et laisse l'eau s'écouler.
+Wring out the sponge before you put it away. | Essore l'éponge avant de la ranger.
+`,
+});

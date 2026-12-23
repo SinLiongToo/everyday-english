@@ -160,3 +160,22 @@ withdrawal | 提款 | I'd like to make a withdrawal, please. | 💵
 take out money | 領錢（口語） | I need to take some money out of the ATM. | 🏧
 `
 });
+
+// Dish-washing verbs (part 3): fill, plug, submerge, inspect, scour, brush, shake, wipe down, unplug, hang, empty, wring out
+addVocab("household", {
+  basic: `
+fill the sink | 把水槽裝滿水 | Fill the sink with warm, soapy water. | 🚰
+inspect | 仔細檢查 | Inspect each glass for spots. | 🔍
+shake off | 甩掉（水、灰塵） | Shake off the water before you put the glass away. | 💦
+wipe down | 擦拭（整個表面） | Wipe down the counter after you wash up. | 🧻
+dish towel | 擦碗布 | Dry the plates with a clean dish towel. | 🧺
+`,
+  inter: `
+plug the drain | 塞住排水孔 | Plug the drain before you fill the sink. | 🕳️
+submerge | 浸入（水中）；淹沒 | Submerge the pan in hot water to loosen the grease. | 🫧
+scour | 用力刷洗 | You'll need to scour that pot to get the burnt rice off. | 🧽
+brush out | 用刷子把內部刷乾淨 | Brush out the inside of the glass. | 🪥
+bottle brush | 瓶刷 | Use a bottle brush to clean the tall glasses. | 🧴
+wring out | 擰乾 | Wring out the dishcloth and hang it up to dry. | 🤲
+`
+});

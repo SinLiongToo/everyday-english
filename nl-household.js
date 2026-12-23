@@ -681,3 +681,33 @@ Good design is often invisible until it's missing. | Goed ontwerp valt vaak pas 
 Robot vacuums map your home, which raises questions about data. | Robotstofzuigers brengen je huis in kaart, wat vragen oproept over data.
 `,
 });
+
+addDutch("household", {
+  words: `
+fill the sink | de gootsteen vullen | Vul de gootsteen met warm sop.
+inspect | controleren | Controleer elk glas op vlekken.
+shake off | afschudden | Schud het water eraf voordat je het glas wegzet.
+wipe down | afnemen | Neem het aanrecht af nadat je hebt afgewassen.
+dish towel | de theedoek | Droog de borden af met een schone theedoek.
+plug the drain | de afvoer afsluiten | Sluit de afvoer af voordat je de gootsteen vult.
+submerge | onderdompelen | Dompel de pan onder in heet water om het vet los te weken.
+scour | schuren | Je moet die pan schuren om de aangebrande rijst eraf te krijgen.
+brush out | uitborstelen | Borstel de binnenkant van het glas uit.
+bottle brush | de flessenborstel | Gebruik een flessenborstel om de hoge glazen schoon te maken.
+wring out | uitwringen | Wring de vaatdoek uit en hang hem te drogen.
+`,
+  phrases: `
+Fill the sink with hot, soapy water. | Vul de gootsteen met heet sop.
+Hold the glass up to the light and check for spots. | Houd het glas tegen het licht en kijk of er vlekken op zitten.
+Shake the water off the glass. | Schud het water van het glas.
+Empty the food scraps into the trash. | Gooi de etensresten in de vuilnisbak.
+Hang the dish towel on the rail to dry. | Hang de theedoek aan het rekje om te drogen.
+Wipe down the sink when you're done. | Neem de gootsteen af als je klaar bent.
+Put the plug in before you fill the sink. | Doe de stop erin voordat je de gootsteen vult.
+Let the pan soak in hot water for ten minutes. | Laat de pan tien minuten in heet water weken.
+Make sure the pan is fully submerged. | Zorg dat de pan helemaal onder water staat.
+The rice is burnt on. You'll have to scour it. | De rijst is aangebrand. Je zult moeten schuren.
+Pull the plug and let the water drain. | Trek de stop eruit en laat het water weglopen.
+Wring out the sponge before you put it away. | Wring de spons uit voordat je hem opbergt.
+`,
+});

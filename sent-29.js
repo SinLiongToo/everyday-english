@@ -427,3 +427,22 @@ The hotel requires a deposit. | 這間飯店需要支付押金。
 How much can I withdraw per day? | 我一天最多可以提領多少錢？
 `
 });
+
+addPhrases("household", {
+  basic: `
+Fill the sink with hot, soapy water. | 在水槽裝滿熱的肥皂水。
+Hold the glass up to the light and check for spots. | 把杯子拿到燈光下，檢查有沒有水漬。
+Shake the water off the glass. | 把杯子上的水甩掉。
+Empty the food scraps into the trash. | 把廚餘倒進垃圾桶。
+Hang the dish towel on the rail to dry. | 把擦碗布掛在架子上晾乾。
+Wipe down the sink when you're done. | 洗完後把水槽擦乾淨。
+`,
+  inter: `
+Put the plug in before you fill the sink. | 放水之前先把塞子塞上。
+Let the pan soak in hot water for ten minutes. | 讓鍋子在熱水裡泡十分鐘。
+Make sure the pan is fully submerged. | 確定鍋子整個浸在水裡。
+The rice is burnt on. You'll have to scour it. | 飯燒焦黏住了，你得用力刷。
+Pull the plug and let the water drain. | 拔掉塞子，讓水流掉。
+Wring out the sponge before you put it away. | 海綿收起來前先擰乾。
+`
+});
