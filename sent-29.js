@@ -412,3 +412,18 @@ How many bags can I check for free? | 我可以免費托運幾件行李？
 What time does our flight take off tomorrow? | 我們明天的班機幾點起飛？
 `
 });
+
+addPhrases("bank", {
+  basic: `
+I'm trying to save money for a trip to Japan. | 我正在存錢，準備去日本旅行。
+I'd like to deposit some money into my account. | 我想存一些錢到我的帳戶裡。
+I'd like to make a deposit. | 我想辦理存款。
+I need to take some money out of the ATM. | 我需要去 ATM 領一些錢。
+`,
+  inter: `
+I'd like to make a withdrawal, please. | 我想辦理提款。
+You need your PIN to withdraw money from an ATM. | 你需要提款卡密碼才能從 ATM 提款。
+The hotel requires a deposit. | 這間飯店需要支付押金。
+How much can I withdraw per day? | 我一天最多可以提領多少錢？
+`
+});

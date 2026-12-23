@@ -669,3 +669,22 @@ The bank flagged the transfer and asked me to come in person. | De bank markeerd
 Interest income above a certain amount is taxable. | Rente-inkomsten boven een bepaald bedrag zijn belastbaar.
 `,
 });
+
+addDutch("bank", {
+  words: `
+save money | geld besparen | Je kunt geld besparen door thuis te koken.
+make a deposit | geld storten | Ik wil graag geld storten.
+withdrawal | de opname | Ik wil graag een opname doen.
+take out money | geld pinnen | Ik moet even geld pinnen bij de geldautomaat.
+`,
+  phrases: `
+I'm trying to save money for a trip to Japan. | Ik probeer te sparen voor een reis naar Japan.
+I'd like to deposit some money into my account. | Ik wil graag wat geld op mijn rekening storten.
+I'd like to make a deposit. | Ik wil graag geld storten.
+I need to take some money out of the ATM. | Ik moet even geld pinnen bij de geldautomaat.
+I'd like to make a withdrawal, please. | Ik wil graag geld opnemen.
+You need your PIN to withdraw money from an ATM. | Je hebt je pincode nodig om geld op te nemen bij een geldautomaat.
+The hotel requires a deposit. | Het hotel vraagt een borg.
+How much can I withdraw per day? | Hoeveel kan ik per dag opnemen?
+`,
+});

@@ -654,3 +654,22 @@ The bank flagged the transfer and asked me to come in person. | La banque a sign
 Interest income above a certain amount is taxable. | Les revenus d'intérêts au-delà d'un certain montant sont imposables.
 `,
 });
+
+addFrench("bank", {
+  words: `
+save money | économiser de l'argent | On peut économiser de l'argent en cuisinant à la maison.
+make a deposit | faire un dépôt | Je voudrais faire un dépôt.
+withdrawal | le retrait | Je voudrais faire un retrait, s'il vous plaît.
+take out money | retirer de l'argent | Je dois retirer de l'argent au distributeur.
+`,
+  phrases: `
+I'm trying to save money for a trip to Japan. | J'essaie d'économiser pour un voyage au Japon.
+I'd like to deposit some money into my account. | Je voudrais déposer de l'argent sur mon compte.
+I'd like to make a deposit. | Je voudrais faire un dépôt.
+I need to take some money out of the ATM. | Je dois retirer de l'argent au distributeur.
+I'd like to make a withdrawal, please. | Je voudrais faire un retrait, s'il vous plaît.
+You need your PIN to withdraw money from an ATM. | Il faut votre code PIN pour retirer de l'argent au distributeur.
+The hotel requires a deposit. | L'hôtel demande une caution.
+How much can I withdraw per day? | Combien est-ce que je peux retirer par jour ?
+`,
+});

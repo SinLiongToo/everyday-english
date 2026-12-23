@@ -149,3 +149,14 @@ check a bag | 托運行李 | Can I check this bag? | 🧳
 store luggage | 寄放行李 | Could I store my luggage here for a few hours? | 🛄
 `
 });
+
+addVocab("bank", {
+  basic: `
+save money | 省錢；存錢（減少開銷、把錢存下來） | You can save money by cooking at home. | 🐷
+make a deposit | 辦理存款 | I'd like to make a deposit. | 🏦
+`,
+  inter: `
+withdrawal | 提款 | I'd like to make a withdrawal, please. | 💵
+take out money | 領錢（口語） | I need to take some money out of the ATM. | 🏧
+`
+});
