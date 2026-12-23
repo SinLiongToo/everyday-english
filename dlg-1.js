@@ -821,3 +821,51 @@ B | Isn't it too early to celebrate? | 現在慶祝會不會太早了？
 A | Not at all. Getting through the interview is worth celebrating. | 一點也不會。撐過面試就值得慶祝了。
 B | You're right. See you at seven! | 你說得對。七點見！
 `);
+
+addDialog("household", "basic", { zh: "晚餐後一起洗碗", en: "Doing the Dishes Together After Dinner" }, `
+A | Dinner was great. Let's do the dishes together. | 晚餐很好吃。我們一起洗碗吧。
+B | Sure. Do you want to wash or dry? | 好啊。你要洗還是擦？
+A | I'll wash. You can dry. | 我來洗，你來擦。
+B | OK. Where's the dish towel? | 好。擦碗布在哪裡？
+A | It's hanging on the oven door. | 掛在烤箱門上。
+B | Got it. Should I put the plug in? | 找到了。要把塞子塞上嗎？
+A | Yes, please. Then fill the sink with hot, soapy water. | 要，麻煩你。然後把水槽裝滿熱的肥皂水。
+B | Not too hot? | 不會太燙嗎？
+A | Just warm enough for your hands. | 溫溫的、手可以放進去就好。
+A | First, empty the food scraps into the trash. | 先把廚餘倒進垃圾桶。
+B | Done. Let's start with the glasses. | 好了。我們先洗杯子吧。
+A | Good idea. Glasses first, then plates, then pots. | 好主意。先洗杯子，再洗盤子，最後洗鍋子。
+A | Here's a glass. Shake the water off before you dry it. | 這個杯子給你。擦之前先把水甩掉。
+B | Wait, this one still has a spot on it. | 等等，這個還有一塊污漬。
+A | Sorry! Hold it up to the light. Is it clean now? | 抱歉！拿到燈光下看看。現在乾淨了嗎？
+B | Yes, it's fine now. | 嗯，現在沒問題了。
+A | Let's pull the plug and let the water drain. | 我們拔掉塞子，讓水流掉吧。
+B | I'll wipe down the sink when you're done. | 等你洗好，我來把水槽擦乾淨。
+A | Thanks. Can you hang the dish towel on the rail to dry? | 謝謝。可以把擦碗布掛在架子上晾乾嗎？
+B | Sure. That was fast! | 好。這樣好快就洗完了！
+`);
+
+addDialog("household", "inter", { zh: "教室友清洗燒焦的鍋子", en: "Showing a Roommate How to Clean a Burnt Pot" }, `
+A | Um, I think I burned the rice. The bottom of the pot is black. | 呃，我好像把飯煮焦了，鍋底都黑了。
+B | Don't worry, we can save it. Let it soak in hot water for ten minutes first. | 別擔心，還救得回來。先讓它在熱水裡泡十分鐘。
+A | Should I just fill it with water? | 直接把水裝進鍋子裡就好嗎？
+B | Put the plug in and fill the sink instead. Make sure the pot is fully submerged. | 不如把塞子塞上、把水槽裝滿水。確定鍋子整個浸在水裡。
+A | Why the whole pot? | 為什麼要整個泡？
+B | The outside is greasy too. Soaking loosens everything. | 鍋子外面也有油。泡過之後全部都會比較好刷。
+A | OK. While it soaks, should I wash the glasses? | 好。泡的時候，我要先洗杯子嗎？
+B | Yes. Use the bottle brush to brush out the tall ones. | 好。高的杯子用瓶刷把裡面刷乾淨。
+A | Got it. These look clean. | 了解。這些看起來乾淨了。
+B | Hold one up to the light and inspect it. Any spots? | 拿一個到燈光下檢查一下，有沒有水漬？
+A | A few. I'll rinse them again. | 有一些，我再沖一次。
+B | OK, the pot's been soaking long enough. Now you'll have to scour it. | 好，鍋子泡得差不多了。現在你得用力刷了。
+A | With the yellow sponge? | 用黃色的海綿嗎？
+B | No, use the green scrubbing side. And don't use steel wool. It'll scratch the coating. | 不，用綠色那面菜瓜布。還有不要用鋼絲絨，會刮壞塗層。
+A | It's coming off! Some of the rice is still burnt on, though. | 刷掉了！不過還有一些飯黏在上面。
+B | Add a spoonful of baking soda and scrub a bit more. | 加一匙小蘇打粉，再刷一下。
+A | That did it. It looks almost new. | 有效耶，看起來幾乎跟新的一樣。
+B | Nice. Now pull the plug and let the water drain. | 很好。現在拔掉塞子，讓水流掉。
+A | Should I dump the leftover rice in the sink? | 剩下的飯可以倒進水槽嗎？
+B | No, empty it into the trash, or it'll clog the drain. | 不行，倒進垃圾桶，不然會塞住排水孔。
+A | Done. I'll wipe down the counter and wring out the dishcloth. | 好了。我來擦流理台，再把抹布擰乾。
+B | Perfect. Next time, maybe set a timer for the rice! | 完美。下次煮飯也許設個計時器吧！
+`);
