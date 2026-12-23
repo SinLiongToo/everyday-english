@@ -725,3 +725,51 @@ B | No product, please. I'm going straight to the gym. | 不用上造型品，�
 A | No problem. You're all set. | 沒問題，這樣就好了。
 B | Thanks, that looks great. Can I book the same cut in four weeks? | 謝謝，很好看。可以預約四週後再剪一樣的嗎？
 `);
+
+addDialog("bank", "basic", { zh: "在銀行櫃台存錢", en: "Making a Deposit at the Bank Counter" }, `
+A | Good morning. How can I help you today? | 早安，今天要辦理什麼業務呢？
+B | Hi, I'd like to make a deposit. | 你好，我想辦理存款。
+A | Sure. Is it cash or a check? | 好的，是現金還是支票？
+B | Cash. I'd like to deposit some money into my savings account. | 現金。我想存一些錢到我的儲蓄帳戶。
+A | No problem. Could I have your bank card or account number? | 沒問題，可以給我您的金融卡或帳號嗎？
+B | Here's my card. | 這是我的卡。
+A | Thank you. How much would you like to deposit? | 謝謝。您要存多少錢呢？
+B | Twenty thousand dollars. | 兩萬元。
+A | Let me count it for you. | 我幫您點一下。
+A | That's twenty thousand dollars. Is that correct? | 一共是兩萬元，對嗎？
+B | Yes, that's right. | 對，沒錯。
+A | Please sign here. | 請在這裡簽名。
+B | Sure. Will the money be in my account today? | 好。錢今天就會進到我的帳戶嗎？
+A | Yes, it'll show up right away. | 會的，馬上就會入帳。
+B | Great. I'm trying to save money for a trip to Japan. | 太好了，我正在存錢準備去日本玩。
+A | That sounds fun! Here's your receipt. | 聽起來很棒！這是您的收據。
+B | Can I also update my passbook? | 可以順便幫我補登存摺嗎？
+A | Of course. Here you go. Anything else? | 當然可以，好了。還有其他需要嗎？
+B | No, that's all. Thank you! | 沒有了，謝謝！
+A | You're welcome. Have a nice day. | 不客氣，祝您有美好的一天。
+`);
+
+addDialog("bank", "inter", { zh: "在銀行臨櫃提領大筆現金", en: "Withdrawing a Large Amount of Cash at the Counter" }, `
+A | Next, please. What can I do for you? | 下一位。請問要辦理什麼？
+B | Hi, I'd like to make a withdrawal, please. | 你好，我想辦理提款。
+A | Certainly. How much would you like to withdraw? | 好的，請問您要提領多少？
+B | Two hundred thousand dollars. The ATM won't let me take out that much. | 二十萬元。ATM 沒辦法讓我領那麼多。
+A | That's right. The daily limit at the ATM is lower. Could I see your ID and passbook, please? | 沒錯，ATM 每天有提款上限。請給我看一下您的身分證件和存摺。
+B | Here you are. | 在這裡。
+A | Thank you. For withdrawals this large, I need to ask what the money is for. | 謝謝。提領這麼大筆的金額，我需要詢問一下用途。
+B | I'm paying a deposit on an apartment. The landlord wants cash. | 我要付房子的押金，房東要收現金。
+A | I see. Has anyone asked you to withdraw this money by phone or online? | 了解。請問有沒有人透過電話或網路要求您提領這筆錢？
+B | No, nothing like that. I'm meeting the landlord this afternoon. | 沒有，完全沒有。我今天下午要跟房東見面。
+A | Thanks for understanding. We ask everyone to help prevent scams. | 謝謝您的理解，我們會問每位客戶，是為了防範詐騙。
+A | How would you like the cash? | 現金您想要什麼面額？
+B | Mostly thousand-dollar bills, and a few hundreds, please. | 大部分給我千元鈔，再一些百元鈔，謝謝。
+A | Sure. Please fill out this withdrawal slip and sign at the bottom. | 好的，請填這張取款條，在最下面簽名。
+B | Is there a fee for withdrawing at the counter? | 臨櫃提款要手續費嗎？
+A | No, not from your own account at this branch. | 不用，在本分行提領自己帳戶的錢不收費。
+A | Here's your cash. Please count it before you leave the counter. | 這是您的現金，離開櫃台前請先點清楚。
+B | It's all here. Do you have an envelope I could use? | 都對。有信封可以給我用嗎？
+A | Here you go. Please keep it somewhere safe. | 給您。請收好。
+B | Will do. Also, how much can I withdraw per day at the ATM? | 我會的。另外，ATM 一天最多可以領多少？
+A | Up to one hundred fifty thousand dollars with your debit card. | 用您的金融卡最多可以領十五萬元。
+B | Good to know. Thanks for your help. | 知道了，謝謝你的幫忙。
+`);
