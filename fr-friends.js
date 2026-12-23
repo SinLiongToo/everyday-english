@@ -1469,3 +1469,27 @@ I know, right? Just kidding! | Je sais, hein ? Je plaisante !
 Flattery will get you everywhere! | La flatterie te mènera loin !
 `,
 });
+
+addFrench("friends", {
+  words: `
+give someone a hand | donner un coup de main à quelqu'un | Tu peux me donner un coup de main avec ces cartons ?
+top-notch | de premier ordre | La cuisine ici est de premier ordre.
+go figure | allez comprendre | Elle dit qu'elle déteste faire les magasins, mais elle est au centre commercial tous les week-ends. Allez comprendre.
+chill out | se détendre, se calmer | Calme-toi. Ce n'est pas grave.
+catch you later | à plus tard | Je dois filer. À plus !
+`,
+  phrases: `
+The interview is over. I think I'm home free now. | L'entretien est fini. Je crois que le plus dur est fait.
+You practiced so much. You're going to ace it! | Tu t'es tellement entraîné. Tu vas assurer !
+Could you give me a hand setting up the computer? | Tu pourrais me donner un coup de main pour installer l'ordinateur ?
+With your experience, the job is practically in the bag. | Avec ton expérience, le poste est pratiquement dans la poche.
+We don't have much time, so let's cut to the chase. | On n'a pas beaucoup de temps, alors allons droit au but.
+Hang tight. Your order will be ready soon. | Patientez un instant. Votre commande sera bientôt prête.
+The service at this hotel is top-notch. | Le service dans cet hôtel est de premier ordre.
+He bought an expensive gym membership but never goes there. Go figure! | Il a pris un abonnement de sport hors de prix mais il n'y va jamais. Allez comprendre !
+Chill out. We can figure this out together. | Du calme. On peut trouver une solution ensemble.
+I'm heading to lunch. Catch you later! | Je vais déjeuner. À plus tard !
+Stop beating around the bush and tell me what happened. | Arrête de tourner autour du pot et dis-moi ce qui s'est passé.
+Don't worry about the test. It's easy peasy! | Ne t'inquiète pas pour l'examen. C'est simple comme bonjour !
+`,
+});

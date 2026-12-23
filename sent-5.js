@@ -1199,3 +1199,21 @@ I know, right? Just kidding! | 我知道吧？開玩笑的啦！
 Flattery will get you everywhere! | 嘴真甜！這招對我很有用！
 `
 });
+
+// 12 everyday slang: home free, ace it, give someone a hand, top-notch, go figure, catch you later...
+addPhrases("friends", {
+  inter: `
+The interview is over. I think I'm home free now. | 面試結束了，我想這下總算可以鬆一口氣了。
+You practiced so much. You're going to ace it! | 你練習了這麼多次，一定會表現得非常出色！
+Could you give me a hand setting up the computer? | 你可以幫我設定一下電腦嗎？
+With your experience, the job is practically in the bag. | 以你的經驗來看，這份工作幾乎是十拿九穩了。
+We don't have much time, so let's cut to the chase. | 我們時間不多了，直接進入正題吧。
+Hang tight. Your order will be ready soon. | 稍等一下，你點的餐很快就好了。
+The service at this hotel is top-notch. | 這家飯店的服務真的一流。
+He bought an expensive gym membership but never goes there. Go figure! | 他花大錢買了健身房會員，結果從來沒去過。真搞不懂！
+Chill out. We can figure this out together. | 冷靜一點，我們可以一起想辦法解決。
+I'm heading to lunch. Catch you later! | 我要去吃午餐了，回頭見！
+Stop beating around the bush and tell me what happened. | 別再拐彎抹角了，直接告訴我發生什麼事。
+Don't worry about the test. It's easy peasy! | 不用擔心這次考試，簡單得很！
+`
+});

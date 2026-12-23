@@ -1177,3 +1177,27 @@ I know, right? Just kidding! | Ja toch? Grapje!
 Flattery will get you everywhere! | Met vleien kom je overal!
 `,
 });
+
+addDutch("friends", {
+  words: `
+give someone a hand | iemand een handje helpen | Kun je me even een handje helpen met deze dozen?
+top-notch | eersteklas | Het eten hier is eersteklas.
+go figure | snap jij het nog | Ze zegt dat ze een hekel heeft aan winkelen, maar ze is elk weekend in het winkelcentrum. Snap jij het nog?
+chill out | rustig aan doen | Doe even rustig. Het is niet erg.
+catch you later | tot later | Ik moet gaan. Tot later!
+`,
+  phrases: `
+The interview is over. I think I'm home free now. | Het sollicitatiegesprek is voorbij. Ik denk dat het ergste achter de rug is.
+You practiced so much. You're going to ace it! | Je hebt zo veel geoefend. Je gaat het fantastisch doen!
+Could you give me a hand setting up the computer? | Kun je me een handje helpen met het instellen van de computer?
+With your experience, the job is practically in the bag. | Met jouw ervaring is de baan zo goed als binnen.
+We don't have much time, so let's cut to the chase. | We hebben niet veel tijd, dus laten we meteen ter zake komen.
+Hang tight. Your order will be ready soon. | Even geduld. Uw bestelling is zo klaar.
+The service at this hotel is top-notch. | De service in dit hotel is eersteklas.
+He bought an expensive gym membership but never goes there. Go figure! | Hij nam een duur sportschoolabonnement, maar hij gaat er nooit heen. Snap jij het nog?
+Chill out. We can figure this out together. | Doe even rustig. We lossen dit samen op.
+I'm heading to lunch. Catch you later! | Ik ga lunchen. Tot later!
+Stop beating around the bush and tell me what happened. | Draai er niet omheen en vertel me wat er is gebeurd.
+Don't worry about the test. It's easy peasy! | Maak je geen zorgen over de toets. Het is een eitje!
+`,
+});

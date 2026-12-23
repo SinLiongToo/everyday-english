@@ -746,3 +746,14 @@ right back at you | 你也一樣；這句話送還給你 | "You're so thoughtful
 flattery will get you everywhere | 嘴真甜！這招對我很有用（幽默調侃） | "You look amazing today!" "Flattery will get you everywhere!" | 🍯
 `
 });
+
+// 12 everyday slang: home free, ace it, give someone a hand, top-notch, go figure, catch you later...
+addVocab("friends", {
+  inter: `
+give someone a hand | 幫某人一把 | Can you give me a hand with these boxes? | 🤝
+top-notch | 一流的；頂級的 | The food at this place is top-notch. | 🏅
+go figure | 真搞不懂；誰想得到（帶點無奈或諷刺） | She says she hates shopping, but she's at the mall every weekend. Go figure. | 🤷
+chill out | 冷靜點；放輕鬆 | Chill out. It's not a big deal. | 😎
+catch you later | 回頭見；晚點見 | Gotta run. Catch you later! | 👋
+`
+});
