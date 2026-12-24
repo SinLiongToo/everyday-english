@@ -869,3 +869,28 @@ B | No, empty it into the trash, or it'll clog the drain. | 不行，倒進垃�
 A | Done. I'll wipe down the counter and wring out the dishcloth. | 好了。我來擦流理台，再把抹布擰乾。
 B | Perfect. Next time, maybe set a timer for the rice! | 完美。下次煮飯也許設個計時器吧！
 `);
+
+addDialog("friends", "inter", { zh: "跟朋友用顏色片語聊近況", en: "Catching Up with a Friend Using Color Idioms" }, `
+A | Hey, you look a little down. Is everything OK? | 嘿，你看起來有點沒精神，還好嗎？
+B | I've been feeling blue all week. This gray weather isn't helping. | 我整個禮拜都悶悶不樂，這種陰天也讓人更提不起勁。
+A | I get that. Did something happen? | 我懂。發生什麼事了嗎？
+B | Well, my café has been in the red for three months. | 嗯，我的咖啡店已經連續三個月虧損了。
+A | Oh no. I thought business was good. | 噢不，我還以為生意不錯。
+B | It was, until a big chain opened across the street. | 本來是啊，直到對面開了一家連鎖店。
+A | That's rough. Have you thought about selling online too? | 真辛苦。你有想過也在網路上賣嗎？
+B | I tried, but I needed a food permit for delivery. The red tape took forever. | 試過了，但外送需要食品許可證，那些繁瑣的手續弄了超久。
+A | I can imagine. Government paperwork makes me see red. | 我能想像。政府的那些文件光想到就讓我火冒三丈。
+B | Same here! Anyway, guess who called me out of the blue yesterday? | 我也是！對了，你猜昨天誰突然打電話給我？
+A | Who? | 誰？
+B | Jenny, from our old office. I hadn't heard from her in ten years. | Jenny，我們以前公司的同事。我十年沒有她的消息了。
+A | No way! I only see her once in a blue moon. What did she say? | 不會吧！我也難得才見到她一次。她說了什麼？
+B | She married into some blue-blooded family in England. | 她嫁進了英國一個貴族世家。
+A | Seriously? Now I'm green with envy. | 真的假的？我現在羨慕死了。
+B | Don't let the green-eyed monster get you! | 別被嫉妒心沖昏頭啦！
+A | Ha, I'll try. So, did she have any advice for your café? | 哈，我盡量。那她對你的咖啡店有什麼建議嗎？
+B | Actually, yes. Her husband invests in small businesses. | 其實有。她先生有在投資小型企業。
+A | That's great news! But do you have a business plan ready? | 那是好消息！不過你的營運計畫準備好了嗎？
+B | Not yet. I'm still a bit green when it comes to talking to investors. | 還沒。說到跟投資人談，我還是個新手。
+A | I can help you with that. Let's work on it this weekend. | 這個我可以幫你。我們這個週末一起弄吧。
+B | Thanks! With a little luck, we'll be back in the black by summer. | 謝謝！運氣好的話，我們夏天前就能轉虧為盈了。
+`);
