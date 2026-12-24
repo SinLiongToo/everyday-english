@@ -446,3 +446,24 @@ Pull the plug and let the water drain. | 拔掉塞子，讓水流掉。
 Wring out the sponge before you put it away. | 海綿收起來前先擰乾。
 `
 });
+
+addPhrases("tech", {
+  basic: `
+The screen went black. | 螢幕變黑了。
+I can't open the file. | 我打不開這個檔案。
+I need to update the software. | 我需要更新軟體。
+It's taking forever to load. | 它載入超久的。
+My computer is running slowly. | 我的電腦跑得很慢。
+I forgot to save my work. | 我忘記存檔了。
+The file is too large to upload. | 這個檔案太大，無法上傳。
+I can't access the website. | 我進不去這個網站。
+I think my account got hacked. | 我覺得我的帳號被盜了。
+I need to reset my password. | 我需要重設密碼。
+I figured out how to fix it. | 我找到解決方法了。
+It's working fine now. | 現在已經正常運作了。
+`,
+  inter: `
+Is there a way to recover it? | 有辦法把它救回來嗎？
+It's compatible with my device. | 它和我的裝置相容。
+`
+});

@@ -667,3 +667,28 @@ I didn't get the verification code. | Je n'ai pas reçu le code de vérification
 I need to restart the router. | Je dois redémarrer le routeur.
 `,
 });
+
+addFrench("tech", {
+  words: `
+hacked | piraté | Quelqu'un a piraté mon compte e-mail.
+reset | réinitialiser | Clique ici pour réinitialiser ton mot de passe.
+compatible | compatible | Ce chargeur n'est pas compatible avec mon téléphone.
+recover | récupérer | Tu peux récupérer les photos de mon ancien téléphone ?
+`,
+  phrases: `
+The screen went black. | L'écran est devenu noir.
+I can't open the file. | Je n'arrive pas à ouvrir le fichier.
+I need to update the software. | Je dois mettre à jour le logiciel.
+It's taking forever to load. | Ça met une éternité à charger.
+My computer is running slowly. | Mon ordinateur est lent.
+I forgot to save my work. | J'ai oublié d'enregistrer mon travail.
+The file is too large to upload. | Le fichier est trop lourd pour être téléversé.
+I can't access the website. | Je n'arrive pas à accéder au site.
+I think my account got hacked. | Je crois que mon compte a été piraté.
+I need to reset my password. | Je dois réinitialiser mon mot de passe.
+I figured out how to fix it. | J'ai trouvé comment le réparer.
+It's working fine now. | Ça fonctionne bien maintenant.
+Is there a way to recover it? | Est-ce qu'il y a un moyen de le récupérer ?
+It's compatible with my device. | C'est compatible avec mon appareil.
+`,
+});

@@ -658,3 +658,28 @@ The real question is who benefits from new technology. | De echte vraag is wie e
 We need to design technology with people in mind. | We moeten technologie ontwerpen met de mens voor ogen.
 `,
 });
+
+addDutch("tech", {
+  words: `
+hacked | gehackt | Iemand heeft mijn e-mailaccount gehackt.
+reset | opnieuw instellen | Klik hier om je wachtwoord opnieuw in te stellen.
+compatible | compatibel | Deze oplader is niet compatibel met mijn telefoon.
+recover | herstellen | Kun je de foto's van mijn oude telefoon herstellen?
+`,
+  phrases: `
+The screen went black. | Het scherm werd zwart.
+I can't open the file. | Ik krijg het bestand niet open.
+I need to update the software. | Ik moet de software bijwerken.
+It's taking forever to load. | Het laden duurt eindeloos.
+My computer is running slowly. | Mijn computer is traag.
+I forgot to save my work. | Ik ben vergeten mijn werk op te slaan.
+The file is too large to upload. | Het bestand is te groot om te uploaden.
+I can't access the website. | Ik kan de website niet openen.
+I think my account got hacked. | Ik denk dat mijn account is gehackt.
+I need to reset my password. | Ik moet mijn wachtwoord opnieuw instellen.
+I figured out how to fix it. | Ik heb ontdekt hoe ik het kan oplossen.
+It's working fine now. | Het werkt nu prima.
+Is there a way to recover it? | Is er een manier om het te herstellen?
+It's compatible with my device. | Het is compatibel met mijn apparaat.
+`,
+});

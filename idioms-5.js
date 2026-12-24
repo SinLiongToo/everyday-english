@@ -179,3 +179,14 @@ bottle brush | 瓶刷 | Use a bottle brush to clean the tall glasses. | 🧴
 wring out | 擰乾 | Wring out the dishcloth and hang it up to dry. | 🤲
 `
 });
+
+addVocab("tech", {
+  basic: `
+hacked | 被盜用的；被駭的 | Someone hacked my email account. | 🕵️
+reset | 重設 | Click here to reset your password. | 🔑
+`,
+  inter: `
+compatible | 相容的 | This charger isn't compatible with my phone. | 🔌
+recover | 救回（資料、檔案） | Can you recover the photos from my old phone? | ♻️
+`
+});
