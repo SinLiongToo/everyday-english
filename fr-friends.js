@@ -1505,3 +1505,29 @@ He got cold feet and didn't show up to the audition. | Il s'est dégonflé et n'
 It's normal to get cold feet before a big change. | C'est normal d'avoir des doutes avant un grand changement.
 `,
 });
+
+addFrench("friends", {
+  words: `
+feel blue | avoir le cafard | J'ai toujours le cafard les dimanches de pluie.
+once in a blue moon | tous les trente-six du mois | Mon oncle nous rend visite tous les trente-six du mois.
+blue blood | le sang bleu | Sa famille a du sang bleu depuis des siècles.
+in the red | dans le rouge | Mon compte en banque est encore dans le rouge.
+in the black | bénéficiaire | Après deux années difficiles, le café est enfin bénéficiaire.
+see red | voir rouge | Je vois rouge quand les gens passent devant tout le monde.
+green | novice, inexpérimenté | Le nouveau stagiaire est encore un peu novice.
+green with envy | vert de jalousie | Tes photos du Japon m'ont rendu vert de jalousie.
+green-eyed monster | la jalousie | Ne laisse pas la jalousie gâcher votre amitié.
+`,
+  phrases: `
+I tend to feel blue when the weather is gloomy. | J'ai tendance à avoir le cafard quand le temps est maussade.
+We eat out once in a blue moon. | On va au restaurant tous les trente-six du mois.
+He called me out of the blue after ten years. | Il m'a appelé à l'improviste après dix ans.
+She comes from a blue-blooded family. | Elle vient d'une famille aristocratique.
+The restaurant has been in the red for months. | Le restaurant est dans le rouge depuis des mois.
+She saw red when she discovered the truth. | Elle a vu rouge quand elle a découvert la vérité.
+We had to deal with a lot of red tape to get the permit. | On a dû affronter beaucoup de paperasse pour obtenir le permis.
+He's still green when it comes to managing a team. | Il est encore novice pour ce qui est de gérer une équipe.
+He was green with envy when he heard about their vacation. | Il était vert de jalousie quand il a entendu parler de leurs vacances.
+She got a little jealous when she saw her friend's new car. | Elle a été un peu jalouse en voyant la nouvelle voiture de son amie.
+`,
+});

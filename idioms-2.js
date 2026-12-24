@@ -764,3 +764,18 @@ addVocab("friends", {
 get cold feet | 臨陣退縮；事到臨頭打退堂鼓 | We bought tickets for the bungee jump, but Tom got cold feet. | 🥶
 `
 });
+
+// Color idioms: blue, red, green
+addVocab("friends", {
+  inter: `
+feel blue | 心情低落；悶悶不樂 | I always feel blue on rainy Sundays. | 😔
+once in a blue moon | 極少；難得一次 | My uncle visits us once in a blue moon. | 🌕
+blue blood | 貴族血統；名門出身 | Her family has blue blood going back centuries. | 👑
+in the red | 虧損；負債 | My bank account is in the red again. | 📉
+in the black | 有盈餘；賺錢 | After two hard years, the café is finally in the black. | 📈
+see red | 氣得火冒三丈 | I see red when people cut in line. | 😡
+green | 缺乏經驗的；生手的 | The new intern is still a bit green. | 🌱
+green with envy | 嫉妒得不得了；羨慕死了 | Your photos from Japan made me green with envy. | 💚
+green-eyed monster | 嫉妒心 | Don't let the green-eyed monster ruin your friendship. | 👹
+`
+});

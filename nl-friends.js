@@ -1213,3 +1213,29 @@ He got cold feet and didn't show up to the audition. | Hij kreeg koudwatervrees 
 It's normal to get cold feet before a big change. | Het is normaal om koudwatervrees te krijgen voor een grote verandering.
 `,
 });
+
+addDutch("friends", {
+  words: `
+feel blue | zich somber voelen | Op regenachtige zondagen voel ik me altijd somber.
+once in a blue moon | zelden of nooit | Mijn oom komt zelden of nooit bij ons langs.
+blue blood | het blauwe bloed | Haar familie heeft al eeuwen blauw bloed.
+in the red | rood staan | Mijn bankrekening staat weer rood.
+in the black | winst maken | Na twee zware jaren maakt het café eindelijk winst.
+see red | rood zien van woede | Ik zie rood van woede als mensen voordringen.
+green | groen, onervaren | De nieuwe stagiair is nog een beetje groen.
+green with envy | groen van jaloezie | Door je foto's uit Japan werd ik groen van jaloezie.
+green-eyed monster | de jaloezie | Laat jaloezie jullie vriendschap niet kapotmaken.
+`,
+  phrases: `
+I tend to feel blue when the weather is gloomy. | Als het somber weer is, voel ik me vaak neerslachtig.
+We eat out once in a blue moon. | We gaan zelden uit eten.
+He called me out of the blue after ten years. | Na tien jaar belde hij me ineens op.
+She comes from a blue-blooded family. | Ze komt uit een adellijke familie.
+The restaurant has been in the red for months. | Het restaurant draait al maanden verlies.
+She saw red when she discovered the truth. | Ze zag rood van woede toen ze de waarheid ontdekte.
+We had to deal with a lot of red tape to get the permit. | We kregen te maken met veel bureaucratie om de vergunning te krijgen.
+He's still green when it comes to managing a team. | Als het om leidinggeven gaat, is hij nog groen.
+He was green with envy when he heard about their vacation. | Hij werd groen van jaloezie toen hij over hun vakantie hoorde.
+She got a little jealous when she saw her friend's new car. | Ze werd een beetje jaloers toen ze de nieuwe auto van haar vriendin zag.
+`,
+});

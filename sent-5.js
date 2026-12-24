@@ -1227,3 +1227,19 @@ He got cold feet and didn't show up to the audition. | 他臨陣退縮，沒去�
 It's normal to get cold feet before a big change. | 面對重大改變前會想退縮，是很正常的。
 `
 });
+
+// Color idioms: blue, red, green
+addPhrases("friends", {
+  inter: `
+I tend to feel blue when the weather is gloomy. | 天氣陰沉的時候，我容易心情低落。
+We eat out once in a blue moon. | 我們很少出去吃飯。
+He called me out of the blue after ten years. | 十年沒聯絡，他突然打電話給我。
+She comes from a blue-blooded family. | 她出身於貴族世家。
+The restaurant has been in the red for months. | 這家餐廳已經連續好幾個月虧損。
+She saw red when she discovered the truth. | 她發現真相後，氣得火冒三丈。
+We had to deal with a lot of red tape to get the permit. | 為了取得許可證，我們得處理一大堆繁瑣的行政手續。
+He's still green when it comes to managing a team. | 在帶團隊方面，他還是個新手。
+He was green with envy when he heard about their vacation. | 聽到他們去度假的消息，他羨慕得不得了。
+She got a little jealous when she saw her friend's new car. | 看到朋友的新車，她心裡有點嫉妒。
+`
+});
