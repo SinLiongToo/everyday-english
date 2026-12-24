@@ -1239,3 +1239,30 @@ He was green with envy when he heard about their vacation. | Hij werd groen van 
 She got a little jealous when she saw her friend's new car. | Ze werd een beetje jaloers toen ze de nieuwe auto van haar vriendin zag.
 `,
 });
+
+addDutch("friends", {
+  words: `
+holy moly | jeetje | Jeetje, kijk eens hoe groot die pizza is!
+you do you | doe wat jij wilt | Ananas op pizza? Nou ja, doe wat jij wilt.
+willy-nilly | lukraak | Je kunt niet zomaar lukraak geld uitgeven.
+get off my back | laat me met rust | Ik zei dat ik het later doe. Laat me met rust!
+you're in for a treat | je gaat genieten | Wacht maar tot je de dumplings van mijn moeder proeft. Je gaat genieten.
+face the music | de gevolgen onder ogen zien | Hij heeft de hele week gespijbeld en nu moet hij de gevolgen onder ogen zien.
+long time no see | lang niet gezien | Lang niet gezien! Je ziet er goed uit.
+I'm in | ik doe mee | "Pizza vanavond?" "Ik doe mee!"
+`,
+  phrases: `
+Holy moly! I can't believe you won the lottery! | Jeetje! Ik kan niet geloven dat je de loterij hebt gewonnen!
+This math problem is easy peasy. | Deze rekensom is een eitje.
+I'm always on the go. I barely have time to relax. | Ik ben altijd in de weer. Ik heb nauwelijks tijd om te ontspannen.
+If that makes you happy, you do you. | Als je daar blij van wordt, doe vooral wat jij wilt.
+Don't make decisions willy-nilly. | Neem niet zomaar lukraak beslissingen.
+"Can you hear me clearly?" "Five by five!" | "Kun je me goed horen?" "Luid en duidelijk!"
+I'm busy right now. Get off my back and let me focus! | Ik heb het nu druk. Laat me met rust, dan kan ik me concentreren!
+This restaurant's dessert is amazing. You're in for a treat! | Het dessert hier is geweldig. Je gaat genieten!
+You made the mistake, so it's time to face the music. | Jij hebt de fout gemaakt, dus nu moet je de gevolgen dragen.
+No matter what happens, I want you to be happy. | Wat er ook gebeurt, ik wil dat je gelukkig bent.
+Long time no see! How have you been? | Lang niet gezien! Hoe gaat het met je?
+"We're going hiking this weekend. Are you coming?" "I'm in!" | "We gaan dit weekend wandelen. Ga je mee?" "Ik doe mee!"
+`,
+});

@@ -779,3 +779,17 @@ green with envy | 嫉妒得不得了；羨慕死了 | Your photos from Japan mad
 green-eyed monster | 嫉妒心 | Don't let the green-eyed monster ruin your friendship. | 👹
 `
 });
+
+// 12 everyday slang: holy moly, you do you, willy-nilly, face the music, I'm in...
+addVocab("friends", {
+  inter: `
+holy moly | 我的天啊（驚訝，語氣俏皮） | Holy moly, look at the size of that pizza! | 😲
+you do you | 做你自己就好；你高興就好 | Pineapple on pizza? Hey, you do you. | 🙌
+willy-nilly | 隨便地；不經思考地 | You can't just spend money willy-nilly. | 🎲
+get off my back | 別再煩我了（語氣強硬） | I said I'd do it later. Get off my back! | 🙄
+you're in for a treat | 你有口福了；有好東西等著你 | Wait till you try my mom's dumplings. You're in for a treat. | 🎁
+face the music | 面對現實；承擔後果 | He skipped class all week, and now he has to face the music. | 🎵
+long time no see | 好久不見 | Long time no see! You look great. | 👋
+I'm in | 我加入；算我一份 | "Pizza tonight?" "I'm in!" | ✋
+`
+});

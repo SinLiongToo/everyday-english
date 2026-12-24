@@ -1531,3 +1531,30 @@ He was green with envy when he heard about their vacation. | Il était vert de j
 She got a little jealous when she saw her friend's new car. | Elle a été un peu jalouse en voyant la nouvelle voiture de son amie.
 `,
 });
+
+addFrench("friends", {
+  words: `
+holy moly | oh là là | Oh là là, regarde la taille de cette pizza !
+you do you | fais comme tu le sens | De l'ananas sur la pizza ? Bon, fais comme tu le sens.
+willy-nilly | n'importe comment | Tu ne peux pas dépenser ton argent n'importe comment.
+get off my back | lâche-moi les baskets | J'ai dit que je le ferais plus tard. Lâche-moi les baskets !
+you're in for a treat | tu vas te régaler | Attends de goûter les raviolis de ma mère. Tu vas te régaler.
+face the music | assumer les conséquences | Il a séché les cours toute la semaine, et maintenant il doit assumer les conséquences.
+long time no see | ça fait longtemps | Ça fait longtemps ! Tu as l'air en pleine forme.
+I'm in | je suis partant | « Pizza ce soir ? » « Je suis partant ! »
+`,
+  phrases: `
+Holy moly! I can't believe you won the lottery! | Oh là là ! Je n'arrive pas à croire que tu as gagné au loto !
+This math problem is easy peasy. | Ce problème de maths, c'est simple comme bonjour.
+I'm always on the go. I barely have time to relax. | Je suis toujours en mouvement. J'ai à peine le temps de me détendre.
+If that makes you happy, you do you. | Si ça te rend heureux, fais comme tu le sens.
+Don't make decisions willy-nilly. | Ne prends pas de décisions n'importe comment.
+"Can you hear me clearly?" "Five by five!" | « Tu m'entends bien ? » « Cinq sur cinq ! »
+I'm busy right now. Get off my back and let me focus! | Je suis occupé. Lâche-moi les baskets et laisse-moi me concentrer !
+This restaurant's dessert is amazing. You're in for a treat! | Le dessert de ce restaurant est incroyable. Tu vas te régaler !
+You made the mistake, so it's time to face the music. | C'est toi qui as fait l'erreur, alors il est temps d'assumer.
+No matter what happens, I want you to be happy. | Quoi qu'il arrive, je veux que tu sois heureux.
+Long time no see! How have you been? | Ça fait longtemps ! Comment tu vas ?
+"We're going hiking this weekend. Are you coming?" "I'm in!" | « On fait une randonnée ce week-end. Tu viens ? » « Je suis partant ! »
+`,
+});

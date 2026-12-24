@@ -1243,3 +1243,21 @@ He was green with envy when he heard about their vacation. | 聽到他們去度�
 She got a little jealous when she saw her friend's new car. | 看到朋友的新車，她心裡有點嫉妒。
 `
 });
+
+// 12 everyday slang: holy moly, you do you, willy-nilly, face the music, I'm in...
+addPhrases("friends", {
+  inter: `
+Holy moly! I can't believe you won the lottery! | 我的天啊！真不敢相信你中了樂透！
+This math problem is easy peasy. | 這道數學題根本小菜一碟。
+I'm always on the go. I barely have time to relax. | 我總是忙個不停，幾乎沒有時間放鬆。
+If that makes you happy, you do you. | 如果那樣能讓你開心，那你就照自己的方式做吧。
+Don't make decisions willy-nilly. | 不要隨隨便便就做決定。
+"Can you hear me clearly?" "Five by five!" | 「你聽得清楚嗎？」「非常清楚！」
+I'm busy right now. Get off my back and let me focus! | 我現在很忙，別再煩我了，讓我專心！
+This restaurant's dessert is amazing. You're in for a treat! | 這家餐廳的甜點超棒，你有口福了！
+You made the mistake, so it's time to face the music. | 錯是你犯的，現在該面對後果了。
+No matter what happens, I want you to be happy. | 無論發生什麼事，我都希望你幸福快樂。
+Long time no see! How have you been? | 好久不見！你最近過得怎麼樣？
+"We're going hiking this weekend. Are you coming?" "I'm in!" | 「我們這週末要去爬山，你要一起來嗎？」「算我一份！」
+`
+});
